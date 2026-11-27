@@ -1,0 +1,4 @@
+interface:
+  display_name: "Progressive Tales"
+  short_description: "Tales epizode, trackliste i platformski opisi"
+  default_prompt: "Koristi $suza-tales za odgovarajući Suza zadatak prema potvrđenim pravilima."

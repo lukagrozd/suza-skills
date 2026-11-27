@@ -1,0 +1,4 @@
+interface:
+  display_name: "Progresivna Suza"
+  short_description: "Zajednička pravila i povezivanje Suza workflow-a"
+  default_prompt: "Koristi $progresivna-suza da povežeš odgovarajuće oblasti i pripremiš traženi Suza paket."

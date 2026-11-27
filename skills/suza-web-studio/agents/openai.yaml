@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suza Web & Studio"
+  short_description: "Website 3.0, Studio i tehnička arhiva sajta"
+  default_prompt: "Koristi $suza-web-studio za odgovarajući Suza zadatak prema potvrđenim pravilima."
