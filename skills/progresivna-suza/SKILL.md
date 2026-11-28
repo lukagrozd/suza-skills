@@ -20,7 +20,7 @@ description: Primeni zajednički Suza ton, identitet i pravila rada; poveži Rec
 - **„Završi content” znači kompletan Suza paket:** editabilna Canva sa captionom i izvoznim paketom, kompletan WordPress članak sa SEO poljima, tagovima, fotografijama, kreditima i featured image, pa **nakon objave članka** njegov javni URL sa kratkim engleskim tekstom na [Suza Facebook Page](https://www.facebook.com/progsuza) i odmah u [Suza grupu](https://www.facebook.com/groups/progresivnasuza/). Ne završavaj posao samo Canvom niti čekaj posebno podsećanje za članak/Facebook. Ovaj zahtev pokriva i Facebook Page + grupu za tu konkretnu temu; ne traži zasebno odobrenje za njih kada je članak već objavljen. Status objave na sajtu prati aktuelni dogovor; „draft”, pregled ili najavljene ručne dorade ne pretvaraj samostalno u publish. Direktna korisnička instrukcija, 16. novembar 2026. Za izradu učitaj uredničke Canva karusele, WordPress/SEO i Facebook referencu iz odgovarajućih specijalizovanih skillova.
 - Samostalna priprema nacrta nije dozvola za slanje ili objavljivanje. Poštuj konkretno ovlašćenje i gore definisan obuhvat „završi content”; Instagram objava, plaćena promocija i drugi kanali zahtevaju odgovarajući nalog.
 
-Ako je skill otvoren kroz simbolički link (npr. globalni Codex folder), sve relativne putanje računaj od stvarnog foldera ovog fajla, koristeći realpath. U ovom projektu izvor je `/Users/lukagrozd/Documents/ChatGPT/Suza/skills/progresivna-suza/`.
+Ako je skill otvoren kroz simbolički link (npr. globalni Codex folder), sve relativne putanje računaj od stvarnog foldera ovog fajla, koristeći realpath. Izvor je stvarni folder `skills/progresivna-suza/` unutar lokalne kopije repozitorijuma, nezavisno od korisničkog imena i lokacije preuzimanja.
 
 ## Izaberi oblast
 
@@ -32,6 +32,7 @@ Učitaj [kontekst](references/kontekst.md), a za pisanje [ton i primere](referen
 | Progressive Tales | [suza-tales](../suza-tales/SKILL.md) |
 | Suza Editorial | [suza-editorial](../suza-editorial/SKILL.md) |
 | Suza Social & Design | [suza-social-design](../suza-social-design/SKILL.md) |
+| Suza Events | [suza-events](../suza-events/SKILL.md) |
 | Suza Web & Studio | [suza-web-studio](../suza-web-studio/SKILL.md) |
 
 Za ulaz, prelazak između oblasti, statuse i završnu isporuku primeni [zajednički način rada](references/nacin-rada.md).
@@ -42,7 +43,7 @@ Za „završi content” poveži suza-editorial za EN/ES članak i WordPress, su
 
 ## Zajedničke reference i kontinuitet
 
-Reference i asseti ostaju u ovom folderu kao zajednička zbirka. Specijalizovani skillovi ih čitaju relativnim putanjama; ne kopiraj zajednička pravila.
+Zajedničke reference i asseti ostaju u ovom folderu. Event postupak i izvori iz 2022/2023 pripadaju [suza-events](../suza-events/SKILL.md), uz odvojene event i label finansije. Specijalizovani skillovi ih čitaju relativnim putanjama; ne kopiraj zajednička pravila.
 
 - [Primeri i korekcije](references/primeri-i-korekcije.md): učitaj samo odgovarajući format.
 - [Datirani briefovi](references/aktuelni-briefovi.md): epizode, događaji i termini.

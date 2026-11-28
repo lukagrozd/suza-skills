@@ -49,7 +49,7 @@ Zasebna arhiva sadrži 86 originalnih postova, 79 originalnih fotografija, WordP
 
 ## Dokazi i mesto nastavka
 
-Putanje su relativne u odnosu na Suza projekat `/Users/lukagrozd/Documents/ChatGPT/Suza/`:
+Putanje su relativne u odnosu na Suza projekat `{SUZA_PROJECT_ROOT}/`:
 
 - `output/site-archive-restored-2026-11-27/VRACENO.md` i `backup-comparison.json`: obnova kategorija i potvrda očuvanog sadržaja/identiteta.
 - `output/spanish-completion-2026-11-27/ZAVRSENO.md`, `FINAL-VERIFICATION.json`, `38-live-pages-verified.json`: španska dopuna i javne provere.

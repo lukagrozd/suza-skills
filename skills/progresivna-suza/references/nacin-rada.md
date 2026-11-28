@@ -33,3 +33,11 @@ Skill ne prenosi naloge, pristupe i prijavljenost između korisnika ili sesija. 
 ## Održavanje
 
 Ton i identitet menjaj u zajedničkim referencama. Specifičan postupak menjaj u referenci njegove oblasti. Konkretan status i dokaze čuvaj u dosijeu, a odobreni primer označi njegovim stvarnim statusom i datumom. Sačuvaj izvor odluke i zameni prevaziđeno pravilo umesto dodavanja protivrečnog duplikata.
+
+## Prenos na drugi računar
+
+Repozitorijum sadrži AGENTS.md, šest skillova, zajedničke reference i assete. Otvori celu lokalnu kopiju kao Codex projekat. Ne premeštaj pojedinačan specijalizovani skill bez zajedničke osnove.
+
+`{SUZA_PROJECT_ROOT}` označava dostupni radni Suza projekat, ako postoji; nije fiksna putanja niti obećanje da je ceo projekat uključen u ovaj repozitorijum. `{GOOGLE_DRIVE_ROOT}` označava korisnikovu lokalnu Drive kopiju kada je ima. Za podatke koristi i raspoloživi Drive konektor. Istorijske cPanel putanje i scratch folderi su datirani kontekst, ne direktorijumi koje treba kreirati na novom računaru.
+
+Operativni dosijei, izvorni kod sajta, audio i dokazi ranijih objava nisu svi uključeni u paket skillova. Njihovo odsustvo ne sprečava korišćenje formata, tona i postupaka. Za konkretan nastavak potraži potreban izvor, a ako nije dostupan jasno navedi nedostatak. Nalozi i pristupi servisima povezuju se zasebno.

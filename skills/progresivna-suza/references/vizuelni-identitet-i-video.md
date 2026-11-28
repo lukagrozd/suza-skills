@@ -1,5 +1,7 @@
 # Vizuelni identitet i video
 
+Projektni dosijei navedeni u ovoj referenci nisu deo paketa skillova. Potraži ih u dostupnom Suza projektu ili povezanom Drive-u; bez njih koristi samo datirani sažetak, bez tvrdnje da su dokazi ponovo pregledani.
+
 Sačuvano 12. novembra 2026. iz drugih Suza chatova. Ovo su konkretne korisnikove odluke i datirani produkcijski testovi, ne kompletan brand book. [Izvori i obuhvat pregleda](istorija-i-stanje.md#pregled-drugih-chatova-12-novembra-2026).
 
 ## Dodatno istraživanje i HQ fotografije
@@ -45,7 +47,7 @@ Korisnik je 12. novembra 2026. prihvatio **reviziju 4** porukom „odlicno, upis
 
 - Naslovi i tekst su centrirani, bez numeracije. Naslov koristi stvarni **Telegraf UltraBold 800 + Regular 400**, a duži tekst Regular 400. Za konkretni 1080 × 1350 pregled naslov je 82 px sa proredom 0.90, telo teksta 32 px sa proredom 1.32. To su polazne mere ovog lokalnog primera, ne univerzalne ili potvrđene Canva vrednosti. Pri ponovnoj izradi proveri stvarno primenjen font i oba učitana reza.
 - Fotografije na slajdovima o saradnji i narednim koracima pokrivaju ceo kadar. Gradijent obezbeđuje čitljivost teksta bez prekrivanja lica. Fan model i originalni omot albuma ostaju celi na tamnoj površini, bez prisilnog kadriranja u punu pozadinu. Oznaka **FAN MODEL · NOT FINAL PRODUCT** ostaje uz prototip.
-- HTML sadrži smanjene slike za pregled. Za finalnu produkciju koristi HQ originale iz izvora; preview screenshot ili thumbnail ne koristi kao produkcijski izvor za tekst, fotografiju ili footer. Fontove i natpise ponovo renderuj oštro ili koristi native tekst. [Istraživanje i izvori ove probe](../../../mixed-carousel-dexnroxewfw/research-sources.md), [HQ inventar](../../../mixed-carousel-dexnroxewfw/research-assets/assets.json) i [aktuelno stanje](../../../mixed-carousel-dexnroxewfw/state.json) čuvaju poreklo i operativni nastavak.
+- HTML sadrži smanjene slike za pregled. Za finalnu produkciju koristi HQ originale iz izvora; preview screenshot ili thumbnail ne koristi kao produkcijski izvor za tekst, fotografiju ili footer. Fontove i natpise ponovo renderuj oštro ili koristi native tekst. Istraživanje i izvori ove probe (projektni dosije: `mixed-carousel-dexnroxewfw/research-sources.md`), HQ inventar (projektni dosije: `mixed-carousel-dexnroxewfw/research-assets/assets.json`) i aktuelno stanje (projektni dosije: `mixed-carousel-dexnroxewfw/state.json`) čuvaju poreklo i operativni nastavak.
 
 Odobren je grafički izgled; novi native Canva dizajn, finalni produkcijski izvoz i Instagram objava još nisu potvrđeni. Prethodni završen DJ-set karusel ima zasebno stanje u svojoj referenci.
 
@@ -66,10 +68,10 @@ Radni urednički pristup iz testa: jedna epizoda odgovara na jedno konkretno pit
 
 Druga verzija je lokalno napravljena: 1080 × 1920, 30 fps, oko 49 sekundi, Monument Extended Regular/Ultrabold, Suzin znak, engleska naracija i titlovi, A/B zvučna demonstracija. Ona ilustruje kako ista melodija uz drugačiji ritam i trenutak ulaska basa menja ulogu u miksu. Demonstracija je originalno sintetisana i označena **ORIGINAL SOUND DEMO**; nisu Sashini stems ili originalna Involver traka.
 
-- Video: `/Users/lukagrozd/Documents/ChatGPT/Suza/video-tests/involver/out/Suza-Involver-Reel-v2.mp4`.
-- Brief, izvori i tačno ograničenje demonstracije: `/Users/lukagrozd/Documents/ChatGPT/Suza/video-tests/involver/REEL-V2-BRIEF.md`.
+- Video: `{SUZA_PROJECT_ROOT}/video-tests/involver/out/Suza-Involver-Reel-v2.mp4`.
+- Brief, izvori i tačno ograničenje demonstracije: `{SUZA_PROJECT_ROOT}/video-tests/involver/REEL-V2-BRIEF.md`.
 - Izvorni projekat i titlovi su u istom `video-tests/involver/` folderu.
-- Tri duža radna scenarija, GU gradovi, Involver i Holdenov Balance 005: `/Users/lukagrozd/Documents/ChatGPT/Suza/SuperProgressive - analiza i tri Suza scenarija.md`.
+- Tri duža radna scenarija, GU gradovi, Involver i Holdenov Balance 005: `{SUZA_PROJECT_ROOT}/SuperProgressive - analiza i tri Suza scenarija.md`.
 
 Za test je korišćen ElevenLabs glas **Zane Durham Knox** preko Magnifica, sa zasebnim korisnikovim odobrenjima za dve generacije. Prva je koštala 73 kredita; druga je procenjena na 79 i obračunata 81. To je istorija testa, ne dozvola za nove troškove ili konačno izabran glas celog serijala. Objavljivanje videa i prihvatanje v2 kao finalnog produkcijskog template-a nisu potvrđeni.
 

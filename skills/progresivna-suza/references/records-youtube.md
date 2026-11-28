@@ -46,11 +46,11 @@ Sva tri videa imaju popunjene naslove, opise, tagove, odgovarajuće thumbnailove
 
 **Lokalni materijali:**
 
-- Izvorni artwork: `/Users/lukagrozd/My Drive/Progresivna Suza/2.Suza Records/SUZA039 Audiologs - The Moon & The Soon EP/Graphics/`. `Soon` je stvarni naziv foldera, nije aktuelni naslov izdanja.
+- Izvorni artwork: `{GOOGLE_DRIVE_ROOT}/Progresivna Suza/2.Suza Records/SUZA039 Audiologs - The Moon & The Soon EP/Graphics/`. `Soon` je stvarni naziv foldera, nije aktuelni naslov izdanja.
 - `Artwork-Main-Youtube-1.png` = The Sun (Original Mix).
 - `Artwork-Main-Youtube-2.png` = The Moon (Original Mix).
 - `Artwork-Main-Youtube-1-1.png` = The Sun (Sound Fusion Remix).
-- Manji provereni thumbnailovi i operativni snapshot: `/Users/lukagrozd/Documents/ChatGPT/Suza/output/suza039-youtube/`, uključujući `status.json`. Snapshot nije live stanje.
+- Manji provereni thumbnailovi i operativni snapshot: `{SUZA_PROJECT_ROOT}/output/suza039-youtube/`, uključujući `status.json`. Snapshot nije live stanje.
 
 Sva tri postojeća video ID-a potvrđena su javno dostupna 27. novembra. Ne uploaduj ponovo iste fajlove. Otvoreno je prihvatanje collaba i odluka o javnoj playlisti.
 

@@ -14,7 +14,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 EXPECTED = {'progresivna-suza', 'suza-records', 'suza-tales', 'suza-editorial',
-            'suza-social-design', 'suza-web-studio'}
+            'suza-social-design', 'suza-web-studio', 'suza-events'}
 
 
 def yaml_load(text):

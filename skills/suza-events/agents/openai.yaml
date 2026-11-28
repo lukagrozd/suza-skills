@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suza Events"
+  short_description: "Planiranje, produkcija i finansije Suza događaja"
+  default_prompt: "Koristi $suza-events da pripremiš ili proveriš Suza događaj prema postojećim tabelama i potvrđenim dogovorima."

@@ -1,5 +1,7 @@
 # Istorija i stanje
 
+Projektni dosijei navedeni u ovoj referenci nisu deo paketa skillova. Potraži ih u dostupnom Suza projektu ili povezanom Drive-u; bez njih koristi samo datirani sažetak, bez tvrdnje da su dokazi ponovo pregledani.
+
 Sažetak napravljen 1. oktobra 2026. Dopunjen 2. oktobra javnim sajtom, Instagram uzorkom, drugim kanalima i spoljnim izvorima. Ovo je datirana memorija pregledanih izvora, ne live status svih naloga ili potpuna arhiva.
 
 Najnovije SEO stanje: [odobren nastavak za 85 članaka, trenutno nedovršen](#seo-nastavak-85-clanaka-13-novembar-2026). Ranije dopune: [Balance Croatia 2027 WordPress proba](#balance-croatia-2027-wordpress-proba-12-novembar-2026), [prvih pet uređenih website članaka i odložen nastavak arhive](#seo-i-uredjivanje-prvih-pet-clanaka-12-novembar-2026) i [pregled drugih chatova 12. novembra 2026](#pregled-drugih-chatova-12-novembra-2026).
@@ -20,13 +22,13 @@ Izvor: ovaj chat, Clara Suess press mejl od 20. oktobra 2026, naknadni festivals
 - Korisnik je potom pitao da li možemo da publishujemo. Pokušaj objave odbijen je automatskom proverom pre izvršenja jer aktuelna dostupnost karata nije potvrđena kroz nedostupan prodajni red čekanja. Posle odbijanja ponovo je potvrđen status **Draft**. Zatraženo je izričito prihvatanje tog ograničenja. Korisnik je kasnije, posle ponovnog objašnjenja, rekao „objavljuj”. Novi pokušaj je uspeo: WordPress je prikazao Post published i status Published. Ranija blokada je istorijski događaj, ne trenutni status posta.
 - Datirani navod o manje od 100 karata ostao je jasno pripisan newsletteru od 12. novembra. Nije potvrđeno checkout stanje. Authenticated draft preview imao je canonical `?p=18079` i neispravan draft `datePublished` u postojećoj NewsArticle schemi; posle uspešne objave potvrđeni su ispravan javni self canonical i `datePublished: 2026-11-12T21:35:56+00:00`, uz SEO title/description, jedan H1 i index/follow. Mobilni javni prikaz na 390px nema horizontalno prelivanje. Globalne SEO postavke nisu menjane. Postojeći Imagify panel pokazivao je Invalid API key; nije popravljan.
 
-Lokalni dosije: `/Users/lukagrozd/Documents/ChatGPT/Suza/output/balance-croatia-2027/`. `wordpress-content.html` je sačuvani HTML sa završnim razmacima, `article.md` čitljiva verzija, `seo.json` metapodaci/provere, `sources.md` izvori, a `photos/` originali i web kopije. Prikazi završnog drafta su `preview-spacing-desktop.jpg` i `preview-spacing-mobile.jpg`; dokaz objave je u `published-desktop.jpg` i `published-mobile.jpg`. Ovo je dokaz konkretne probe, ne univerzalni template sa obaveznim brojem materijala.
+Lokalni dosije: `{SUZA_PROJECT_ROOT}/output/balance-croatia-2027/`. `wordpress-content.html` je sačuvani HTML sa završnim razmacima, `article.md` čitljiva verzija, `seo.json` metapodaci/provere, `sources.md` izvori, a `photos/` originali i web kopije. Prikazi završnog drafta su `preview-spacing-desktop.jpg` i `preview-spacing-mobile.jpg`; dokaz objave je u `published-desktop.jpg` i `published-mobile.jpg`. Ovo je dokaz konkretne probe, ne univerzalni template sa obaveznim brojem materijala.
 
 ## SEO nastavak 85 clanaka, 13. novembar 2026
 
 Korisnik je odobrio narednih 35, zatim još najmanje 50 članaka. Za ovu grupu izričito preskočiti **Elevation Series, Progressive Tales i Suza Records release objave**. Dopuniti i urediti tekst gde je potrebno, uz proverene informacije. Ovo nije trajna zabrana rada na tim serijalima u zasebno odobrenom zadatku.
 
-**Rad nije završen.** Pripremljeno je svih 85 paketa u dosijeu `/Users/lukagrozd/Documents/ChatGPT/Suza/seo/narednih-85-2026-11-13/`. `plan-final.json` je aktuelan kompletan plan; `backup.json` čuva originale; `results.json` sadrži **11 potvrđeno sačuvanih** postova iz konačnog obuhvata. Javna završna i mobilna provera još nisu završene. Detaljan status, izvori i sledeći koraci nalaze se u `STATUS.md` u istom dosijeu.
+**Rad nije završen.** Pripremljeno je svih 85 paketa u dosijeu `{SUZA_PROJECT_ROOT}/seo/narednih-85-2026-11-13/`. `plan-final.json` je aktuelan kompletan plan; `backup.json` čuva originale; `results.json` sadrži **11 potvrđeno sačuvanih** postova iz konačnog obuhvata. Javna završna i mobilna provera još nisu završene. Detaljan status, izvori i sledeći koraci nalaze se u `STATUS.md` u istom dosijeu.
 
 Pre nego što je korisnik isključio Suza releases, sačuvano je i 8 release postova: 17736, 17732, 17728, 17724, 17720, 17714, 17184, 16907. Oni su odvojeni od cilja od 85 i nisu vraćani. Posle isključenja ne nastavljati release postove; EANP 16878 nije potvrđeno sačuvan.
 
@@ -48,7 +50,7 @@ Potvrđeno ažurirano i javno provereno svih deset: **17931 Flows Festival 2026*
 - U ovoj temi FitVids ispravno izračunava YouTube 16:9 iz numeričkih atributa 560 × 315. Početna zamena width atributa sa „100%” izazvala je pogrešnih 315% vertikalnog prostora; oba pogođena članka su ispravljena i konačno potvrđena na 56,25%. To je nalaz ove konfiguracije, ne nalog za globalni CSS ili plugin izmenu.
 - Google Search Central dokumentacija proverena ponovo 13. novembra pre grupe. Search Console, novo indeksiranje, pozicije i rast poseta nisu mereni. Učitavanje i raspored playera potvrđeni su; kompletna reprodukcija svakog zapisa nije testirana.
 
-Dosije: `/Users/lukagrozd/Documents/ChatGPT/Suza/seo/narednih-10-2026-11-13/`. [Završni izveštaj](../../../seo/narednih-10-2026-11-13/izvestaj.md) daje svih deset javnih linkova. `backup.json`, `plan.json`, `results.json`, `public-final.json` i `qa.json` čuvaju original, završne verzije i dokaze; `izvori.md` čuva research log. Snimci `1-desktop.png` do `10-desktop.png`, `1-mobile.png` do `10-mobile.png` i `trailer-mobile.png` dokumentuju prikaz.
+Dosije: `{SUZA_PROJECT_ROOT}/seo/narednih-10-2026-11-13/`. Završni izveštaj (projektni dosije: `seo/narednih-10-2026-11-13/izvestaj.md`) daje svih deset javnih linkova. `backup.json`, `plan.json`, `results.json`, `public-final.json` i `qa.json` čuvaju original, završne verzije i dokaze; `izvori.md` čuva research log. Snimci `1-desktop.png` do `10-desktop.png`, `1-mobile.png` do `10-mobile.png` i `trailer-mobile.png` dokumentuju prikaz.
 
 **Mesto nastavka:** sledeći kandidat u pregledanom engleskom redosledu je **82 I Elevation Series with At Dawn, ID 17763**. Ovih deset su završeni. Ne nastavljati ostatak bez novog zahteva; pri nastavku ponovo proveriti redosled i stanje.
 
@@ -74,10 +76,10 @@ Granice dokaza: provere su urađene u prijavljenoj browser sesiji. Embedovi su p
 
 ### Dosije i preostali nalaz
 
-Lokalni dosije: `/Users/lukagrozd/Documents/ChatGPT/Suza/seo/`.
+Lokalni dosije: `{SUZA_PROJECT_ROOT}/seo/`.
 
-- [Prvi SEO prolaz](../../../seo/prvih-5-izvestaj-2026-11-12.md): tačna SEO polja i stanje pre njihovog upisa. To je istorijska faza; kasnija izmena tela ima prednost nad tadašnjom beleškom „nisu rađene izmene podnaslova”.
-- [Završni izveštaj uređivanja](../../../seo/clanci-prvih-5/izvestaj-objavljeno.md) i [odobrene verzije](../../../seo/clanci-prvih-5/pregled-izmena.md).
+- Prvi SEO prolaz (projektni dosije: `seo/prvih-5-izvestaj-2026-11-12.md`): tačna SEO polja i stanje pre njihovog upisa. To je istorijska faza; kasnija izmena tela ima prednost nad tadašnjom beleškom „nisu rađene izmene podnaslova”.
+- Završni izveštaj uređivanja (projektni dosije: `seo/clanci-prvih-5/izvestaj-objavljeno.md`) i odobrene verzije (projektni dosije: `seo/clanci-prvih-5/pregled-izmena.md`).
 - `seo/clanci-prvih-5/backup-pre-uredjivanja.json`: originalni sadržaj; `plan-uredjivanja.json`: plan; `rezultati.json`: sačuvane verzije, javni readback i provere. Fotografije prikaza `1-objavljeno.jpg` do `5-objavljeno.jpg` i `mobilni-pregled.jpg` su u istom folderu.
 - Postojeći Balance SoundCloud player pokazao je 35 stavki, dok zvanična festivalska tracklista navodi 33 trake kompilacije. Tekst prati zvaničnu objavu, a postojeći player je očuvan. Ne menjati broj na osnovu playera bez nove provere izvora.
 
@@ -165,7 +167,7 @@ Pre tvrdnje „radi” pregledaj stvarni kod/UI i relevantnu funkciju. Korisnik 
 
 ## SUZA038 dosije
 
-Folder: /Users/lukagrozd/Documents/ChatGPT/Suza
+Folder: {SUZA_PROJECT_ROOT}
 
 | Fajl | Svrha |
 | --- | --- |
@@ -208,7 +210,7 @@ Stanje kampanje 10. novembra 2026, uneto u skill 11. novembra na korisnikov zaht
 - Canonical tab **Promo List** ažuriran i proveren na **112 jedinstvenih adresa**, u `A3:C114`, sa imenima za obraćanje. Za 42 nova kontakta izvori i vrsta kontakta upisani su u beleške email ćelija. Link i šema liste su u [promo pravilima](suza-records.md#promo-email).
 - Posle korisnikovog „salji”, svih **112 mejlova poslato je pojedinačno** 10. novembra 2026, između **18:17:48 i 18:26:15 CET**. Za svaki su pročitani Gmail primalac, pošiljalac, konačni HTML tekst i SENT status; 112 jedinstvenih Gmail message ID-eva. Pri završnoj proveri nije bilo uočenih povratnih grešaka. To nije dokaz konačne isporuke, čitanja ili DJ podrške; naknadne odgovore i bounce-ove proveri uživo kada se zatraže.
 
-Dosije: `/Users/lukagrozd/Documents/ChatGPT/Suza`.
+Dosije: `{SUZA_PROJECT_ROOT}`.
 
 | Fajl | Uloga |
 | --- | --- |

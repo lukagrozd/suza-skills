@@ -6,11 +6,11 @@ Stanje sačuvano 13. novembra 2026. na izričit zahtev korisnika „updateujes s
 
 ## Gde nastaviti
 
-- Projekat: `/Users/lukagrozd/Documents/ChatGPT/Suza/website-redesign-2026/`.
+- Projekat: `{SUZA_PROJECT_ROOT}/website-redesign-2026/`.
 - Izvor koji se objavljuje: `dist/`, devet HTML stranica i zajednički CSS/JS/assets. Lokalni preview u ovoj sesiji bio je `http://127.0.0.1:4326/`; prvo proveri da li server još radi.
 - Prenosiva naslovna: `Suza-2026.html`, sa ugrađenim resursima i linkovima ka `dist/`. Kod zajedničkih promena headera, stilova ili skripti uskladiti i ovu kopiju.
 - Interni hosting: https://www.progresivnasuza.com/AI-Suza/ . Zaštićen lozinkom; nije javno lansiranje novog glavnog sajta.
-- Lokalni dosije promotivnog karusela: `/Users/lukagrozd/Documents/ChatGPT/Suza/output/suza-website-3-0-social-2026-11-13/`.
+- Lokalni dosije promotivnog karusela: `{SUZA_PROJECT_ROOT}/output/suza-website-3-0-social-2026-11-13/`.
 
 Pre novog rada pročitaj stvarni kod i datirane izvore. Brojevi ispod opisuju snapshot prototipa, ne kompletnu živu WP arhivu niti obećani konačan obim.
 

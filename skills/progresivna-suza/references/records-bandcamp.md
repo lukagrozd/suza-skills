@@ -1,5 +1,7 @@
 # Suza Records: Bandcamp katalog
 
+Projektni dosijei navedeni u ovoj referenci nisu deo paketa skillova. Potraži ih u dostupnom Suza projektu ili povezanom Drive-u; bez njih koristi samo datirani sažetak, bez tvrdnje da su dokazi ponovo pregledani.
+
 ## Dogovor i izvori
 
 Direktne korisničke instrukcije, 23. novembar 2026, iz razgovora o dopuni prijavljenog Bandcamp naloga:
@@ -43,4 +45,4 @@ Neslaganja izvora potvrđena tokom dopune:
 - SUZA033 Proton redosled: **Leaving the Lights (Original Mix) feat. Civen Z**, **Tarab (Original Mix) feat. Carol Brown**, **Leaving the Lights (Jon Towell Remix)**, **Tarab (Carlos Bacchüs Remix)**. ISRC vezuj za verziju, ne za poziciju reda.
 - Pravi kvadratni omot za SUZA032 bio je `Artwork-Main-Square-1.jpg`, za SUZA037 `Artwork-Main-Square-3.jpg`.
 
-Operativni dokazi u Suza projektu: [finalna provera](../../../output/bandcamp-catalog/final-verification.json), [objavljeni URL-ovi](../../../output/bandcamp-catalog/published-releases.json), [live podaci iz tabele za SUZA022–039](../../../output/bandcamp-catalog/live-sheet-releases.json), screenshotovi po izdanju i `output/bandcamp-catalog/catalog-complete-001-038.jpg`. Coil podaci i oba ispravljena broja dodatno su pročitani i javno provereni u ovoj sesiji.
+Operativni dokazi u Suza projektu: finalna provera (projektni dosije: `output/bandcamp-catalog/final-verification.json`), objavljeni URL-ovi (projektni dosije: `output/bandcamp-catalog/published-releases.json`), live podaci iz tabele za SUZA022–039 (projektni dosije: `output/bandcamp-catalog/live-sheet-releases.json`), screenshotovi po izdanju i `output/bandcamp-catalog/catalog-complete-001-038.jpg`. Coil podaci i oba ispravljena broja dodatno su pročitani i javno provereni u ovoj sesiji.
