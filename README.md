@@ -1,82 +1,82 @@
 # Suza Skills
 
-Zajednički postupci, pravila i odobreni primeri za rad na Progresivnoj Suzi. Paket sadrži sedam povezanih skillova za lokalni Codex projekat.
+Shared workflows, rules and approved examples for Progresivna Suza. This package contains seven connected skills for use in a local Codex project.
 
-## Skillovi
+## Skills
 
-| Skill | Šta pokriva |
+| Skill | Scope |
 | --- | --- |
-| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Zajednički ton, identitet, jezici, tačnost, ovlašćenja i povezivanje kompletnog content paketa. |
-| [suza-records](skills/suza-records/SKILL.md) | Masteri, metapodaci, Proton, privatni promo, YouTube, Bandcamp, feedback i finansije labela. |
-| [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales epizode, artist materijali, host/guest trackliste i platformski opisi. |
-| [suza-editorial](skills/suza-editorial/SKILL.md) | Istraživanje vesti, intervjui, Calendar, Recommended i EN/ES članci sa WordPress/SEO paketom. |
-| [suza-social-design](skills/suza-social-design/SKILL.md) | Canva karuseli, DJ set video-karuseli, Reels, captioni, izvozi i odobrene društvene objave. |
-| [suza-events](skills/suza-events/SKILL.md) | Event planiranje, booking, hospitality, produkcija, kamp, promocija, karte, šankovi i završni obračun. |
-| [suza-web-studio](skills/suza-web-studio/SKILL.md) | Website 3.0, interni Studio, kod, CMS, hosting, arhive i jezička integracija. |
+| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared voice, brand identity, languages, accuracy, authorization and coordination of complete content packages. |
+| [suza-records](skills/suza-records/SKILL.md) | Masters, metadata, Proton, private promotion, YouTube, Bandcamp, feedback and label finances. |
+| [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, host/guest tracklists and platform descriptions. |
+| [suza-editorial](skills/suza-editorial/SKILL.md) | News research, interviews, Calendar, Recommended and English/Spanish articles with WordPress and SEO preparation. |
+| [suza-social-design](skills/suza-social-design/SKILL.md) | Canva carousels, DJ set video carousels, Reels, captions, exports and authorized social publishing. |
+| [suza-events](skills/suza-events/SKILL.md) | Event planning, booking, hospitality, production, camping, promotion, tickets, bars and final reconciliation. |
+| [suza-web-studio](skills/suza-web-studio/SKILL.md) | Website 3.0, the internal Studio, code, CMS, hosting, archives and language integration. |
 
-## Lokalno korišćenje
+## Local setup
 
-Potrebni su Git i pristup privatnom repozitorijumu. Za rad sa sadržajem potrebni su i odgovarajući nalozi i pristupi servisima koje zadatak koristi.
+You need Git and access to this private repository. Tasks involving external services also require the appropriate accounts and permissions.
 
 ```bash
 git clone https://github.com/lukagrozd/suza-skills.git
 cd suza-skills
 ```
 
-Otvori preuzeti folder kao projekat u Codexu. [AGENTS.md](AGENTS.md) upućuje na lokalne skillove i njihova zajednička pravila. Ovaj način rada ne zahteva kopiranje pojedinačnih skillova u globalni folder.
+Open the downloaded folder as a project in Codex. [AGENTS.md](AGENTS.md) points to the local skills and their shared rules. This setup does not require copying individual skills into a global skills folder.
 
-Zadrži ceo paket zajedno: specijalizovani skillovi koriste relativne linkove prema zajedničkoj osnovi. Ako Codexu eksplicitno navodiš skill, možeš navesti njegovu putanju, na primer `skills/suza-events/SKILL.md`.
+Keep the entire package together: specialist skills use relative links to the shared foundation. To request a skill explicitly, provide its path, such as `skills/suza-events/SKILL.md`.
 
-Primeri zahteva:
+Example requests:
 
-- „Pripremi SoundCloud opise za ovu Tales epizodu. Materijali su u priloženom briefu.”
-- „Pripremi promo paket za ovo izdanje, bez slanja.”
-- „Završi content za ovu vest; WordPress neka ostane draft.”
-- „Proveri plan događaja i izdvoji blokade i sledeće korake.”
-- „Usaglasi event obračun i odvoji gotovinu, robu i potraživanja.”
+- “Prepare the SoundCloud descriptions for this Tales episode using the attached brief.”
+- “Prepare the promo package for this release without sending it.”
+- “Complete the content package for this story; keep WordPress as a draft.”
+- “Review the event plan and identify blockers and next steps.”
+- “Reconcile the event accounts, separating cash, inventory and receivables.”
 
-## Izvori, pristupi i statusi
+## Sources, access and status
 
-Google Sheets i Drive ostaju operativni izvori podataka i fajlova. Skill opisuje postupak i format; ne daje automatski pristup tabelama, Canvi, WordPressu, mejlu ili drugim servisima. Svaki član povezuje svoj nalog i koristi dodeljena ovlašćenja.
+Google Sheets and Drive remain the operational sources for data and files. A skill describes the workflow and format; it does not automatically grant access to spreadsheets, Canva, WordPress, email or other services. Each team member connects their own accounts and uses their assigned permissions.
 
-U repozitorijumu se nalaze reference i asseti potrebni za postupke. Pojedini istorijski dosijei, audio fajlovi, izvorni kod sajta i dokazi objava ostaju u radnom projektu ili Drive-u. Njihovo odsustvo nije dokaz da posao nikada nije urađen; za konkretan nastavak treba pronaći aktuelni izvor.
+The repository includes workflow references and assets. Some historical project records, audio files, website source code and publication evidence remain in the working project or Drive. Their absence here does not mean the work was never completed; find the current source before continuing a specific task.
 
-Event reference potiču iz operativnih i finansijskih tabela za Turiju 2022. i Avanturiju 2023. Sačuvane su struktura i granice pregleda. Stare cene, raspoloživost, zaduženja i dogovori nisu potvrde za novo izdanje, niti su istorijski finansijski rezultati ovim paketom auditovani.
+The event references come from the operational and financial spreadsheets for Turija 2022 and Avanturija 2023. They preserve the source structure and the limits of the review. Historical prices, availability, assignments and agreements are not confirmations for a new edition. This package does not constitute an audit of the historical financial results.
 
-Pripremljeno, odobreno, sačuvano, poslato i objavljeno imaju različita značenja. Konkretni nalog i postojeća ovlašćenja određuju koje akcije treba izvršiti. „Završi content” prati definiciju iz zajedničkog skilla, uključujući dogovoreni WordPress status i povezane kanale.
+Prepared, approved, saved, sent and published are distinct states. The specific request and existing authorization determine which actions to execute. “Complete the content package” follows the definition of “završi content” in the shared skill, including the agreed WordPress status and associated channels.
 
-## Struktura i održavanje
+## Structure and maintenance
 
-| Lokacija | Sadržaj |
+| Location | Contents |
 | --- | --- |
-| `AGENTS.md` | Izbor lokalnog skilla za zadatak. |
-| `skills/<naziv>/SKILL.md` | Ulaz, postupak, isporuka i reference određene oblasti. |
-| `skills/<naziv>/agents/openai.yaml` | Naziv, opis i primer pozivanja skilla. |
-| `skills/progresivna-suza/references/` | Zajednička pravila, ton, formati, primeri i datirani kontekst. |
-| `skills/progresivna-suza/assets/` | Zajednički odobreni vizuelni i drugi asseti. |
-| `skills/suza-events/references/` | Event izvori, operativni postupak i finansije. |
+| `AGENTS.md` | Routes tasks to the appropriate local skill. |
+| `skills/<name>/SKILL.md` | Domain inputs, workflow, deliverables and references. |
+| `skills/<name>/agents/openai.yaml` | Display name, description and example invocation. |
+| `skills/progresivna-suza/references/` | Shared rules, voice, formats, examples and dated context. |
+| `skills/progresivna-suza/assets/` | Shared approved visual and other assets. |
+| `skills/suza-events/references/` | Event sources, operational workflow and finances. |
 
-Zajedničko pravilo menjaj na jednom mestu, u odgovarajućoj referenci. Specifičan postupak menjaj u njegovoj oblasti. Zabeleži datum i izvor nove potvrđene odluke; predlog nije usvojeno pravilo. Aktuelne statuse čuvaj u dosijeu konkretnog posla. Privatne liste, vaučer kodove i pristupne podatke čuvaj u odgovarajućim operativnim izvorima.
+Maintain each shared rule in one place, in its relevant reference. Update domain-specific workflows within their own area. Record the date and source of each confirmed decision; a proposal is not an adopted rule. Keep live status in the relevant project record. Store private lists, voucher codes and credentials in the appropriate operational sources.
 
-## Provera i ažuriranje
+## Validation and updates
 
-Za proveru je potreban Python 3. Validator koristi PyYAML ako je dostupan, a inače Ruby sa standardnom YAML bibliotekom.
+Validation requires Python 3. The validator uses PyYAML when available, or Ruby with its standard YAML library as a fallback.
 
-Iz korena repozitorijuma pokreni:
+From the repository root, run:
 
 ```bash
 python3 skills/progresivna-suza/scripts/validate_skills.py
 ```
 
-Provera obuhvata sedam skillova, njihove YAML metapodatke i lokalne linkove prema fajlovima i odeljcima. Ne potvrđuje pristup servisima, kvalitet konkretnog copy-ja ili izvršenu objavu. Pre čuvanja promene proveri i njeno ponašanje na odgovarajućem zadatku.
+The check covers all seven skills, their YAML metadata and local links to files and sections. It does not verify service access, the quality of a particular draft or successful publication. Before saving a change, also check its behavior on a relevant task.
 
-Pre novog rada preuzmi poslednju verziju kada nemaš nezabeleženih lokalnih izmena:
+Before starting new work, get the latest version when you have no uncommitted local changes:
 
 ```bash
 git pull --ff-only
 ```
 
-Posle izmene i uspešne provere pregledaj promene, pa ih zabeleži i pošalji:
+After editing and successful validation, review, commit and push the changes:
 
 ```bash
 git diff -- AGENTS.md README.md skills/
@@ -86,6 +86,6 @@ git commit -m "Update Suza skills"
 git push
 ```
 
-Dodaj samo fajlove koji pripadaju paketu skillova. Ako imaš lokalne izmene ili Git prijavi konflikt, prvo usaglasi konkretne izmene; nemoj ih prepisivati prinudnim push-om. Za paralelan timski rad koristi zasebnu granu i pull request.
+Stage only files belonging to the skills package. If you have local changes or Git reports a conflict, reconcile those changes first instead of overwriting them with a force push. For parallel team work, use a separate branch and a pull request.
 
-Ostali članovi preuzimaju novu verziju pomoću `git pull --ff-only`. Promene napravljene u zasebno instaliranoj ChatGPT kopiji skilla nisu automatski promena ovog repozitorijuma, kao što ni lokalni commit nije automatska izmena te instalirane kopije.
+Other team members get the new version with `git pull --ff-only`. Changes to a separately installed ChatGPT copy of a skill do not automatically update this repository, and a local commit does not automatically update that installed copy.
