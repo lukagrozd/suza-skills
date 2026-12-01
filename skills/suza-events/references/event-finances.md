@@ -1,41 +1,41 @@
-# Event finansije i završni obračun
+# Event finances and final reconciliation
 
-## Obuhvat i izvori
+## Scope and sources
 
-Utvrdi događaj, godinu, valutu, period, relevantne blokove, kurs i šta korisnik želi: budžet, pregled uplata, finansijski rezultat ili konačno usaglašavanje. Prvo pročitaj metapodatke, zaglavlja i ograničene aktuelne opsege. Za zaključak o celom događaju pregledaj kompletne relevantne detalje i formule, ne samo sačuvane početne redove ili naslov „Finalni obračun”.
+Establish event, year, currency, period, relevant blocks, exchange rate and goal: budget, payment overview, financial result or final reconciliation. Read metadata, headers and bounded current ranges first. For whole-event conclusions, inspect all relevant details/formulas, not merely saved initial rows or a “Final reconciliation” heading.
 
-Postojeći blokovi sa subtotalima, detaljima, finansiranjem i prihodima nisu jedna ravna tabela. Sačuvaj njihovu strukturu. Ne menjaj izvornu tabelu niti pravi konkurentsku bez naloga. Neprovereni zbir predstavi kao „navedeno u tabeli”, uz konkretan opseg i ograničenje.
+Blocks of subtotals, details, funding and revenue are not one flat table. Preserve structure. Do not change the source or create a competing spreadsheet without instruction. Describe unchecked totals as “listed in the spreadsheet”, with exact range and limitation.
 
-## Trošak, finansiranje i novčani tok
+## Costs, funding and cash flow
 
-Razlikuj planirani, ponuđeni, dogovoreni, obračunati i plaćeni trošak. Poveži kategoriju, opis, dobavljača, iznos/valutu, potvrdu, platioca, datum i status. Avans i konačni račun ne sabiraj kao dva puna troška.
+Distinguish planned, quoted, agreed, accrued and paid costs. Connect category, description, supplier, amount/currency, confirmation, payer, date and status. Do not count a deposit and final invoice as two full costs.
 
-Odvojeno vodi ko finansira događaj, šta je njegov ulog/pozajmica/donacija, šta je direktno platio, šta mu je vraćeno i šta ostaje. Ne označavaj svaki ulaz novca kao prihod od događaja. Ne sabiraj lično plaćanje i odgovarajući trošak kao dva troška. Povraćaj ulaganja i raspodela dobiti zavise od potvrđenog dogovora, ne od imena u koloni „Budžet”.
+Track separately who funds the event, their contribution/loan/donation, direct payments, repayments and outstanding balance. Not every incoming amount is event revenue. Do not count personal payment and its corresponding expense twice. Investment repayment and profit allocation depend on confirmed agreement, not a name in a Budget column.
 
-Razlikuj rezultat događaja od gotovine koja trenutno postoji i od obaveza među učesnicima. Pripadnost prihoda Suzi, Salašu ili drugom partneru mora biti potvrđena; ukupan promet događaja nije automatski prihod Suze. Ne izmišljaj procente, poreze, dug ili ugovorenu podelu.
+Separate event result, current cash and obligations between participants. Ownership of revenue by Suza, Salaš or another partner must be confirmed; total turnover is not automatically Suza revenue. Do not invent percentages, taxes, debt or agreed splits.
 
-## Karte i prihod
+## Tickets and revenue
 
-Usaglasi prodajni kanal, fazu i tip karte, broj prodaja, refundacije/storniranja, bruto iznos, naknade i stvarno primljene isplate kada podaci postoje. Razlikuj online prodaju, prodaju na ulazu i goste. Dnevna, dvodnevna, kamp i kombinovana karta nisu iste jedinice. Ne sabiraj kamp dodatak i osnovnu kartu kao dve osobe; bez odgovarajućeg evidencionog osnova ne računaj jedinstvene posetioce.
+Reconcile channel, phase/type, sales count, refunds/cancellations, gross amounts, fees and actual payouts when available. Distinguish online, door and guests. Day, two-day, camping and combined tickets are different units. Do not count a camping supplement and base ticket as two people; do not calculate unique visitors without a suitable record basis.
 
-Ne dodaj online prihod dvaput kroz izveštaj platforme i zbirnu isplatu. Navedenu cenu ne koristi da rekonstruišeš prihod ako postoje različite faze, popusti ili storniranja. Ne predstavljaj naknadno naplaćene recke ili merch kao već uključene bez provere.
+Do not double-count online revenue through platform reports and aggregate payouts. Do not reconstruct revenue from a listed price when phases, discounts or cancellations differ. Verify whether later-collected bar tabs or merch are already included.
 
-## Šankovi i roba
+## Bars and stock
 
-Poveži početno stanje, naknadnu nabavku, prenose između šankova, ostatak, povrat dobavljaču, otpis i evidentiranu potrošnju. Jedinice vode odvojeno: komad/paket, litri, boce i točenje. Za žestinu potvrdi zapreminu boce, meru porcije i cenovnu osnovu pre preračuna; stare tabele nisu dovoljna specifikacija za novi šank.
+Connect opening stock, additional purchases, inter-bar transfers, remainder, supplier returns, write-offs and recorded consumption. Keep units separate: item/package, liters, bottles and servings. For spirits, confirm bottle capacity, serving measure and pricing basis before conversion; old tables do not specify a new bar.
 
-Razlikuj obračunsku vrednost utrošene/prodate robe, naplaćeni keš/kartice, recke, vaučere, besplatnu potrošnju i rashod. Recka je potraživanje do naplate, ne automatski keš; vaučer i potrošnja ekipe nisu automatski dodatni prihod. Neophodno je proveriti šta postojeća kolona „Prodato” uključuje.
+Distinguish calculated value of consumed/sold stock, cash/card receipts, tabs, vouchers, free consumption and write-offs. A tab is a receivable until paid, not cash; vouchers/team consumption are not automatically extra revenue. Verify what the existing “Prodato” (Sold) column includes.
 
-Ostatak robe vodi po količini, vlasniku i osnovu vrednovanja. Prodajna vrednost nije automatski nabavna vrednost niti gotovina, a preneta roba nije nova kupovina. Količine bez jasnog zaglavlja/znaka ostavi za razjašnjenje. Sačuvaj razliku po šankovima, danima i odgovornim osobama.
+Track remaining stock by quantity, owner and valuation basis. Retail value is not automatically purchase cost or cash; transferred stock is not a new purchase. Leave quantities without clear headers/signs for clarification. Preserve distinctions by bar, day and responsible person.
 
-## Zbir i zatvaranje
+## Totals and closing
 
-Pre usaglašenog zaključka:
+Before a reconciled conclusion:
 
-1. Proveri da detalji i subtotali nisu sabrani dvaput, da dodatne stavke nisu izostavljene i da formule obuhvataju stvaran opseg.
-2. Potvrdi valute i istorijski kurs za svaki preračun. Ne koristi današnji kurs za stari obračun bez zahteva; ako iznos ne odgovara navedenom kursu, prikaži neslaganje umesto tihog popravljanja.
-3. Usaglasi prihode karata i drugih izvora sa naplatom i pripadnošću; donacije i namenski humanitarni novac izdvoji prema potvrđenoj nameni.
-4. Usaglasi šankove i zalihe, naknadnu naplatu, preostala potraživanja, troškove i plaćanja.
-5. Uporedi uloge/platioce, povraćaje i preostale obaveze bez poistovećivanja toga sa profitom/gubitkom događaja.
+1. Check that details/subtotals are not counted twice, additions are included and formulas cover actual ranges.
+2. Confirm currencies and historical exchange rates per conversion. Do not use today's rate for old accounts without request; show mismatches against listed rates instead of silently fixing them.
+3. Reconcile ticket/other revenue with collections and ownership; separate donations and earmarked charitable money by confirmed purpose.
+4. Reconcile bars/inventory, later collections, receivables, costs and payments.
+5. Compare contributions/payers, repayments and remaining obligations without equating these with event profit/loss.
 
-Vrati pregled potvrđenih iznosa, otvorenih razlika, pretpostavki i nedostajućih dokaza. „Finansijski rezultat”, „stanje gotovine”, „roba na stanju” i „dugovanja/potraživanja” drži odvojeno. Za plan novog događaja koristi stare kategorije kao iskustvo, a iznose kao istorijske reference dok ne postoje nove ponude i potvrđeni uslovi.
+Return confirmed amounts, open differences, assumptions and missing evidence. Keep financial result, cash balance, stock and payables/receivables separate. For a new event, use old categories as experience and old amounts as historical references until new quotes/terms are confirmed.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Suza Social & Design"
-  short_description: "Canva karuseli, video formati i social copy"
-  default_prompt: "Koristi $suza-social-design za odgovarajući Suza zadatak prema potvrđenim pravilima."
+  short_description: "Canva carousels, video formats and social copy"
+  default_prompt: "Use $suza-social-design for the relevant Suza task under the confirmed rules."

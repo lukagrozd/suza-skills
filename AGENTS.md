@@ -1,13 +1,13 @@
 # Suza
 
-Za Suza zadatke koristi lokalne skillove iz `skills/`. Ako je skill već učitan, ne ponavljaj učitavanje niti se vraćaj u petlju izbora.
+For Suza tasks, use the local skills in `skills/`. If a skill is already loaded, do not reload it or restart the selection loop.
 
-- `skills/progresivna-suza/SKILL.md`: zajednička pravila, ton i povezivanje kompletnog content paketa.
-- `skills/suza-records/SKILL.md`: izdanja, distribucija, privatni promo, katalog i finansije.
-- `skills/suza-tales/SKILL.md`: epizode, trackliste i platformski opisi.
-- `skills/suza-editorial/SKILL.md`: istraživanje, članci, intervjui, Calendar, Recommended i WordPress/SEO.
-- `skills/suza-social-design/SKILL.md`: Canva, video-karuseli, captioni i društveni kanali.
-- `skills/suza-events/SKILL.md`: događaji, produkcija, hospitality, kamp, karte, šankovi i event finansije.
-- `skills/suza-web-studio/SKILL.md`: Website 3.0, interni Studio i tehnička arhiva.
+- `skills/progresivna-suza/SKILL.md`: shared rules, voice and coordination of complete content packages.
+- `skills/suza-records/SKILL.md`: releases, distribution, private promotion, catalog and finances.
+- `skills/suza-tales/SKILL.md`: episodes, tracklists and platform descriptions.
+- `skills/suza-editorial/SKILL.md`: research, articles, interviews, Calendar, Recommended and WordPress/SEO.
+- `skills/suza-social-design/SKILL.md`: Canva, video carousels, captions and social channels.
+- `skills/suza-events/SKILL.md`: events, production, hospitality, camping, tickets, bars and event finances.
+- `skills/suza-web-studio/SKILL.md`: Website 3.0, internal Studio and technical archive.
 
-Učitaj zajedničku osnovu i samo relevantnu oblast. Zajedničke reference i asseti ostaju u `skills/progresivna-suza/`; event postupci i mapa četiri istorijske tabele su u `skills/suza-events/references/`. Čuvaj jedan izvor za svako pravilo. Za konkretan nastavak proveri aktuelni dosije; datirani primer nije live status. Poštuj obim i ovlašćenja iz korisnikovog zahteva i zajedničkih pravila.
+Load the shared foundation and only the relevant domain. Shared references and assets stay in `skills/progresivna-suza/`; event procedures and the map of four historical spreadsheets are in `skills/suza-events/references/`. Keep one source for each rule. To resume specific work, check its current project record; a dated example is not live status. Respect the scope and authorization in the user's request and shared rules.

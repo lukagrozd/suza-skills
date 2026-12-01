@@ -1,59 +1,59 @@
-# Suza Records: prodaja i finansije
+# Suza Records: sales and finances
 
-Dogovor i početna provera: 23. novembar 2026, razgovor o izvlačenju prodaje i sređivanju finansijske tabele. Poslednja korisnikova instrukcija: sačuvati ovaj postupak za buduća ažuriranja; Label Engine se više ne koristi i ne proverava se ponovo.
+Agreement and initial verification: November 23, 2026, in the sales extraction/financial spreadsheet conversation. Latest user instruction: save this procedure for future updates; Label Engine is no longer used or rechecked.
 
-## Kanonska tabela i izgled
+## Canonical spreadsheet and appearance
 
 [Suza Records](https://docs.google.com/spreadsheets/d/1gmI6im5SiPCN-lu4_INZ8XUZ1TCUIkqy5kD7WTICvMY/edit), spreadsheet ID `1gmI6im5SiPCN-lu4_INZ8XUZ1TCUIkqy5kD7WTICvMY`.
 
-- **Sales**, sheetId `311123202`: prodaja po izdanju. Raniji nazivi istog taba: „Prodaja po izdanju” i „Sales by Release”.
-- **Finances**, sheetId `1200013366`: tantijeme, Bandcamp prihodi, istorijske Label Engine isplate i troškovi. Raniji naziv: „Sales ”, sa razmakom na kraju.
-- Nazive i raspored ponovo pročitaj iz metadata pre izmene. Tab „Sales Old” je korisnik obrisao; nijedan aktivan tab ne sme zavisiti od njega.
-- Ažuriraj postojeći Google Sheet nativnim Google konektorom. Koristi Google Workspace/Sheets veštine; ne pravi novu kopiju radne knjige za rutinsko ažuriranje.
-- Sav sadržaj tabele je na **engleskom**. Sa korisnikom razgovaraj na srpskom.
-- Sačuvaj stil ostalih tabova: Calibri 10, tamnosiva zaglavlja sa belim tekstom, srednjesivi total redovi, crne ivice tabela i odgovarajuća poravnanja. Proveri čitljivost u nativnom prikazu.
-- Sales nema status kolonu, posebnu kolonu za kupovine celih EP-jeva niti novčane iznose. Novac pripada tabu Finances.
+- **Sales**, sheetId `311123202`: sales per release. Earlier names of this tab: “Prodaja po izdanju” (sales by release) and “Sales by Release”.
+- **Finances**, sheetId `1200013366`: royalties, Bandcamp revenue, historical Label Engine payouts and costs. Earlier name: “Sales ” with a trailing space.
+- Reread names/layout from metadata before editing. The user deleted “Sales Old”; no active tab may depend on it.
+- Update the existing Google Sheet through the native connector. Use Google Workspace/Sheets skills; do not create a new workbook for routine updates.
+- All spreadsheet content is in **English**. Speak Serbian with the user.
+- Preserve other tabs' style: Calibri 10, dark-gray headers with white text, medium-gray total rows, black table borders and suitable alignment. Check native readability.
+- Sales has no status column, separate full-EP purchase column or monetary amounts. Money belongs in Finances.
 
-## Label Engine: zamrznuta istorija
+## Label Engine: frozen history
 
-**Ne koristi se više. Pri budućim ažuriranjima ne pristupaj Label Engineu, ne pretražuj stare mejlove i ne proveravaj njegove cifre ponovo, osim na nov izričit zahtev korisnika.** Ova instrukcija zamenjuje raniji postupak provere starih reportova u Suzinom Gmailu.
+**No longer used. Do not access Label Engine, search old emails or recheck its figures during future updates unless the user explicitly requests it anew.** This supersedes the previous procedure of checking old reports in Suza's Gmail.
 
-- Količine za SUZA001–SUZA007 su obični brojevi: **42, 73, 69, 10, 132, 35, 11**; ukupno **372 trake**. Nema formula ka arhivskom tabu.
-- Finances čuva **296,56 EUR** kao fiksnu istorijsku vrednost. Ne povezuj taj iznos sa drugim tabom i ne dodaj ga ponovo prilikom osvežavanja Proton/Bandcamp podataka.
-- Sačuvaj postojeću napomenu o poreklu: četiri zabeležene EUR isplate su 53,00 + 161,96 + 61,52 + 20,08. Za poslednje tri je 23.11.2026. pronađena potvrda; EUR protivvrednost prve isplate od 53,00 nije potvrđena, dok je mejl potvrdio 56,69 USD. Ne predstavljaj zamrznuti EUR zbir kao potpuno verifikovan ili kao ukupno zarađene tantijeme.
-- Postojeće izvore i beleške možeš zadržati; njihovo postojanje nije zahtev za novu proveru.
+- SUZA001–SUZA007 quantities are plain numbers: **42, 73, 69, 10, 132, 35, 11**, totaling **372 tracks**. No formulas referencing an archive tab.
+- Finances retains **EUR 296.56** as a fixed historical value. Do not link it to another tab or add it again when refreshing Proton/Bandcamp.
+- Preserve the provenance note: four recorded EUR payouts are 53.00 + 161.96 + 61.52 + 20.08. The last three were confirmed November 23, 2026; the first EUR 53.00 equivalent was unconfirmed, while email confirmed USD 56.69. Do not present the frozen EUR total as fully verified or total earned royalties.
+- Existing sources/notes may remain; their presence is not a request for a new check.
 
-## Sales: sve količine u trakama
+## Sales: all quantities in tracks
 
-Kolone dogovorene 23.11.2026:
+Columns agreed November 23, 2026:
 
 `Catalog | Release | Release Date | Proton Track Sales | Label Engine Track Sales | Bandcamp Track Sales | Total Track Sales | Proton Streams`
 
-1. **Proton:** u prijavljenom SoundSystemu otvori [label Performance](https://soundsystem.protonradio.com/main.php?tab=labels&label_id=3111#performance), odaberi Releases, sve prodavnice i zemlje i ceo period od 01.01.2022. do poslednjeg dostupnog dana. Podrazumevani period je poslednjih šest meseci i nije lifetime zbir. Prikaži sve redove, ne samo prvih deset. Zabeleži stvarni datum preseka.
-2. **Bandcamp:** na [Sales stats](https://progresivnasuza.bandcamp.com/stats#zsales) izaberi all-time i all. Izvuci kupovine celih izdanja i kupovine pojedinačnih traka, pa ih poveži sa izdanjima.
-3. **Obavezna konverzija:** `Bandcamp Track Sales = broj kupovina celog izdanja × broj traka na tom izdanju + pojedinačno kupljene trake`. Broj traka proveri na Bandcamp tracklisti izdanja koja imaju EP prodaju. Ne pretpostavljaj isti broj traka za svaki EP. Ne koristi downloads umesto purchases i ne broji ponovo trake preuzete u sklopu kupljenog EP-ja.
-4. Prikaži jednu Bandcamp količinu u trakama. Primer: Hobin Rude, Dies Melior, 5 kupovina EP-ja sa 3 trake + 4 pojedinačne kupovine = **19 traka**. Realize na Bandcampu ima 2 trake, dok većina tada proverenih EP-jeva ima 3. Sačuvaj objašnjenje računice u cell note kada pomaže proveri.
-5. `Total Track Sales = Proton + istorijski Label Engine + Bandcamp`. Streamovi ostaju odvojeni. Ne dodaj stare Proton/Bandcamp zbirove preko novih all-time brojeva.
-6. Povezuj po nazivu i izvođaču kada se kataloški brojevi razlikuju. Potvrđeno 23.11.2026: Bandcamp Vortex nosi `[SUZA018]`, ali odgovara Proton SUZA017. Proton SUZA030 = Double Absence, SUZA031 = Frozen Memories; u planu izdanja oznake su obrnute. Ne menjaj izvorni katalog niti plan samostalno; sačuvaj napomenu.
-7. Nula znači da pregledani izvor nema prodaju za izdanje; prazno polje može značiti nedostupan period ili neprimenjiv podatak. Ne izmišljaj prodaju za buduća izdanja.
+1. **Proton:** in signed-in SoundSystem, open [label Performance](https://soundsystem.protonradio.com/main.php?tab=labels&label_id=3111#performance), choose Releases, all stores/countries and the entire period from January 1, 2022 to the latest available day. The default last six months is not lifetime. Display all rows, not just ten. Record the actual cutoff.
+2. **Bandcamp:** on [Sales stats](https://progresivnasuza.bandcamp.com/stats#zsales), choose all-time and all. Extract full-release and individual-track purchases and match releases.
+3. **Required conversion:** `Bandcamp Track Sales = full-release purchases × tracks on that release + individually purchased tracks`. Check track counts on Bandcamp for releases with EP sales; do not assume identical counts. Use purchases, not downloads; do not recount tracks downloaded within a purchased EP.
+4. Show one Bandcamp quantity in tracks. Example: Hobin Rude, Dies Melior, 5 EP purchases × 3 tracks + 4 individual purchases = **19 tracks**. Realize has 2 tracks on Bandcamp; most other EPs checked then had 3. Add calculation explanations in cell notes when useful.
+5. `Total Track Sales = Proton + historical Label Engine + Bandcamp`. Keep streams separate. Do not add old Proton/Bandcamp totals to new all-time totals.
+6. Match title/artist when catalog numbers differ. Confirmed November 23, 2026: Bandcamp Vortex carried `[SUZA018]` but corresponded to Proton SUZA017. Proton SUZA030 = Double Absence, SUZA031 = Frozen Memories; the release plan reverses these. Do not independently change source catalog/plan; retain a note.
+7. Zero means the reviewed source has no sales for that release; blank may mean an unavailable period or inapplicable data. Do not invent sales for future releases.
 
-Datirani kontrolni zbir, nije trajna ciljna vrednost: Proton do 22.11.2026. **2.721 traka**, Bandcamp all-time do 23.11.2026. **135 traka**, Label Engine **372**, ukupno **3.228**; Proton Performance prikazao je **241.610 streamova**. Nove rezultate proveravaj prema novom izveštaju, bez vraćanja na ove stare brojeve.
+Dated control totals, not permanent targets: Proton through November 22, 2026 **2,721 tracks**, Bandcamp all-time through November 23 **135 tracks**, Label Engine **372**, total **3,228**; Proton Performance showed **241,610 streams**. Verify new results against new reports, without reverting to these old numbers.
 
-## Finances: prihod, isplata i valuta
+## Finances: revenue, payout and currency
 
-- **Proton finansije** uzimaj iz [Accounts → Royalties](https://soundsystem.protonradio.com/main.php?tab=accounts#royalties-tab), ne iz Performance količina. Pročitaj sve dostupne kvartale i njihove statement linkove. Razlikuj obračunate tantijeme, iznose koje Proton označava kao plaćene i iznose koji čekaju isplatu. Ne prikazuj neobjavljen kvartal kao potvrđenu nulu.
-- Sačuvaj originalni unos uz provereni iznos i razliku kada koriguješ broj. Izvori su dostupni direktno u tabeli. Podaci označeni PAID na Protonu nisu sami po sebi dokaz neto priliva na banku posle PayPal/FX troškova.
-- **Bandcamp finansije:** na [Tools → Sales Reports](https://progresivnasuza.bandcamp.com/tools#sales) izvezi Revenue summary za ceo period, All items, Worldwide. Izvoz je CSV; u proveri 23.11.2026. koristio je UTF-16. Saberi po valuti, bez duplog sabiranja total redova.
-- Razlikuj `Gross revenue` sa porezom, porez, prodaju bez poreza, Bandcamp revenue share, payment processor fees, collection society share i `Net revenue`. Bandcamp Sales stats nije neto prihod. Net revenue iz izvoza nije automatski potvrđena isplata na račun.
-- USD i EUR vodi odvojeno. Ne sabiraj valute i ne izmišljaj kurs ili profit. Ako korisnik naknadno traži konverziju, dogovori/proveri osnov i datum kursa za taj zadatak.
-- Sačuvaj sve troškove koje je korisnik uneo. Dodatne neoznačene iznose ne tumači sam kao troškove, povraćaj ili učešće drugog lica. U početnoj tabeli je 38 troškova ukupno **1.807 EUR**, a dodatnih **171 EUR** bilo je neoznačeno i izdvojeno iz zbira troškova.
-- Zadrži formule unutar aktivnog taba za zbirove i obračune; Label Engine osnovne vrednosti ostaju fiksne. Locale je `sr_RS`: višeargumentne formule koriste `;`, npr. `=ROUND(D19-C19;2)`. Posle izmene proveri efektivne vrednosti i greške formula.
+- Obtain **Proton finances** from [Accounts → Royalties](https://soundsystem.protonradio.com/main.php?tab=accounts#royalties-tab), not Performance quantities. Read all available quarters and statement links. Distinguish accrued royalties, amounts Proton marks paid and pending amounts. An unpublished quarter is not a confirmed zero.
+- When correcting a figure, retain the original alongside verified amount and difference. Sources are linked in the spreadsheet. Proton PAID does not itself prove net bank receipt after PayPal/FX fees.
+- **Bandcamp finances:** at [Tools → Sales Reports](https://progresivnasuza.bandcamp.com/tools#sales), export Revenue summary for the entire period, All items, Worldwide. The CSV used UTF-16 in the November 23 check. Sum per currency without double-counting totals.
+- Distinguish tax-inclusive `Gross revenue`, tax, tax-exclusive sales, Bandcamp revenue share, payment processor fees, collection society share and `Net revenue`. Sales stats are not net revenue. Exported Net revenue does not automatically prove a payout to the account.
+- Keep USD and EUR separate. Do not add currencies or invent exchange rates/profit. If conversion is later requested, agree/verify its basis and rate date for that task.
+- Preserve all user-entered costs. Do not independently classify unlabeled amounts as costs, refunds or another person's contribution. The initial spreadsheet had 38 costs totaling **EUR 1,807**; another **EUR 171** was unlabeled and excluded from costs.
+- Keep totals/calculation formulas within active tabs; Label Engine base values stay fixed. Locale is `sr_RS`: multi-argument formulas use `;`, e.g. `=ROUND(D19-C19;2)`. Check effective values and formula errors after edits.
 
-### Provereno stanje 23.11.2026.
+### Verified status, November 23, 2026
 
-- Proton: 17 kvartala, 2022 Q3–2026 Q3, ukupno **1.696,47 USD**. Od toga PAID **1.442,13 USD**, PENDING **254,34 USD** za Q3 2026.
-- Ispravke početnog unosa: 2023 Q4 **59,98 → 56,98 USD**, 2024 Q3 **119,15 → 119,03 USD**. Ukupna korekcija **−3,12 USD**. Pri sledećem osvežavanju proveri aktuelne izvore, ne dodaj korekciju drugi put.
-- Bandcamp, 01.12.2021–23.11.2026, 43 stavke, sve EUR: gross sa porezom **294,90**, porez **25,90**, prodaja bez poreza **269,00**, Bandcamp share **40,05**, processing fees **17,36**, collection society share **0,00**, neto **211,59**. Ranijih **185 EUR** sačuvano je samo za poređenje jer period i osnov nisu bili dokumentovani.
-- Gornji finansijski iznosi su datirani rezultati, ne fiksne vrednosti za buduće Proton/Bandcamp izveštaje. Samo Label Engine ostaje zamrznuta istorija po korisnikovoj instrukciji.
+- Proton: 17 quarters, 2022 Q3–2026 Q3, total **USD 1,696.47**. PAID **USD 1,442.13**, PENDING **USD 254.34** for Q3 2026.
+- Initial-entry corrections: 2023 Q4 **59.98 → 56.98 USD**, 2024 Q3 **119.15 → 119.03 USD**, total correction **−3.12 USD**. Next refresh uses current sources; do not apply the correction twice.
+- Bandcamp, December 1, 2021–November 23, 2026, 43 items, all EUR: gross including tax **294.90**, tax **25.90**, sales excluding tax **269.00**, Bandcamp share **40.05**, processing **17.36**, collection society **0.00**, net **211.59**. Earlier **EUR 185** retained only for comparison because its period/basis were undocumented.
+- These are dated results, not fixed values for future Proton/Bandcamp reports. Only Label Engine remains frozen by user instruction.
 
-Zahtev da se postupak sačuva u skill nije nalog za automatska ili periodična ažuriranja. Kada korisnik zatraži sledeće osvežavanje, menjaj samo tražene tabove i proveri nativni readback i izgled.
+Saving this procedure does not authorize automatic/periodic updates. When the user requests the next refresh, change only requested tabs and verify native readback/appearance.

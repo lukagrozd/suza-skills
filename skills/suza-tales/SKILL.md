@@ -1,30 +1,30 @@
 ---
 name: suza-tales
-description: Pripremi Progressive Tales epizodu, artist materijale, trackliste, host/guest opise i promociju.
+description: Prepare Progressive Tales episodes, artist materials, tracklists, host/guest descriptions and promotion.
 ---
 
 # Progressive Tales
 
-## Zajednička osnova
+## Shared foundation
 
-Pre rada učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md) i njegov kontekst; za pisanje i ton. Vrati se ovde za postupak svoje oblasti, bez ponovnog pokretanja izbora skillova. Relativne putanje računaj od stvarnog foldera fajla (realpath), i kada je otvoren kroz simbolički link. Zajedničke reference i asseti zahtevaju da ovi skillovi ostanu zajedno u Suza projektu. Pročitaj i [zajednički način rada](../progresivna-suza/references/nacin-rada.md).
+Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
 
-## Ulaz i obim
+## Inputs and scope
 
-Pronađi broj i format epizode, odvojene host/guest uloge, njihove materijale, trackliste, profile i potvrđeni termin. Ne traži sve podatke kada se zahteva samo kratak caption ili korekcija.
+Find the episode number and format, separate host/guest roles, their materials, tracklists, profiles and confirmed time. Do not request every detail for a short caption or correction.
 
-## Postupak
+## Workflow
 
-Utvrdi broj epizode, host/guest uloge, tip miksa i potvrđeni termin iz aktuelnog briefa. Poveži audio, artist materijale, zvanične profile i originalnu tracklistu. Sačuvaj redosled i tačne miks verzije; ne dopisuj ih bez osnova. Pripremi tražene YouTube, SoundCloud, website ili društvene opise prema pravilima platforme. Za vizuale uključi suza-social-design, za website intervju suza-editorial. Datum u starom primeru nije aktuelni raspored.
+Establish the episode number, host/guest roles, mix type and confirmed time from the current brief. Connect audio, artist materials, official profiles and original tracklist. Preserve order and exact mix versions; do not add unsupported versions. Prepare requested YouTube, SoundCloud, website or social descriptions under platform rules. Involve suza-social-design for visuals and suza-editorial for a website interview. A date in an old example is not the current schedule.
 
-## Završetak i provera
+## Completion and verification
 
-Za puni standardni paket koristi obuhvat iz Tales reference: odvojeni SoundCloud opisi, zajednički YouTube opis sa odvojenim sekcijama i tražene social objave. Website podcast članak i Story nisu automatski deo standardnog Studio paketa. Website intervju nije isto što i podcast članak. Tracklistu i otvorene dopune drži uz odgovarajući miks, a javni copy odvoji od radnih beleški.
+For the full standard package, follow the Tales reference: separate SoundCloud descriptions, a shared YouTube description with separate sections, and requested social posts. A website podcast article and Story are not automatically part of the standard Studio package. A website interview differs from a podcast article. Keep the tracklist and outstanding additions with the relevant mix; separate public copy from working notes.
 
-## Izaberi reference prema zadatku
+## Select references for the task
 
-- [Pravila epizode, ulazni materijal, tracklista i copy po platformama](../progresivna-suza/references/progressive-tales.md).
-- [Datirani planovi sezona, epizode, artisti i termini](../progresivna-suza/references/aktuelni-briefovi.md).
-- [Odobreni PT281 captioni, PT282 najava i istorijski PT279 primer](../progresivna-suza/references/primeri-i-korekcije.md).
+- [Episode rules, input materials, tracklists and platform copy](../progresivna-suza/references/progressive-tales.md).
+- [Dated season plans, episodes, artists and times](../progresivna-suza/references/aktuelni-briefovi.md).
+- [Approved PT281 captions, PT282 announcement and historical PT279 example](../progresivna-suza/references/primeri-i-korekcije.md).
 
-Za nastavak prethodnog rada koristi [istoriju i stanje](../progresivna-suza/references/istorija-i-stanje.md), pa relevantan dosije. Trajna pravila menjaj u njihovoj izvornoj referenci; aktuelni status čuvaj uz konkretan posao.
+To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

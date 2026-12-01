@@ -1,21 +1,21 @@
-# Primeri i uredničke korekcije
+# Examples and editorial corrections
 
-Biraj primer koji odgovara traženoj vrsti sadržaja. Status svakog izvora je naveden: korisnikov primer, njegova korekcija, odobren finalni copy ili potvrđena javna objava. Najnovija direktna instrukcija ima prednost nad istorijskim tekstom.
+Choose an example matching the requested content type. Each source states its status: user example/correction, approved final copy or confirmed public publication. Latest direct instructions override historical text.
 
-| Vrsta sadržaja | Primer i status |
+| Content type | Example and status |
 | --- | --- |
-| Tales najava | [Progressive Tales 279](#korisnikov-primer-progressive-tales-279): korisnikov istorijski primer strukture. |
-| Tales Instagram najava | [Progressive Tales 282](#odobrena-instagram-najava-progressive-tales-282): odobren primer od 12. novembra 2026, bez linkova i spreman za kopiranje. |
-| Records najava | [Release primeri i korekcije](#release-primeri-i-korekcije): Yuco welcome, odbacivanje hype-a i dokaz javne objave. |
-| Records najava sa artist uvodom | [SUZA039: Audiologs](#najava-sačuvana-na-korisnikov-zahtev-suza039): kompletna najava sačuvana na izričit korisnički zahtev 12. novembra 2026; javna objava nije potvrđena. |
-| Records promo mejl | [SUZA039](#odobren-promo-mejl-suza039): korisnikove korekcije, testovi i odobreno slanje 10. novembra 2026. |
-| Host i guest tracklist captioni | [Progressive Tales 281](#odobreni-captioni-za-trackliste-progressive-tales-281): odobreni finalni tekstovi od 11. oktobra 2026. |
-| Tales platformski uvodi | [PT281 opisi](#platformski-opisi-pt281): kratki izvodi iz stila koji je korisnik tražio da se zapamti 10. oktobra 2026. |
-| Razlike među kanalima | [Objavljeni uzorak](#razlike-koje-se-vide-u-objavljenom-uzorku): zaključci iz pregledanih javnih objava. |
+| Tales announcement | [Progressive Tales 279](#user-example-progressive-tales-279): historical user example of structure. |
+| Tales Instagram announcement | [Progressive Tales 282](#approved-instagram-announcement-progressive-tales-282): approved November 12, 2026, without links, ready to copy. |
+| Records announcement | [Release examples/corrections](#release-examples-and-corrections): Yuco welcome, rejected hype and publication evidence. |
+| Records announcement with artist introduction | [SUZA039: Audiologs](#announcement-saved-at-the-users-request-suza039): full announcement saved on explicit request November 12; publication unconfirmed. |
+| Records promo email | [SUZA039](#approved-promo-email-suza039): user corrections, tests and approved November 10 sending. |
+| Host/guest tracklist captions | [Progressive Tales 281](#approved-tracklist-captions-progressive-tales-281): approved final copy, October 11. |
+| Tales platform introductions | [PT281 descriptions](#pt281-platform-descriptions): excerpts from style the user requested saving October 10. |
+| Channel differences | [Published sample](#differences-visible-in-the-published-sample): conclusions from reviewed public posts. |
 
-## Korisnikov primer: Progressive Tales 279
+## User example: Progressive Tales 279
 
-Nalepio ga je u „Automate”. Čuva se kao istorijski primer strukture, ne novi fact-check artist biografije ili budući termin:
+Pasted in “Automate”. Retained as a historical structure example, not a new biography fact-check or future schedule:
 
 > 🎧 Progressive Tales 279
 >
@@ -30,15 +30,15 @@ Nalepio ga je u „Automate”. Čuva se kao istorijski primer strukture, ne nov
 > 📺 Premieres today at 19:00 CET on YouTube.
 > 🎧 Also available on SoundCloud & Apple Podcasts.
 
-Koristi redosled: gost/host i posebnost → odabrani artist detalji → epizoda → dostupnost. Ne kopiraj staro vreme, DJ podršku ili fraze koje je novija korekcija učinila nepoželjnim. Dužinu prilagodi konkretnom materijalu.
+Use guest/host and special feature → selected artist details → episode → availability. Do not copy old times, DJ support or phrases made undesirable by newer corrections. Adapt length to actual material.
 
-## Odobrena Instagram najava: Progressive Tales 282
+## Approved Instagram announcement: Progressive Tales 282
 
-Sačuvano 12. novembra 2026. Izvor: ovaj razgovor. Posle korekcija korisnik je tražio: „ukljuci ovo u suzin skill kao dobar primer najave”. Ovo je odobren finalni copy; objavljivanje na Instagramu nije potvrđeno.
+Saved November 12, 2026. Source: this conversation. After corrections, the user requested “Include this in Suza's skill as a good announcement example”. Approved final copy; Instagram publication unconfirmed.
 
-Korisnikove korekcije: „bez linkova, ovo je za insta”, „premijera na yt, sc od suze”, „daj celu najavu” i „spremnu za koppiranje”. Za ovaj tip Instagram najave isporuči ceo tekst bez linkova, citata izvora, uvodnog komentara i Markdown oznaka, spreman za kopiranje. Zadrži topao uvod, odabrane proverene podatke o gostu, kratak host kontekst i datum/platforme na kraju. Izvore za proveru biografije drži van javnog captiona.
+User corrections: “No links, this is for Instagram”, “Premiere on Suza's YouTube/SoundCloud”, “Give me the full announcement”, “Ready to copy”. For this Instagram format, deliver complete copy without links, source citations, introduction or Markdown. Keep a warm opening, selected verified guest facts, brief host context and final date/platforms. Keep biographical sources outside public captions.
 
-Broj epizode, artisti, album, datum i platforme pripadaju PT282; ne prenosi ih automatski u naredne epizode. „This year” u ovom primeru odnosi se na 2026. Premijera 14. novembra na Suzinim YouTube i SoundCloud kanalima potiče iz korisnikovog briefa, ne iz provere javne dostupnosti. Biografski izvori pročitani tokom pripreme: [artist bio](https://www.insomniac.com/music/artists/john-00-fleming/) i [zvanični sajt](https://www.john00fleming.com/).
+Episode number, artists, album, date/platforms belong to PT282, not future episodes. “This year” means 2026. The November 14 YouTube/SoundCloud premiere comes from the brief, not a public-availability check. Biography sources read during preparation: [artist bio](https://www.insomniac.com/music/artists/john-00-fleming/) and [official site](https://www.john00fleming.com/).
 
 > 🎧 Progressive Tales 282
 >
@@ -52,29 +52,29 @@ Broj epizode, artisti, album, datum i platforme pripadaju PT282; ne prenosi ih a
 >
 > 📺 🎧 Premieres 14 November on Progresivna Suza’s YouTube and SoundCloud channels.
 
-## Release primeri i korekcije
+## Release examples and corrections
 
-Raniji Sound Fusion & E.F.G. — Sound Passage EP primer imao je najavu, Hobin Rude remix, konkretne detalje Hernán Cattáneo podrške i izlazak. Te vrste podataka koristi samo uz osnovu za dato izdanje. „Highly anticipated”, „outstanding”, „stunning” i „A powerful progressive journey is on its way” nisu trajne smernice: kasniji Yuco zahtev traži manje hype-a.
+Earlier Sound Fusion & E.F.G., Sound Passage EP example included announcement, Hobin Rude remix, concrete Hernán Cattáneo support details and release. Use such details only with evidence for that release. “Highly anticipated”, “outstanding”, “stunning” and “A powerful progressive journey is on its way” are not durable guidance: later Yuco instructions request less hype.
 
-Naknadni Beatport pregled prikazuje naziv Sonic Passage. „Sound Passage” ovde čuva poreklo razgovornog primera, ne potvrđene release metapodatke. Neslaganje i primarni link su u [kanalima i spoljnim izvorima](kanali-i-spoljni-izvori.md).
+Later Beatport review shows Sonic Passage. “Sound Passage” preserves the conversational example's origin, not confirmed release metadata. Discrepancy/primary link: [channels and external sources](kanali-i-spoljni-izvori.md).
 
-Topao početak iz korisnikovog Yuco briefa:
+Warm opening from the user's Yuco brief:
 
 > We want to wish a very warm welcome to Federico Perez aka Yuco to our beloved label with his stunningly beautiful 3 tracks Last Sunrise EP. ❤️
 
-Sačuvaj toplinu uz prirodniji engleski i bez superlativa. Puno lično ime je podatak iz dostavljenog copy-ja, ne nezavisne provere; nije obavezno u svakoj objavi.
+Preserve warmth with more natural English/no superlatives. Full personal name comes from supplied copy, not independent verification; not mandatory in every post.
 
-Naknadnim pregledom 2. oktobra 2026. pronađena je [objavljena Yuco najava od 28. septembra](https://www.instagram.com/suzarecords/p/Dd1yit0Rqpu/) koja se poklapa sa asistentovom verzijom nakon uklanjanja zvučnog odlomka. Sada je objavljeni primer, sa konkretnim dokazom. To ne pretvara svaku njenu rečenicu u univerzalni template niti ukida novije korisničke korekcije.
+October 2, 2026 review found the [September 28 published Yuco announcement](https://www.instagram.com/suzarecords/p/Dd1yit0Rqpu/) matching the assistant version after the sound paragraph was removed. Now a published example with concrete evidence, not a universal sentence-by-sentence template or override of newer corrections.
 
-Podcast može imati kratak artist portret. Release najava može biti kraća kada nema stvarne priče o muzici. Urednički rewrite prati vest; promo email ličan pozdrav i konkretan razlog kontakta. Ne prebacuj isti generički opis kroz sve formate.
+Podcasts may use a short artist portrait. Release announcements may be shorter without a real musical story. Editorial rewrites follow news; promo emails use personal greeting/concrete reason for contact. Do not recycle one generic description across formats.
 
-Za specijalni Tales naziv korisnik je tražio nešto na tragu „Selected”, nakon odbijanja apstraktnijih predloga. To je smer, ne konačno ime. U drugom season razgovoru korišćen je „Progressive Tales: Extended”; ne spajaj ta dva razgovora u jednu odluku.
+For a special Tales name, the user wanted something like “Selected” after rejecting abstract proposals. Direction, not final name. Another season conversation used “Progressive Tales: Extended”; do not merge them into one decision.
 
-## Najava sačuvana na korisnikov zahtev: SUZA039
+## Announcement saved at the user's request: SUZA039
 
-Sačuvano 12. novembra 2026. Korisnik je prvo tražio najavu sa datumima, zatim „napisi nesto o audiologs” i „daj celu najavu sad”. Nakon kompletne verzije tražio je „updateuj ovo sve u suzin skill” i „i sve sto si naucio”. To je osnov za čuvanje ovog teksta kao prihvaćenog primera, ne dokaz javne objave. Artist činjenice, izvori, datumi i ograničenja provere su u [SUZA039 briefu](aktuelni-briefovi.md#suza039-audiologs---the-sun--the-moon).
+Saved November 12, 2026. User requested dates, then “Write something about Audiologs” and the full announcement, followed by saving everything learned in Suza's skill. This supports keeping accepted copy, not claiming publication. Facts/sources/dates/check limits: [SUZA039 brief](aktuelni-briefovi.md#suza039-audiologs---the-sun--the-moon).
 
-Primer pokazuje topao welcome, kratak provereni artist uvod, uloge na EP-u, odvojene datume preordera i izlaska, katalog, tačnu tracklistu i footer. Link „Artist bio” je izvor iz odgovora korisniku, nije order link. Beatport URL u ovom razgovoru nije bio dostupan; za aktivnu prodajnu objavu primeni [pravilo prodajnog linka](suza-records.md#najave-izdanja). Ovaj primer ne zahteva istu dužinu ili iste fraze u svakoj sledećoj najavi.
+Example shows warm welcome, brief verified artist introduction, EP roles, separate preorder/release dates, catalog number, exact tracklist/footer. “Artist bio” is a response source, not an order link. No Beatport URL was available here; apply the [sales-link rule](suza-records.md#release-announcements) for active sales posts. No fixed length/phrasing requirement for future announcements.
 
 > We’re happy to welcome Audiologs to Suza Records with **The Sun & The Moon EP**, featuring two original tracks and a remix by Sound Fusion. ❤️
 >
@@ -98,11 +98,11 @@ Primer pokazuje topao welcome, kratak provereni artist uvod, uloge na EP-u, odvo
 > Contact: office@progresivnasuza.com  
 > Demos: records@progresivnasuza.com
 
-## Odobren promo mejl: SUZA039
+## Approved promo email: SUZA039
 
-Sačuvano 11. novembra 2026. Izvor: ovaj razgovor o pojedinačnim Suza promo mejlovima. Korisnik je proverio prvi test, uklonio feedback rečenicu, dopunio „upcoming release”, izabrao CTA „LISTEN & DOWNLOAD HERE”, zatražio drugi test i nakon pregleda ažurirane liste rekao „salji”. Poslato je 112 pojedinačnih poruka; detaljna evidencija je u [SUZA039 dosijeu](istorija-i-stanje.md#suza039-promo-slanje). Ovo je odobren i poslat primer, ne javna objava.
+Saved November 11, 2026 from this individual-promo-email conversation. User checked first test, removed feedback sentence, added “upcoming release”, chose “LISTEN & DOWNLOAD HERE”, requested second test, reviewed updated list and said “Send”. Sent 112 individual messages; detailed [SUZA039 record](istorija-i-stanje.md#suza039-promo-sending). Approved/sent example, not public publication.
 
-Privatni URL je ovde zamenjen opisnim placeholderom. Stvarni link i pojedinačni Gmail ID-evi su u dosijeu kampanje. Artist, naslov, katalog, status izdanja i tracklista pripadaju SUZA039 i menjaju se za naredno izdanje.
+Private URL replaced here with a descriptive placeholder. Actual link/individual Gmail IDs remain in the campaign record. Artist/title/catalog/status/tracklist belong to SUZA039 and change per release.
 
 > **Subject:** [SUZA039] Audiologs - The Sun & The Moon | Suza Records Promo
 >
@@ -110,7 +110,7 @@ Privatni URL je ovde zamenjen opisnim placeholderom. Stvarni link i pojedinačni
 >
 > Sharing our upcoming release on Suza Records, Audiologs' The Sun & The Moon, including a remix by Sound Fusion.
 >
-> LISTEN & DOWNLOAD HERE → `PRIVATE_SOUNDCLOUD_URL` (placeholder privatnog linka)
+> LISTEN & DOWNLOAD HERE → `PRIVATE_SOUNDCLOUD_URL` (private-link placeholder)
 >
 > Tracklist:
 >
@@ -121,11 +121,11 @@ Privatni URL je ovde zamenjen opisnim placeholderom. Stvarni link i pojedinačni
 > Thanks for listening,  
 > Suza Records
 
-## Odobreni captioni za trackliste: Progressive Tales 281
+## Approved tracklist captions: Progressive Tales 281
 
-Datum: 11. oktobar 2026. Izvor: korisnikove korekcije i odobrenje u razgovoru o D-Nox intervjuu. Nakon zahteva za sažetkom bez kompletnog nabrajanja, korisnik je tražio odabrana artist imena, nekoliko labela, više artist imena i informaciju da su miksevi dostupni na SoundCloudu i Apple Podcastsu. Finalnu verziju je prihvatio porukom: „ok ovo ubaci u suza skill da znamo kako se pisu tracklisti kada ti budem pasetovao za. naredne epizode”.
+Date: October 11, 2026. Source: user corrections/approval in D-Nox interview conversation. After requesting a summary without complete lists, user asked for selected artist names, some labels, more artist names and SoundCloud/Apple availability. Accepted final version: “Put this into the Suza skill so we know how to write tracklists when I paste them for future episodes.”
 
-Ovo su odobreni primeri copy-ja; Instagram objavljivanje ovih captiona nije potvrđeno. Za pravila primene pročitaj [Progressive Tales format](progressive-tales.md#instagram-captioni-za-host-i-guest-trackliste). Imena, labeli, posebnosti i season kontekst pripadaju PT281 i menjaju se prema narednoj tracklisti.
+Approved copy examples; Instagram publication unconfirmed. Apply [Progressive Tales format](progressive-tales.md#instagram-captions-for-host-and-guest-tracklists). Names, labels, features/season context are PT281-specific and must follow the next tracklist.
 
 ### Host tracklist: Hobin Rude
 
@@ -151,11 +151,11 @@ Ovo su odobreni primeri copy-ja; Instagram objavljivanje ovih captiona nije potv
 >
 > 🎧 Listen to the full mix on SoundCloud and Apple Podcasts.
 
-## Platformski opisi PT281
+## PT281 platform descriptions
 
-Iz „Sređivanje opisa sezone”, ChatGPT ID `6aca37d5-0e9c-83eb-b2c3-598e53c67aac`, 10. oktobra 2026. Nakon zajedničkog YouTube opisa i odvojenih SoundCloud verzija korisnik je pitao „da li ovaj stil mozes da zapamtis kao suzin skill”. Pregledano 12. novembra. Sačuvani su kratki izvodi prihvaćenog stila, bez ponovnog kopiranja kompletnih tracklista. Javna objava nije potvrđena.
+From “Editing the season description”, ChatGPT ID `6aca37d5-0e9c-83eb-b2c3-598e53c67aac`, October 10, 2026. After shared YouTube/separate SoundCloud descriptions, user asked to remember the style as a Suza skill. Reviewed November 12. Short accepted excerpts retained without duplicating full tracklists. Publication unconfirmed.
 
-Zajednički uvod:
+Shared introduction:
 
 > Season 9 of Progressive Tales opens with a guest mix by D-Nox and a host mix by Hobin Rude.
 >
@@ -173,17 +173,17 @@ SoundCloud guest:
 >
 > D-Nox joins us for the opening edition of Progressive Tales Season 9 with an extended guest mix.
 
-U punim opisima potom slede odgovarajući artist profili, tracklista i jedan footer. Istorijski footer imao je „Support the show” sa `https://paypal.me/progresivnasuza`; ovde je zabeležen kao deo tog prihvaćenog primerka, bez nove provere linka i bez obavezne primene na sve objave. Sačuvaj aktuelne [footer oznake](radni-formati.md#footer). Asistentov sažetak tvrdio je „Original Mix gde fali”, ali nije viđena direktna korisnička instrukcija da se verzije izmišljaju; [pravilo tačnih kredita](progressive-tales.md#tracklista) ostaje na snazi.
+Full descriptions then contain corresponding artist profiles, tracklists and one footer. Historical footer included “Support the show”, `https://paypal.me/progresivnasuza`; recorded as part of that accepted example without rechecking or requiring it everywhere. Preserve current [footer labels](radni-formati.md#footer). Assistant summary said “Original Mix where missing”, but no direct instruction to invent versions was seen; [exact-credit rules](progressive-tales.md#tracklist) remain.
 
-## Razlike koje se vide u objavljenom uzorku
+## Differences visible in the published sample
 
-Records welcome je topao i kratak. Season najava objašnjava promenu formata povezanim pasusima i završava nenametljivo. Party Guide ima kratak sezonski uvod i poziv da se datumi sačuvaju. ADE/team Reel dozvoljava više uzbuđenja, prvo lice množine i emojije. Vinyl lifestyle caption je opušten i vezan za konkretnu situaciju.
+Records welcomes are warm/short. Season announcements explain format changes in connected paragraphs with restrained endings. Party Guide uses short seasonal openings/save-the-dates invitations. ADE/team Reels allow more excitement, first-person plural/emojis. Vinyl lifestyle captions are relaxed and situational.
 
-Ovo su zaključci iz pregledanog uzorka, ne novi nalog da svaka objava mora zvučati isto. Sajt sadrži i starije superlative i generičke fraze; njegovo objavljivanje ne znači da ih treba vraćati nakon korisnikove korekcije. Reči poput „journey” nisu globalno zabranjene: ne koristi ih kao zamenu za nedostajući sadržaj.
+These are sample-derived conclusions, not instructions for identical posts. The website also contains older superlatives/generic phrases; publication does not authorize restoring them after corrections. “Journey” is not globally banned; do not substitute it for missing substance.
 
-## Caption uz NEWS/release karusel: Dave Seaman
+## NEWS/release carousel caption: Dave Seaman
 
-Sačuvano 13. novembra 2026. Korisnik je uz Mirrorball Sleaze karusel tražio da se doda informacija o dodatnom sadržaju na sajtu, zatražio ceo caption, pa neposredno posle sledeće verzije rekao „updateuj skill”. To je osnov za čuvanje ovog captiona kao prihvaćenog primera za budući rad, ne dokaz Instagram objave ili izbora novog cover naslova. [Pravila primene](urednicki-canva-karuseli.md#caption-uz-newsrelease-karusel).
+Saved November 13, 2026. For Mirrorball Sleaze, user requested more-content-on-website information, then complete caption, then immediately asked to update the skill. This supports keeping an accepted future example, not claiming Instagram publication/new cover-title selection. [Application rules](urednicki-canva-karuseli.md#newsrelease-carousel-caption).
 
 > Dave Seaman’s debut artist album, Mirrorball Sleaze, is out on Selador.
 >
@@ -197,9 +197,9 @@ Sačuvano 13. novembra 2026. Korisnik je uz Mirrorball Sleaze karusel tražio da
 >
 > Photo: Will Fenning.
 
-## Mastering mejl Henriju: SUZA040
+## Mastering email to Henri: SUZA040
 
-Sačuvano na korisnikov zahtev 24. novembra 2026. Korisnik je dostavio privatni link za naredni EP, pregledao nacrt i rekao „posalji”, a zatim „dodaj kao skill”. Mejl je poslat na `contact@cidincmastering.com`, Gmail message ID `1a20d418413a072c`, potvrđen status `SENT`. Ovo nije potvrda završenog masteringa.
+Saved at the user's request November 24, 2026. User supplied next-EP private link, reviewed draft, said “Send”, then “Add as a skill”. Sent to `contact@cidincmastering.com`, Gmail ID `1a20d418413a072c`, confirmed `SENT`. Not proof mastering is complete.
 
 **Subject:** SUZA040 Mastering
 
@@ -216,4 +216,4 @@ Sačuvano na korisnikov zahtev 24. novembra 2026. Korisnik je dostavio privatni 
 > Thanks,
 > Luka
 
-Za novo izdanje zameni katalog i link stvarnim podacima; sačuvaj privatni token. [Pravila mastering prepiske](suza-records.md).
+For a new release, replace catalog/link with actual data; preserve the private token. [Mastering correspondence rules](suza-records.md).

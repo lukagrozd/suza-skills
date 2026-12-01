@@ -1,46 +1,46 @@
-# Javni sajt i Instagram: pregled 2. oktobra 2026.
+# Public website and Instagram: October 2, 2026 review
 
-Sajt pregledan web alatom; Instagram profil i pet pojedinačnih objava pročitani u browseru bez prijave. Sažeci se odnose na vidljivi glavni sadržaj, ne komentare drugih naloga, preporučene članke ili automatske opise slika. Nije pregledan ceo arhiv, niti sadržaj svih carousel slajdova, story-ja i videa.
+Website reviewed with web tools; Instagram profile and five posts read in a signed-out browser. Summaries concern visible main content, not other accounts' comments, recommended articles or automatic image descriptions. The complete archive and all carousel slides, Stories and videos were not reviewed.
 
-## Priča i širi kontekst
+## Story and wider context
 
-[Our Story](https://www.progresivnasuza.com/about-us/) opisuje početak 2018. kao inicijativu fanova iz Srbije i Hrvatske. Povezuje zajednicu, žurke i podcast, zatim sajt, intervjue, edukativne tekstove i shop. Label počinje 2022; udruženje je po sopstvenoj istoriji formirano 2023. Za 2024. navodi Retrogressive Tales i saradnju na srpskom izdanju Cattáneove knjige; za 2025. video produkciju, Progressive Diary, međunarodno izveštavanje i Pulse.
+[Our Story](https://www.progresivnasuza.com/about-us/) describes a 2018 beginning among Serbian/Croatian fans. It connects community, parties and podcast, then website, interviews, educational articles and shop. The label starts in 2022; the association in 2023 according to its history. For 2024 it lists Retrogressive Tales and the Serbian Cattáneo book collaboration; for 2025 video production, Progressive Diary, international reporting and Pulse.
 
-Ovo je javna samoprezentacija. Ne pretvaraj istorijske količine izdanja, epizoda ili godišnjica u sadašnje stanje. Za pravne potrebe proveri registar; za aktuelan roster katalog.
+This is public self-description. Historical release/episode/anniversary counts are not current status. Check the registry for legal needs and catalog for the current roster.
 
-## Rubrike
+## Sections
 
-[Naslovna](https://www.progresivnasuza.com/) ima Editorial: News, Interviews, Events, Featured, Lifestyle i Reviews; Play: Progressive Tales, Progressive Diary, Suza Records, Elevation Series, Rove Podcast, Stream i ID Finder. Tu su i Our Story, Gallery, Shop i Contact. Ovo je struktura javnog sajta, ne meni internog Studija.
+The [homepage](https://www.progresivnasuza.com/) has Editorial: News, Interviews, Events, Featured, Lifestyle, Reviews; Play: Progressive Tales, Progressive Diary, Suza Records, Elevation Series, Rove Podcast, Stream, ID Finder; plus Our Story, Gallery, Shop and Contact. This is the public site, not internal Studio navigation.
 
-## Uzorak objavljenih tekstova sa sajta
+## Published website sample
 
-| Izvor | Šta menja u radu |
+| Source | Practical implication |
 | --- | --- |
-| [Progressive Tales 243 — FJL & Aćim](https://www.progresivnasuza.com/2025/09/21/243-i-progressive-tales-with-fjl-acim/) | Uvod i artist kontekst, zatim odvojeni Guest Mix i Host Mix sa svojim tracklistama i embedovima. Stvarni naslov miksa ima broj, ulogu, serijal i artista. Sačuvaj ID trake kao ID; ne izmišljaj naslov. Stariji hype nije nova smernica. |
-| [SUZA027 — Carlos Bacchüs, Vhagar EP](https://www.progresivnasuza.com/2025/08/19/suza027-carlos-bacchus-vhagar-ep/) | Kratka biografija, welcome, katalog/artist/naziv, lista originala, audio i odvojeni preorder/release datumi. Datum članka nije datum izlaska. Primer daje strukturu, ne dozvolu za „stunning” ili izmišljenu podršku. |
-| [Danny Bonnici intervju](https://www.progresivnasuza.com/2025/12/09/danny-bonnici-the-underground-will-never-die/) | Biografski uvod, zatim pitanja i odgovori. Pitanja pokrivaju početke, scenu, izazove, rad, iskustva i privatna interesovanja. Naslov izvlači stvaran stav gosta. Glas gosta sačuvaj odvojeno od uredničkog uvoda. |
-| [Progressive Diary 005 — Nick Warren](https://www.progresivnasuza.com/2026/05/16/005-i-progressive-diary-with-nick-warren/) | Kratko predstavljanje uz video; ne zahteva svaki video post dugačak članak. Diary ima svoj identitet i broj epizode. |
-| [Deep Dish / GU49 Dublin](https://www.progresivnasuza.com/2026/01/29/deep-dish-return-to-global-underground-with-gu49-dublin-a-landmark-release/) | News članak deli priču po podnaslovima, odvaja release detalje, izjave i formate/kupovinu. Preuzmi korisnu organizaciju; izbegni stariji reklamni ton i ne prepisuj citate kao nove izjave. |
-| [Planes, Trains & Amphetamines](https://www.progresivnasuza.com/2025/09/17/planes-trains-amphetamines-the-untold-story-of-rave-tourism/) | Lifestyle proširuje temu na knjige, putovanje i klupsku kulturu; ne svodi svaku temu na najavu EP-a ili miksa. |
+| [Progressive Tales 243: FJL & Aćim](https://www.progresivnasuza.com/2025/09/21/243-i-progressive-tales-with-fjl-acim/) | Introduction/artist context, then separate Guest/Host Mix sections with tracklists and embeds. Mix title identifies number, role, series and artist. Keep ID tracks as ID; do not invent titles. Older hype is not new guidance. |
+| [SUZA027: Carlos Bacchüs, Vhagar EP](https://www.progresivnasuza.com/2025/08/19/suza027-carlos-bacchus-vhagar-ep/) | Short bio, welcome, catalog/artist/title, originals, audio and separate preorder/release dates. Article date is not release date. Structure does not authorize “stunning” or invented support. |
+| [Danny Bonnici interview](https://www.progresivnasuza.com/2025/12/09/danny-bonnici-the-underground-will-never-die/) | Biographical introduction, then Q&A covering beginnings, scene, challenges, work, experience and private interests. Title extracts an actual guest position. Keep guest voice separate from editorial introduction. |
+| [Progressive Diary 005: Nick Warren](https://www.progresivnasuza.com/2026/05/16/005-i-progressive-diary-with-nick-warren/) | Brief introduction with video; not every video needs a long article. Diary retains its own identity/numbering. |
+| [Deep Dish / GU49 Dublin](https://www.progresivnasuza.com/2026/01/29/deep-dish-return-to-global-underground-with-gu49-dublin-a-landmark-release/) | News organized under subheadings, separating release details, statements and formats/purchasing. Adopt useful organization, avoiding older advertising tone or treating quotes as new statements. |
+| [Planes, Trains & Amphetamines](https://www.progresivnasuza.com/2025/09/17/planes-trains-amphetamines-the-untold-story-of-rave-tourism/) | Lifestyle extends to books, travel and club culture; not every subject is an EP/mix announcement. |
 
-[Tales kategorija](https://www.progresivnasuza.com/category/pt-en/) ima stariji subotnji raspored i opšti broj epizoda. Novije korisničke instrukcije i javna Season Nine najava imaju prednost. [Contact](https://www.progresivnasuza.com/contact/) još sadrži Elevation inquiry; to ne vraća uklonjenu stavku u novi Suza footer.
+The [Tales category](https://www.progresivnasuza.com/category/pt-en/) has an older Saturday schedule and general episode count. Newer user instructions/public Season Nine announcement take precedence. [Contact](https://www.progresivnasuza.com/contact/) still has Elevation inquiry; this does not restore the removed new-footer entry.
 
-## Instagram profil i objavljeni uzorak
+## Instagram profile and published sample
 
-[Glavni profil](https://www.instagram.com/progresivna_suza/) javno koristi „Progressive House without borders.” i vezuje 2018. za muziku, priče i kulturu. Hashtagovi i emojiji pojavljuju se u nekim, ali ne svim pregledanim objavama.
+The [main profile](https://www.instagram.com/progresivna_suza/) uses “Progressive House without borders.” and connects 2018 with music, stories and culture. Hashtags/emojis appear in some, not all reviewed posts.
 
-| Datum objave | Izvor | Primer tona / dokaz |
+| Publication date | Source | Voice example / evidence |
 | --- | --- | --- |
-| 1. oktobar 2026. | [Oktobarski Party Guide](https://www.instagram.com/progresivna_suza/p/Dd9fTH9kTuh/) | Kratak sezonski uvod, selekcija događaja, poziv da se datumi sačuvaju i susret na podijumu. Kratak izvod: „October is here. 🍂” / „Save the dates. See you on the dancefloor.” Caption ne mora ponavljati informacije sa svih slajdova. |
-| 28. septembar 2026. | [Yuco — Last Sunrise](https://www.instagram.com/suzarecords/p/Dd1yit0Rqpu/) | Objavljeno sa Suza Records, vidljivo i na glavnom Suza profilu, uz tag yuco.music. Topao welcome, tri trake, naziv i dolazak u oktobru, bez odbačenog zvučnog opisa. Izvod: „A very warm welcome to Federico Perez aka Yuco, joining Suza Records with his three-track Last Sunrise EP. ❤️” Ovo potvrđuje objavu ranijeg nacrta. |
-| 27. septembar 2026. | [ADE najava / povratak u Amsterdam](https://www.instagram.com/progresivna_suza/reel/DdzBM4VtS__/) | Tim govori u prvom licu množine; više entuzijazma i emojija, uz konkretnu najavu pokrivanja događaja i Party Guide-a. Izvod: „Party Guide is dropping soon! 🪩” To je datumom vezana najava, ne večni CTA. |
-| 25. septembar 2026. | [Progressive Tales — Season Nine](https://www.instagram.com/progresivna_suza/p/DdtOa81Ddv3/) | Mirniji povezani pasusi: nova sezona, mesečni Extended, artist miks/priča/razgovor, nastavak host mikseva i platforme. Završetak: „See you there.” Potvrđuje javnu najavu naziva Extended, ali ne početak emitovanja ili precizan datum 10. oktobar. |
-| 19. septembar 2026. | [Vinyl dig in Amsterdam](https://www.instagram.com/progresivna_suza/reel/DdeYlf6hc2s/) | Dva opuštena pasusa o konkretnoj situaciji i imenima sa ploča, sa diskretnim humorom. Izvod: „A vinyl dig in Amsterdam, with some serious progressive house gems waiting to be found. 📀” Imena u ovoj objavi nisu dokaz saradnje ili release podrške. |
+| October 1, 2026 | [October Party Guide](https://www.instagram.com/progresivna_suza/p/Dd9fTH9kTuh/) | Brief seasonal opening, event selection, save-the-dates/dancefloor invitation. Excerpts: “October is here. 🍂” / “Save the dates. See you on the dancefloor.” Captions need not repeat every slide. |
+| September 28, 2026 | [Yuco: Last Sunrise](https://www.instagram.com/suzarecords/p/Dd1yit0Rqpu/) | Published by Suza Records, visible on the main profile, tagging yuco.music. Warm welcome, three tracks, title, October arrival, without rejected sound copy. Excerpt: “A very warm welcome to Federico Perez aka Yuco, joining Suza Records with his three-track Last Sunrise EP. ❤️” Confirms publication of the earlier draft. |
+| September 27, 2026 | [ADE announcement / return to Amsterdam](https://www.instagram.com/progresivna_suza/reel/DdzBM4VtS__/) | First-person-plural team voice; more enthusiasm/emojis and concrete event-coverage/Party Guide announcement. “Party Guide is dropping soon! 🪩” is dated, not an evergreen CTA. |
+| September 25, 2026 | [Progressive Tales: Season Nine](https://www.instagram.com/progresivna_suza/p/DdtOa81Ddv3/) | Calmer connected paragraphs: season, monthly Extended, artist mix/story/conversation, continued host mixes/platforms. Ends “See you there.” Confirms Extended's public announcement, not broadcast commencement or October 10. |
+| September 19, 2026 | [Vinyl dig in Amsterdam](https://www.instagram.com/progresivna_suza/reel/DdeYlf6hc2s/) | Two relaxed paragraphs about a concrete situation/record names with subtle humor. Excerpt: “A vinyl dig in Amsterdam, with some serious progressive house gems waiting to be found. 📀” Names do not prove collaboration/release support. |
 
-Datumi su vidljivi u profilskim opisima linkova; relativna vremena na post stranicama ne koristimo za budući copy. Video audio credit nije dokaz ko je na snimku. Tag, comment ili broj reakcija ne potvrđuju poslovnu saradnju.
+Dates appear in profile link descriptions; do not use relative post times for future copy. A video audio credit does not identify who appears on screen. Tags, comments or reaction counts do not confirm business collaboration.
 
-## Kako primeniti ovaj uzorak
+## Applying the sample
 
-Za tone matching izaberi relevantnu vrstu objave. Community/lifestyle dozvoljavaju humor i bliskost; Records welcome toplinu; season najava jasno objašnjenje; news/intervju više sadržaja i artist glasa. Ovo su izvedeni zaključci iz uzorka. Najnovija korisnička korekcija ostaje iznad svakog istorijskog primera.
+Choose the relevant post type for voice matching. Community/lifestyle allows humor/closeness; Records welcomes warmth; season announcements clear explanation; news/interviews more substance and artist voice. These are sample-derived conclusions. Latest user corrections override historical examples.
 
-Objavljene reference su dokaz forme i teksta, ne potpuni brand ugovor. Ne kopiraj cele tuđe članke ili Instagram captione u novi rezultat; koristi kratke izvode i sopstvene sažetke. Za konačan carousel dizajn pregledaj stvarne slajdove.
+Published references demonstrate form/text, not a complete brand contract. Do not copy entire third-party articles/captions into new work; use short excerpts and your own summaries. Inspect actual slides for final carousel design.

@@ -1,35 +1,35 @@
 ---
 name: suza-events
-description: Planiraj Suza događaje, Avanturiju i Turiju, uključujući zadatke, booking, hospitality, produkciju, kamp, promociju, karte, šankove i završni obračun. Koristi za event plan, satnicu, budžet ili realizaciju; finansije labela pripadaju suza-records.
+description: Plan Suza events, Avanturija and Turija, including tasks, booking, hospitality, production, camping, promotion, tickets, bars and final reconciliation. Use for event plans, schedules, budgets or execution; label finances belong to suza-records.
 ---
 
 # Suza Events
 
-## Zajednička osnova
+## Shared foundation
 
-Učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md), [kontekst](../progresivna-suza/references/kontekst.md) i [način rada](../progresivna-suza/references/nacin-rada.md); za pisanje i [ton](../progresivna-suza/references/ton-i-primeri.md). Ne dodaj Tales footer događajima. Relativne putanje računaj od stvarnog foldera fajla (realpath). Ne kruži između rutera i ovog skilla.
+Load the [shared Suza rules](../progresivna-suza/SKILL.md), [context](../progresivna-suza/references/kontekst.md) and [workflow](../progresivna-suza/references/nacin-rada.md); for writing, also load [voice](../progresivna-suza/references/ton-i-primeri.md). Do not add the Tales footer to events. Resolve relative paths from the file's real directory (realpath). Do not loop between the router and this skill.
 
-## Ulaz i izvori
+## Inputs and sources
 
-Utvrdi događaj, godinu, traženi obuhvat i postojeći dosije. Za sve četiri dostavljene tabele učitaj [mapu izvora i granice pregleda](references/event-sources.md). Ne traži ponovni unos podataka dostupnih u tabelama i Drive-u. Ne pravi novi tracker ili bazu po automatizmu.
+Establish the event, year, requested scope and existing project record. For all four supplied spreadsheets, load the [source map and review limits](references/event-sources.md). Do not ask users to reenter data available in spreadsheets and Drive. Do not automatically create a new tracker or database.
 
-Razlikuj novi događaj od istorijskog primera. Datumi, lineupi, kontakti, cene, dobavljači, tehničke specifikacije i dogovori iz 2022/2023 nisu potvrde za sledeće izdanje. Naziv u vizuelnom konceptu nije potvrđen booking. Prvo proveri aktuelne izvore; ne izmišljaj nepoznate podatke.
+Distinguish a new event from a historical example. Dates, lineups, contacts, prices, suppliers, technical specifications and agreements from 2022/2023 do not confirm the next edition. A name in a visual concept is not a confirmed booking. Check current sources first; do not invent unknown information.
 
-## Izaberi postupak
+## Choose a workflow
 
-- Za zadatke, hospitality, produkciju, kamp, ulaz, promociju i partnere koristi [operativni postupak](references/event-operations.md).
-- Za budžet, finansiranje, troškove, karte, šankove, robu i završni obračun koristi [finansijski postupak](references/event-finances.md).
-- Za status više oblasti koristi [glavni Suza skill](../progresivna-suza/SKILL.md), uz isti event dosije. Sačuvaj stvarno potvrđena event zaduženja; ne preslikavaj generičku strukturu tima na festival.
-- Za promociju koristi [suza-social-design](../suza-social-design/SKILL.md), za članke [suza-editorial](../suza-editorial/SKILL.md). Zahtev za event plan ne uključuje automatski objavljivanje; za „završi content” primeni obuhvat zajedničkog skilla.
+- For tasks, hospitality, production, camping, entrance, promotion and partners, use the [operations workflow](references/event-operations.md).
+- For budgets, funding, costs, tickets, bars, stock and final reconciliation, use the [financial workflow](references/event-finances.md).
+- For status across domains, use the [main Suza skill](../progresivna-suza/SKILL.md) with the same event record. Preserve confirmed event responsibilities; do not impose a generic team structure on a festival.
+- For promotion, use [suza-social-design](../suza-social-design/SKILL.md); for articles, [suza-editorial](../suza-editorial/SKILL.md). An event plan request does not automatically include publication; for “complete the content”, apply the shared skill's scope.
 
-## Izvršavanje i završetak
+## Execution and completion
 
-Za traženi obuhvat pronađi postojeće zadatke, stvarnog vlasnika, rok, zavisnost, poslednji status, sledeći korak i dokaz završetka. Nepoznato označi kao nepoznato; razlikuj predlog od prihvaćenog zaduženja. Ne nameći sve oblasti kada korisnik traži jednu korekciju.
+For the requested scope, find existing tasks, actual owner, deadline, dependency, latest status, next step and completion evidence. Mark unknowns as unknown; distinguish a proposal from an accepted responsibility. Do not impose every domain when the user requests one correction.
 
-Čitaj Sheets metapodatke i tačne tabove pre ograničenih range čitanja. Kod obračuna proveri relevantne formule i kompletan potreban opseg pre zaključka. Korisničko „updateuj skill” odobrava čuvanje postupka, ne izmenu izvornih tabela, kontaktiranje partnera, prihvatanje ponude, booking, plaćanje ili objavljivanje. Za konkretno izvršavanje primeni već dato ovlašćenje; priprema nije slanje.
+Read Sheets metadata and exact tabs before bounded range reads. For calculations, check relevant formulas and the entire required range before concluding. “Update the skill” authorizes saving the procedure, not changing source spreadsheets, contacting partners, accepting a quote, booking, paying or publishing. Apply existing authorization to actual execution; preparation is not sending.
 
-U završnici vrati traženi plan, brief, pregled ili obračun. Izdvoji završeno, sledeće akcije, blokade i samo potrebne odluke. Finansijski rezultat označi kao usaglašen tek uz proveru izvora i formula; pri delimičnom pregledu navedi granice. Ne tvrdi da je ceo događaj spreman zato što je marketing ili jedan tab završen.
+Return the requested plan, brief, review or reconciliation. Identify completed work, next actions, blockers and only necessary decisions. Call a financial result reconciled only after checking sources and formulas; state limits of a partial review. Do not claim the entire event is ready because marketing or one tab is complete.
 
-## Održavanje
+## Maintenance
 
-Trajna pravila čuvaj ovde i u ovim referencama, operativne podatke u event dosijeu. Ne kopiraj privatne brojeve, adrese, guest liste, vaučer kodove, bankovne podatke ili pojedinačne dugove u deljivi skill. Sačuvaj link ka izvoru i mapu polja. Novi potvrđeni dogovor zabeleži uz datum i poreklo; predlog poboljšanja ne pretvaraj u ranije usvojeno pravilo.
+Keep durable rules here and in these references, operational data in the event record. Do not copy private phone numbers, addresses, guest lists, voucher codes, bank details or individual debts into a shareable skill. Preserve source links and field mappings. Record each new confirmed agreement with date and origin; do not present an improvement proposal as an existing adopted rule.

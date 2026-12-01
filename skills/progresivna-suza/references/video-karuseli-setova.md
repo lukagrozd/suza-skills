@@ -1,162 +1,162 @@
-# Instagram video-karuseli DJ setova
+# Instagram DJ set video carousels
 
-Projektni dosijei navedeni u ovoj referenci nisu deo paketa skillova. Potraži ih u dostupnom Suza projektu ili povezanom Drive-u; bez njih koristi samo datirani sažetak, bez tvrdnje da su dokazi ponovo pregledani.
+Project records named here are outside the skills package. Find them in the available Suza project/connected Drive; otherwise use the dated summary without claiming evidence was rereviewed.
 
-Sačuvano 12. novembra 2026. iz razgovora u kom je korisnik dostavio YouTube setove i Canva template, pregledao prve verzije i tražio da se ceo postupak sačuva za budući sadržaj ove vrste. Direktne korekcije ispod važe kao polazne postavke ovog formata. Poslednja direktna instrukcija u novom zadatku ima prednost.
+Saved November 12, 2026 from the conversation supplying YouTube sets/Canva template, reviewing early versions and requesting the whole procedure saved for future content. Direct corrections below define starting settings for this format; latest task instructions override them.
 
-Ova referenca je za izbor i montažu isečaka stvarnih DJ nastupa u Instagram karusel. Edukativni Reels, Progressive Tales copy i drugi Suza formati imaju svoje smernice.
+For selecting/editing real DJ performances into Instagram carousels. Educational Reels, Tales copy/other Suza formats have separate rules.
 
-## Recommended sa sajta: novi karusel posle 5–10 setova
+## Website Recommended: new carousel after 5–10 sets
 
-Direktna korisnička instrukcija, 24. novembar 2026: „kad se nakupi 5–10 novih Recommended setova na sajtu, pripremamo novi karusel u tom formatu, bez ponavljanja setova iz prethodnih karusela”.
+Direct November 24, 2026 instruction: “When 5–10 new Recommended sets accumulate on the website, prepare a new carousel in this format without repeating previous-carousel sets.”
 
-- Pri obradi Recommended izbora proveri koliko je novih setova javno dodato na sajt i još nije korišćeno u prethodnim karuselima. Kada ih ima 5–10, pripremi novi izbor u postojećem video-karusel formatu; pet je dovoljno, nema obaveze čekanja deset. Ako ih se nakupilo više, napravi izbor od 5–10, a ostale sačuvaj za naredni paket.
-- „Novi” znači novododati u Recommended i neiskorišćeni u karuselima, ne nužno nov datum nastupa ili YouTube uploada. Pronađeni kandidati koji još nisu na sajtu ne ulaze u ovaj broj. Proveri aktuelnu dostupnost i primeni poslednje uredničke korekcije iz [Recommended reference](calendar-i-recommended.md#recommended--suza-recommends).
-- Pre izbora pročitaj prethodne set liste i evidencije isporučenih/sačuvanih karusela, uključujući prvi paket u `carousel-draft/revision-7/set-list.md`. Deduplikuj po YouTube video ID-u i istom nastupu na drugim kanalima. Drugi snimak istog nastupa nije novi set; drugi nastup istog artista može biti nov izbor. Nedostajuću istoriju označi kao otvorenu proveru, ne kao dokaz da set nije korišćen.
-- Uz svaki novi paket sačuvaj listu artista/nastupa, izvorne URL-ove i video ID-jeve, minutaže, datum i putanju ili Canva link paketa. Beleži uključene setove i status pripreme/isporuke odvojeno od potvrđene Instagram objave. Ne vraćaj ih automatski u sledeći izbor samo zato što Instagram objava nije potvrđena; povučene nacrte razlikuj od isporučenih karusela.
-- Primeni postojeći format ispod: zaseban video-cover, po jedan približno 20-sekundni slajd po setu sa originalnim zvukom, 4:5, Telegraf, originalni logo i beli sajt/SWIPE footer. Cover koristi drugi segment od set slajda istog nastupa. Pripremi engleski caption sa pozivom na kompletne setove u Recommended rubrici, kroz stvarno dostupan put do sajta. Sezonski naslov prethodnog paketa nije stalni naziv; završni CTA je opciona dogovorena varijanta.
-- Isporuči Canva radnu verziju u okviru aktuelnih mogućnosti, uz tačno navedenu editabilnost, odvojene numerisane MP4 fajlove i listu izvora/minutaža prema pravilima provere i isporuke ispod. Pravilo određuje povod za pripremu; ne uvodi novu automatizaciju, ne menja postojeći raspored i ne daje dozvolu za Instagram objavu ili druge hosted upise.
+- Count newly public website sets not yet used in prior carousels. At 5–10, prepare a selection in the existing format; five suffices, no need to wait for ten. If more, select 5–10 and retain others for next time.
+- New means newly added to Recommended/unused in carousels, not necessarily a new performance/upload. Candidates not yet on the website do not count. Verify availability/latest [Recommended corrections](calendar-i-recommended.md#recommended--suza-recommends).
+- Read earlier set lists/delivered or saved carousel logs, including `carousel-draft/revision-7/set-list.md`. Deduplicate by YouTube ID and same performance across channels. Another recording of the same performance is not new; another performance by the same artist may be. Missing history is an open check, not proof of nonuse.
+- Save artists/performances, source URLs/IDs, timestamps, date and package path/Canva link. Track inclusion/preparation/delivery separately from Instagram publication. Do not automatically reuse delivered sets because publication is unconfirmed; distinguish withdrawn drafts.
+- Existing format: separate video cover, about 20-second original-audio slide per set, 4:5, Telegraf, original logo/white website-SWIPE footer. Cover uses a different segment from that performance's set slide. English caption invites full sets in Recommended via an actual website route. Prior seasonal title is not permanent; closing CTA is optional/agreed.
+- Deliver Canva working version with accurate editability description, separate numbered MP4s and source/timestamp list. This defines preparation trigger, not a new automation, schedule change or Instagram/other hosted-write permission.
 
-## Ulaz, izbor i redosled
+## Inputs, selection and order
 
-- Korisnik dostavlja Canva template i jedan ili više YouTube linkova. Može ih slati postepeno. Prikupljaj linkove, ukloni duplikate i poštuj naknadno povučene snimke.
-- Kod selekcije više setova: jedan cover plus po jedan slajd za svaki uključen set; broj setova u naslovu cover-a mora odgovarati konačnom izboru. Nemoj praviti novu kompletnu Canva kopiju za svaki dodatni link dok izbor još stiže.
-- Napravi prvi probni slajd radi dogovora o izgledu, zatim održavaj jednu radnu kopiju karusela. Sačuvaj originalni template.
-- Proveri ime artista, naziv nastupa, venue/lokaciju, datum snimanja i datum YouTube objave. Sveža objava može biti snimak starijeg nastupa. Primer iz ove sesije: Digweed set u Het Sieraad snimljen je 29.11.2025, a objavljen u novembru 2026.
-- Uz paket čuvaj listu svih setova, izvorne linkove i početak/kraj svakog isečka. Ne izmišljaj track ID ili tačan dan nastupa ako izvor potvrđuje samo festivalski vikend.
+- User supplies a Canva template/YouTube links, possibly gradually. Collect, deduplicate and respect withdrawals.
+- Multiple-set selection: one cover plus one slide per set; cover count must match final selection. Do not create a complete new Canva copy for every incoming link.
+- Make a first test slide to agree appearance, then maintain one working copy. Preserve original template.
+- Verify artist, performance, venue/location, recording/upload dates. Fresh uploads may show old performances: this session's Digweed Het Sieraad set was recorded November 29, 2025 and uploaded November 2026.
+- Keep all sets, source links/clip starts/ends with the package. Do not invent track IDs/exact dates when only a festival weekend is confirmed.
 
-## Varijanta: jedan novi set, najviše 10 slajdova
+## Variant: one new set, at most 10 slides
 
-Direktan dogovor od 12. novembra 2026: kada izađe samo jedan set, isti način rada može da se primeni kao **jedan video-cover plus do devet video-slajdova iz tog seta, najviše 10 slajdova ukupno**. To je korisnikov limit za ovu varijantu, ne tvrdnja o tehničkom limitu Instagrama.
+Direct November 12 agreement: **one video cover plus up to nine clips from the same set, ten slides total**. User's variant limit, not a claim about Instagram's technical maximum.
 
-Ako se doda i zaseban završni CTA slajd, on ulazi u tih 10: cover + najviše osam isečaka + završni. Završni slajd nije obavezan bez dogovora.
+A separate final CTA counts within ten: cover + up to eight clips + final. Final slide is optional unless agreed.
 
-- Biraj više različitih dobrih momenata iz jednog nastupa, sa polaznim isečcima od oko 20 sekundi. Broj prilagodi kvalitetu materijala; nema obaveze da se popuni svih 10 slajdova.
-- Isečci treba da budu različiti i da se ne preklapaju, uključujući cover. Za više slajdova proširi pregled kroz set umesto da nekoliko uzastopnih delova istog minuta predstaviš kao različite highlight-e.
-- Primeni isti vizuelni standard: video preko celog 4:5 kadra, oštri Telegraf natpisi, isti uppercase opisi i footer, originalni Suza logo gore desno na klipovima. Za cover prati najnoviji raspored i footer iz odeljka Video-cover ispod.
-- Cover predstavlja jednog artista i konkretan set/nastup. Ne koristi naslov sa brojem „novih setova” kada su svi slajdovi iz istog seta. Delove možeš označiti rednim brojem ili proverenim nazivom trake kada to pomaže; ne izmišljaj track ID-jeve.
-- Isporuka je ista: cover i svaki isečak kao odvojen numerisan MP4, plus jedan izvorni YouTube link i sve vremenske oznake u pratećoj listi. Ovaj dogovor definiše budući format; sam po sebi nije nalog da se neki ranije dostavljen link odmah preradi u tu varijantu.
+- Select different good moments, initially about 20 seconds each. Count follows quality; no need to fill ten.
+- No overlapping clips, including cover. Review broadly rather than presenting adjacent parts of one minute as distinct highlights.
+- Same visual standard: full-frame 4:5, sharp Telegraf, consistent uppercase descriptions/footer, original top-right logo on clips. Cover follows latest Video cover layout/footer below.
+- Cover identifies one artist/performance, not a count of new sets. Number parts or use verified track titles only when useful; do not invent IDs.
+- Same delivery: separate numbered MP4 cover/clips and one YouTube source with every timestamp. Defines a future format, not an instruction to rework an earlier link immediately.
 
-## Izbor 20 sekundi
+## Selecting 20 seconds
 
-- Korisnik je izričito tražio da se probaju **peak-time momenti**. Traži aktivan ritam, bas i dobar muzički trenutak uz upotrebljiv kadar. Proizvoljno izabrana minutaža nije gotov urednički izbor.
-- Uporedi više kandidata. Ako možeš da preslušaš, proveri i muzičku frazu, break/drop i ulazak/izlazak. Nivo basa, RMS i pravilnost ritma mogu pomoći da se kandidati suze; glasnoća sama nije dokaz vrhunca seta.
-- U testu su poređena po tri kratka prozora u kasnijem delu svakog seta, pa je biran kontinuiran deo od 20 sekundi. To je praktičan postupak za uži izbor, ne pravilo da je baš 50%, 66% ili 80% trajanja uvek najbolji trenutak.
-- Ne tvrdi da si preslušao ceo set ili pronašao njegov apsolutni vrhunac ako je urađeno samo tehničko poređenje i vizuelni pregled. Daj tačne vremenske oznake za proveru.
-- Ako korisnik odbije jedan isečak, promeni taj deo i ponovo proveri kadar. Zadrži prihvaćene izbore za ostale setove. Prvi Tantum izbor iz ove sesije je odbijen; kasniji kandidat je 01:59:44–02:00:04, bez zasebne potvrde da je konačan favorit.
-- Sačuvaj originalni zvuk nastupa. Novi voice-over, generisana muzika ili AI video nisu deo ovog formata bez posebnog zahteva.
+- User explicitly requested **peak-time moments**. Seek active rhythm/bass/good musical moments with useful framing; arbitrary timestamps are not finished editorial selection.
+- Compare candidates. Where listening is possible, check phrase, break/drop and entry/exit. Bass, RMS/rhythmic regularity can narrow choices; loudness alone does not establish a peak.
+- Test compared three short later-set windows, choosing a continuous 20 seconds. Practical shortlist method, not a rule that 50%, 66%/80% is best.
+- Do not claim whole-set listening/absolute peak if only technical comparison/visual review occurred. Provide exact timestamps.
+- If rejected, replace that clip/check framing while retaining accepted other sets. First Tantum choice rejected; later 01:59:44–02:00:04 candidate lacked separate final-favorite confirmation.
+- Preserve original performance audio. No voiceover, generated music/AI video without separate request.
 
-## Slajd sa setom
+## Set slide
 
-- Polazni format je **1080 × 1350, 4:5**, sa isečkom od **20 sekundi**. Video pokriva ceo slajd uz očuvan odnos stranica i promišljeno kadriranje.
-- Korisnik je odbacio plavi panel ispod snimka. Bez takve pune pozadine ili crnih traka; prirodna plava svetla unutar izvornog snimka ostaju deo snimka.
-- Proveri više kadrova kroz svih 20 sekundi. Centrirano sečenje 16:9 u 4:5 može odseći di-džeja; prilagodi horizontalni položaj ili ga menjaj uz rezove kada je potrebno.
-- Beli naslov artista i kraći opis nastupa stoje niže, preko videa. Blago zatamnjenje pri dnu podržava čitljivost. Ne prekrivaj nepotrebno lice i važnu radnju.
-- **Svi opisi venue-a/lokacije/datuma moraju imati isti font, veličinu i prored, i biti UPPERCASE.** Direktna referenca je korisnikovo „Digweed je dobar”. Kopiraj stil njegovog opisa, a ne proizvoljno sličan font iz sistema.
-- U prvom Canva template-u taj stil potiče iz pasusa na strani 5. Menjanje `font_weight` ili teksta u velika slova ne menja porodicu fonta. Ne ostavljaj nasleđene različite porodice fontova po stranicama.
-- Naknadnom proverom izvornog Canva editora 12. novembra potvrđen je **Telegraf** za cover naslov i referentni opis. Na ovoj mašini postoje `TelegrafRegular_*.otf` i `Telegraf UltraBold 800.otf` u korisnikovom `Library/Fonts`. Za oštar lokalni render koristi originalne fontove: Regular za opis/sajt, UltraBold za artist naslove; težine na cover-u prati prema odobrenom pregledu ispod. Putanje pronađi u tekućem okruženju.
-- Radne mere ranijeg template-a: opis x=81, širina 928, veličina 28, prored 1.22; jednoredni artist naslov oko y=975, dvoredni više. Raniji fiksni opis y=1090 zamenjen je [odobrenim kompaktnijim razmakom od 25. novembra](#odobrena-kompaktnija-tipografija-25-novembar-2026): lokaciju postavljaj prema stvarnoj donjoj ivici imena.
-- Korisnik je izričito potvrdio „mi koristimo telegraf”. U statičnom grafičkom prikazu proveri stvarno primenjen font, ne samo prisustvo Telegraf fajla. Stilovi okruženja su u ovoj sesiji pregazili font na `h2` i `p`, iako je bio zadat na roditeljskom kontejneru. Postavi `font-family` direktno na naslov, njegove redove, podnaslov i kategoriju, pa u browseru proveri primenjenu porodicu i učitane rezove. U finalno odobrenoj cover varijanti prvi red je stvarni Telegraf UltraBold 800, a drugi Telegraf Regular 400.
-- Naslove i tačna imena sačuvaj. Zahtev za ujednačenim fontom opisa ne predstavlja zahtev da se svaki artist naslov ili drugi Suza format prevede u isti font.
+- Starting **1080 × 1350, 4:5**, **20 seconds**, full-frame with preserved aspect/thoughtful crop.
+- User rejected the blue panel below video. No solid panel/black bars; natural blue stage lights remain.
+- Inspect multiple frames throughout 20 seconds. Center 16:9-to-4:5 crop may cut off the DJ; adjust horizontal position/change with cuts.
+- White artist heading/shorter performance description lower over video, slight bottom darkening. Avoid faces/important action.
+- **All venue/location/date descriptions use identical font, size/leading and UPPERCASE.** User reference: “Digweed is good.” Copy that description style, not a vaguely similar system font.
+- First template style comes from page-5 paragraph. Changing `font_weight`/capitalization does not change font family. Remove inherited inter-page family differences.
+- November 12 native-editor check confirmed **Telegraf** for cover/description. This machine has `TelegrafRegular_*.otf`, `Telegraf UltraBold 800.otf` in user `Library/Fonts`. Use originals for sharp renders: Regular description/website, UltraBold artist headings, approved cover weights below. Discover current paths.
+- Earlier template: description x=81, width 928, 28 px, leading 1.22; single-line artist around y=975, multi-line higher. Fixed description y=1090 superseded by [November 25 compact spacing](#approved-compact-typography-november-25-2026); position from the name's visible bottom edge.
+- User explicitly confirmed “We use Telegraf”. Verify actual application, not file presence. Environment styles overrode `h2`/`p` despite parent declarations. Set `font-family` directly on heading/lines/subheading/category and verify browser family/loaded weights. Approved cover: real UltraBold 800 first line, Regular 400 second.
+- Preserve titles/exact names. Consistent description fonts do not require every artist heading/other format to use that same font.
 
-## Footer i originalni logo
+## Footer and original logo
 
-- Na **svakom slajdu sa setom** stoji isti čitljiv beli footer: `www.progresivnasuza.com` dole levo i **SWIPE** sa strelicama dole desno. Važi i za poslednji set kada korisnik traži isti footer na svim setovima.
-- Iste dimenzije, položaj i belina na svim slajdovima. Proveri stvarni izvoz: neke kopirane Canva komponente imaju tamnoplavi tint koji na videu postaje praktično nevidljiv.
-- U ovoj verziji footer zauzima donjih 140 px, od y=1210; sajt počinje oko x=81/y=1242, a swipe oko x=862/y=1231. [Zajednički beli footer](../assets/dj-set-carousel/footer-white.png) je transparentni crop širine 1080 i visine 140; postavlja se na y=1210.
-- Na svim slajdovima sa setovima mora biti **originalni Suza logo gore desno**. Poslednja korisnička korekcija je bila da nedostaje na ostalim klipovima. Za ovaj prelom: x=940, y=54, oko 60 × 79 px, uz sigurnu marginu od ivice.
-- Koristi izvorni Canva asset `MAHAmGEfisY` ili [sačuvani originalni logo](../assets/dj-set-carousel/suza-logo-white.png). Lokalni PNG je Canva thumbnail 151 × 199, dovoljan za ovaj mali ugaoni znak; za veću primenu nabavi master. Canva metadata izvornika je 1732 × 2288.
-- Sačuvaj stvarni oblik, providnost i detalje logotipa. Ne zamenjuj ga novim crtežom kapljice, AI varijantom ili skicama iz `design/suza-wordmark/`. Ne pretvaraj višebojne/crne detalje originala u jednobojnu masku pri izvlačenju teksta.
+- **Every set slide** has readable white `www.progresivnasuza.com` bottom left and **SWIPE**/arrows bottom right, including final set when consistent footer is requested.
+- Same size, position/whiteness throughout. Check actual exports; some copied components have nearly invisible dark-blue tint.
+- This version's footer: bottom 140 px from y=1210; website around x=81/y=1242, swipe x=862/y=1231. [Shared white footer](../assets/dj-set-carousel/footer-white.png): transparent 1080 × 140 crop placed y=1210.
+- Every set slide needs **original Suza logo top right**. Last correction flagged missing logos on other clips. This layout: x=940/y=54, about 60 × 79 px, safe edge margin.
+- Use original Canva `MAHAmGEfisY` or [saved logo](../assets/dj-set-carousel/suza-logo-white.png). Local 151 × 199 thumbnail suffices for this small mark; obtain master for larger use. Original Canva metadata: 1732 × 2288.
+- Preserve shape, transparency/details. No redrawn drop, AI variant or `design/suza-wordmark/` sketches. Do not mask original multicolor/black details into one color while extracting text.
 
-## Video-cover
+## Video cover
 
-- Najnoviji izbor u ovom formatu je **video-cover**, takođe preko celog 4:5 kadra. U izvedenoj verziji ima 20 sekundi i originalni zvuk, pa se isporučuje kao zaseban MP4.
-- Kod selekcije više setova naslov kratko predstavlja celu selekciju, uz originalni Suza logo i dogovorenu kategoriju. Prati dogovoreni naslov i fokus na slušanju iz odeljka ispod. Ako naslov ili podnaslov sadrži broj, ažuriraj ga posle konačnog izbora. Za jedan set koristi njegovog artista/nastup, prema posebnoj varijanti iznad.
-- **Najnovija korekcija: cover treba da ima sajt i SWIPE.** Korisnik je 12. novembra naknadno ukazao da mu oni nedostaju i dostavio Instagram referencu Balance Croatia 2027. Ovo zamenjuje raniju instrukciju da cover bude bez footer-a. Koristi isti oštar beli sajt/SWIPE kao na set slajdovima, pri dnu.
-- Glavni snimak bira se prema korisnikovoj instrukciji. U izdanju od 12. novembra korisnik je odbio Parra for Cuva, zatim predlog Guy J b2b Guy Mantzur, i izabrao **Marsh** za cover. To je izbor ovog izdanja, ne trajna zabrana tih artista u budućim cover-ima ili izbacivanje njihovih zasebnih set slajdova.
-- **Cover mora koristiti drugi, nepreklapajući segment od zasebnog slajda istog artista.** Korisnik je izričito odbio ponavljanje istog Marsh isečka. Poslednji izbor: cover 01:37:50–01:38:10, zasebni Marsh slajd 01:21:44–01:22:04.
-- Najnoviji cover pravac po korisnikovoj Instagram referenci: originalni Suza logo **gore levo**, kategorija **YOUTUBE gore desno** umesto NEWS, naslov i duži podnaslov niže, sajt/SWIPE pri dnu. **Izbaci SUZA SELECTS.** Prethodni zahtev za okvir oko tog eyebrow-a time je prevaziđen; ne zadržavaj uklonjenu oznaku samo radi okvira. Logo gore desno i dalje važi za zasebne set slajdove.
-- Kada se dogovara ova revizija cover-a, **prvo uradi statičan grafički prikaz i poziciju u razgovoru, pa tek posle korisničkog izbora prenesi raspored na video**. Direktno: „da li možemo prvo grafički poziciju da ovde odradimo, pa da onda uradiš video”. Ne renderuj novu cover MP4 verziju dok raspored još nije odabran.
+- Latest choice: full-frame 4:5 **video cover**, executed as 20 seconds/original audio/separate MP4.
+- Multi-set title briefly represents selection with original logo/agreed category, emphasizing listening below. Update any number after final selection. Single-set cover identifies its artist/performance.
+- **Latest correction: website/SWIPE also on cover.** November 12 user flagged omissions and supplied Balance Croatia 2027 Instagram reference, superseding no-footer instruction. Same sharp white footer at bottom.
+- Main footage follows user choice. November 12: Parra for Cuva rejected, then Guy J b2b Guy Mantzur proposal rejected, **Marsh** selected. Specific edition choice, not future artist bans/removal of their set slides.
+- **Cover uses a different nonoverlapping segment from the same artist's set slide.** Repeated Marsh clip explicitly rejected. Latest cover 01:37:50–01:38:10; separate slide 01:21:44–01:22:04.
+- Latest reference: original logo **top left**, **YOUTUBE top right** instead of NEWS, lower title/longer subtitle, footer. **Remove SUZA SELECTS**, superseding its earlier outline request. Set slides retain top-right logo.
+- When agreeing this cover revision, **first show static layout/position in chat, then transfer to video after selection**. Direct instruction requested graphic positioning before video. Do not render new cover MP4s before layout selection.
 
-### Odobrena kompaktnija tipografija, 25. novembar 2026.
+### Approved compact typography, November 25, 2026
 
-Korisnik: „cover nije bas usaglasen sa ostatkom canva postova, nize nam je naslov i font sa manjim razmakom”, a na set slajdovima tražio je manji razmak između izvođača i lokacije. Zatražio je samo dva statična primera za usaglašavanje ubuduće, zatim oba prihvatio: **„da to je to”**. Ovo je najnoviji odobren raspored za naredne DJ-set/Recommended karusele; zamenjuje starije mere položaja naslova, tracking/prored cover-a i razmak artist/lokacija ispod. Ne primenjuj ga automatski na druge Suza formate.
+User said cover was inconsistent with other Canva posts: lower title/tighter spacing; also less artist-location gap on set slides. Requested only two static examples for future alignment, then accepted both: **“Yes, that's it.”** Latest approved DJ-set/Recommended layout, superseding older cover positions/tracking/leading and artist-location gaps below. Not automatic for other formats.
 
-Odobreni statični primeri: [cover](../assets/dj-set-carousel/approved-cover-layout-2026-11-25.jpg) i [set slajd](../assets/dj-set-carousel/approved-set-layout-2026-11-25.jpg). To su lokalni grafički pregledi odobreni u razgovoru, ne dokazi novog Canva upisa ili ponovnog renderovanja svih videa. Korisnikovo odobrenje ovih primera ne proširuje zahtev na obradu celog postojećeg paketa.
+Approved [cover](../assets/dj-set-carousel/approved-cover-layout-2026-11-25.jpg) and [set slide](../assets/dj-set-carousel/approved-set-layout-2026-11-25.jpg). Local graphic previews approved in conversation, not new Canva writes/all-video rerenders. Approval does not expand to the whole existing package.
 
-Mere su u logičkim pikselima za **1080 × 1350**; render primera je rađen u 2× rezoluciji pa smanjen. Canva jedinice i font metrics ne pretvaraj slepo iz ovih vrednosti: proveri stvarni prikaz prema odobrenim slikama.
+Logical pixels for **1080 × 1350**, rendered 2×/downsampled. Do not blindly convert to Canva units/font metrics; compare actual appearance.
 
-| Deo | Odobrena polazna postavka |
+| Part | Approved starting setting |
 | --- | --- |
-| Cover naslov | Centriran, prvi red vidljivih slova y=920, drugi y=1000; približno 100 px niže od prethodnog preloma |
-| Font cover naslova | Telegraf UltraBold 800 za prvi red, Regular za drugi, 88 px; tracking **−2.2 px**, razmak vrhova redova **80 px** umesto ranijih 94 px |
-| Podnaslov cover-a | Telegraf Regular 32 px; redovi y=1110 i 1150 u odobrenom primeru |
-| Artist/lokacija | Lokacija približno **22 px ispod stvarne donje ivice poslednjeg reda imena**, da ime i mesto čine jednu celinu |
-| Set primer sa dva reda imena | Telegraf UltraBold 72 px; redovi y=890 i 967.76; opis Regular 28 px počinje y=1040 umesto y=1090, prored približno 34.16 px |
+| Cover heading | Centered; visible line tops y=920/y=1000, about 100 px lower than previous |
+| Cover font | Telegraf UltraBold 800 first line, Regular second, 88 px; tracking **−2.2 px**, line-top gap **80 px** instead of 94 |
+| Cover subtitle | Telegraf Regular 32 px; lines y=1110/1150 in example |
+| Artist/location | Location about **22 px below visible bottom of last name line**, as one unit |
+| Two-line set example | UltraBold 72 px, lines y=890/967.76; Regular 28 px description at y=1040 instead of 1090, leading about 34.16 px |
 
-Zadrži originalni logo i postojeći website/SWIPE footer. Za različitu dužinu imena ili naslovni copy prilagodi prelom uz očuvan niži položaj i kompaktan odnos elemenata. Razmak artist/lokacija meri od vidljivih slova, ne od visine praznog tekstualnog polja; y=1040 je mera konkretnog dvorednog primera, ne fiksni početak opisa za svaki artist naslov. Ne sabijaj tekst tako da izgubi čitljivost.
+Retain logo/website-SWIPE footer. Adapt wrapping for name/title length while preserving lower/compact relationships. Measure visible glyphs, not empty text-box height. y=1040 belongs to this two-line example, not every title. Preserve readability.
 
-Izvorni radni primeri i mere: `output/recommended-carousel-2026-11-24/layout-review-2026-11-25/` u Suza projektu. Naslovi i broj devet pripadaju tom primeru; za novi izbor koristi stvarni copy i broj setova.
+Working examples/measurements: `output/recommended-carousel-2026-11-24/layout-review-2026-11-25/`. Titles/nine-set count are example-specific.
 
-### Raniji odobren grafički raspored cover-a, 12. novembar 2026.
+### Earlier approved cover layout, November 12, 2026
 
-Korisnik je izabrao poziciju **„Kao referenca”**, zatim korigovan pregled sa stvarnim Telegraf fontom i varijantu **„UltraBold + Regular”**, pa odobrio finalnu izradu: „odlicno, cepaj finalni cover, upisuj sve u skill i zavrsavamo”. Ovo su istorijske mere tog 1080 × 1350 preloma. Za budući cover koristi novije odobrenje od 25. novembra iznad za položaj i razmake; ostali elementi ostaju relevantni kada nisu promenjeni novijim briefom.
+User chose **“Like the reference”**, corrected actual-Telegraf preview, **“UltraBold + Regular”**, then explicitly approved final cover/skill update. Historical 1080 × 1350 settings; future covers use November 25 positions/spacing, other elements remain unless changed.
 
-| Element | Odobren izgled i položaj |
+| Element | Approved appearance/position |
 | --- | --- |
-| Originalni logo | Gore levo, x=70, y=60, 60 × 79 px |
-| Kategorija | `YOUTUBE` gore desno, desna margina 81, y=81, Telegraf Regular 400, 30 px, razmak slova 1.5 px |
-| Tekstualni blok | Centriran, x=76, desna margina 76, y=820 |
-| Prvi red naslova | `THE AUTUMN`, Telegraf UltraBold 800, 88 px |
-| Drugi red naslova | `SET SELECTION`, Telegraf Regular 400, 88 px |
-| Naslov | Prored 1.07, razmak slova 0; bez SUZA SELECTS, zasebnog eyebrow-a ili okvira |
-| Podnaslov | Telegraf Regular 400, 32 px, prored 1.32, razmak 28 px posle naslova |
-| Footer | Isti beli `www.progresivnasuza.com` i SWIPE kao na setovima, zajednički sloj 1080 × 140 na y=1210 |
+| Original logo | Top left, x=70/y=60, 60 × 79 px |
+| Category | `YOUTUBE` top right, right margin 81, y=81, Regular 400, 30 px, tracking 1.5 px |
+| Text block | Centered, x=76/right margin 76, y=820 |
+| First title line | `THE AUTUMN`, UltraBold 800, 88 px |
+| Second line | `SET SELECTION`, Regular 400, 88 px |
+| Title | Leading 1.07, tracking 0; no SUZA SELECTS/eyebrow/frame |
+| Subtitle | Regular 400, 32 px, leading 1.32, 28 px after title |
+| Footer | Same white website/SWIPE, shared 1080 × 140 layer at y=1210 |
 
-Odobren duži podnaslov, sa ovim prelomom:
+Approved longer subtitle/wrapping:
 
 > Nine fresh video sets to keep you company this autumn,
 > from club dancefloors to festival stages and Visegrád Castle.
 
-Zadrži zatamnjenje pri dnu preko celog Marsh snimka radi čitljivosti. Prenesi odobren grafički raspored na postojeći, zaseban Marsh cover isečak; izbor ovog izgleda nije nalog za menjanje ostalih devet set videa ili završnog slajda.
+Keep bottom darkening across Marsh footage. Transfer approved graphic layout to separate existing cover clip; no instruction to change other nine set videos/final slide.
 
-### Naslov, podnaslov i završni slajd
+### Title, subtitle and final slide
 
-- Korisnik je naglasio da je sadržaj pre svega za **slušanje**, uz mogućnost gledanja. Naslov koji ga svodi samo na „watch” nije odgovarao ovom izboru. Naslov razvijaj zajedno s korisnikom kada to traži; ne zaključuj da je prvi asistentov predlog prihvaćen.
-- Za jesenju selekciju izabran je **THE AUTUMN SET SELECTION**. Prvobitni kratki podnaslov sa osam setova prvo je ažuriran na devet posle dodavanja Astrala, a zatim zamenjen odobrenim dužim podnaslovom iz grafičkog rasporeda iznad. To je copy ovog izdanja, ne stalni naziv svih budućih objava. Broj u podnaslovu prilagodi konačnom broju setova; sezonu i novu temu proveri prema konkretnom briefu.
-- Odobren je zaseban završni slajd: **WHAT DID WE MISS?** uz **Drop a recent set in the comments.** U ovom pregledu ima zaseban, zatamnjen video-isečak i Suza logo, bez set-footer-a. Koristi ga kao dogovorenu varijantu poziva publici za nove predloge, ne kao obavezan završetak svakog budućeg karusela.
-- Caption pripremi odvojeno, na engleskom, sa tačnim artistima/nastupima i bez izmišljenog „link in bio”. Za ovaj zadatak tražen je i spisak svih setova u caption-u; završni poziv usklađen je sa „What did we miss?”. Posle prvog nacrta koji je uglavnom ponavljao podnaslov i spisak korisnik je tražio „malo zanimljiviji caption”: uvedi prirodan povod vezan za slušanje, zadrži proverene artiste/setove i smisleno pitanje zajednici, bez generičkog hype-a. Kasniji zanimljiviji caption ostaje dostavljeni nacrt; sačuvaj ga kao odobren primer tek uz zasebno korisničko prihvatanje.
+- User emphasized **listening**, with viewing available. A watch-only title did not fit. Develop titles with user when requested; first assistant proposal is not assumed accepted.
+- Selected **THE AUTUMN SET SELECTION**. Initial eight-set subtitle updated to nine after Astral, then replaced by longer approved text. Edition-specific, not permanent. Match final count/season/topic to brief.
+- Separate final **WHAT DID WE MISS? / Drop a recent set in the comments.** approved. This preview uses separate darkened clip/logo without set footer. Agreed community suggestion variant, not mandatory for every carousel.
+- Separate English caption with exact artists/performances, no invented bio link. Here all sets requested in caption; closing matches question. After list/subtitle-heavy first draft, user wanted “a more interesting caption”: natural listening occasion, verified artists/sets/community question, no generic hype. Later caption remains delivered draft until separately accepted.
 
-## Canva i izrada
+## Canva and production
 
-- Polazni template ove sesije: [Northern Exposure](https://canva.link/bbkeeujh0lmtlsw), design ID `DAHQIgpFcXM`. To je vizuelna referenca; Northern Exposure copy ne pripada novom izboru setova.
-- Koristi povezane Canva alate za čitanje, radnu kopiju i nacrt. Sačuvaj editabilan tekst kada aktuelne mogućnosti to dozvoljavaju.
-- U testu od 12. novembra 2026. `update_fill` videom na page background prijavljivao je uspeh, ali readback je zadržao prethodnu sliku i preview je ostao crn. Rešenje je bilo **MEDIA video element preko celog slajda**, pa **transparentni PNG sa tekstom iznad njega**. `insert_fill` medija dolazi preko postojećeg teksta. Ovo je zabeleženo ograničenje testirane integracije; proveri aktuelno ponašanje pre primene fallback-a.
-- Za proveru tačnog stila i preloma opisa korišćeno je jedno izvorno Digweed tekstualno polje u privremenom nacrtu: isti stil, položaj i veličina, pa zamena uppercase opisa za svaki set. Crna preview ploča može služiti proveri položaja i metrike. Za finalni PNG sloj ponovo iscrtaj tekst direktno iz originalnih fontova u punoj ili dvostrukoj rezoluciji; originalni logo dodaj kao poseban asset.
-- PNG fallback daje grafički sloj koji može da se pomera ili zameni; slova u njemu nisu native Canva text. Ne predstavljaj takav rezultat kao potpuno editabilan tekst. Lokalni MP4 može se komponovati istim video/PNG/logo slojevima pomoću FFmpeg-a.
-- Ako je sajt već utisnut u pripremljeni video, napravi čistu pozadinsku verziju iz izvora pre dodavanja zajedničkog footer-a. Nemoj ostaviti dva različita sajta jedan preko drugog.
-- Za javne izvore preuzmi potreban isečak; ceo višesatni video nije potreban kada range download radi. Za montažu su dovoljni FFmpeg i po potrebi yt-dlp. Runtime i privremene direktorijume otkrij u tekućem okruženju; ne zavisi od stare `/private/tmp` putanje ili potpisanog URL-a.
-- U ovom testu Canva media CDN logo je odbio podrazumevani Python zahtev sa 403; čitanje istog dobijenog URL-a uspelo je sa standardnim browser User-Agent i `Referer: https://www.canva.com/`. Ne menjaj ili izmišljaj potpisane URL parametre. Po potrebi ponovo zatraži svežu asset metadata referencu.
-- Preview i povratni podaci moraju potvrditi stvarno primenjene izmene. Oznaka `success` nije sama dokaz dobrog rendera. Poštuj aktuelni zahtev Canva alata za pregled i eksplicitno odobrenje pre commit-a; priprema nacrta nije potvrda da je dizajn sačuvan ili objavljen.
-- Canva editing transaction je privremen. U ovoj sesiji je istekao tokom dužih revizija. Čuvaj lokalno asset ID-jeve, raspored i gotove fajlove. Ako alat prijavi da transaction ne postoji, pokreni svež nacrt iz iste radne kopije i rekonstruiši ga iz sačuvanih asset-a; ne tvrdi da su nesačuvane izmene opstale.
+- Session template: [Northern Exposure](https://canva.link/bbkeeujh0lmtlsw), `DAHQIgpFcXM`, visual reference, not copy for new sets.
+- Use connected Canva reading/copy/draft tools; retain editable text where supported.
+- November 12 `update_fill` video on background reported success but reread retained old image/black preview. Solution: full-slide **MEDIA video**, then **transparent text PNG above**. `insert_fill` media covers existing text. Recorded integration limitation; check current behavior before fallback.
+- For exact description style/wrapping, reused original Digweed text field in a temporary draft, replacing uppercase descriptions with same style/position/size. Black preview plate can verify metrics. Final PNG text must be rerendered from original fonts at full/double resolution; logo separate.
+- PNG fallback permits moving/replacing graphics, **not native editable letters**. Describe accurately. Local MP4 can use same video/PNG/logo layers with FFmpeg.
+- If website is already burned into footage, rebuild clean source background before shared footer. Avoid duplicate overlaid websites.
+- Download required public-source segments, not full multi-hour videos when range downloads work. FFmpeg/optional yt-dlp suffice. Discover current runtime/temp paths, not old `/private/tmp` or signed URLs.
+- Canva media CDN logo returned 403 to default Python request; same supplied URL worked with standard browser User-Agent and `Referer: https://www.canva.com/`. Do not alter/invent signed parameters. Request fresh asset metadata if needed.
+- Preview/readback must confirm actual changes; `success` alone is not rendering proof. Respect current preview/explicit-approval-before-commit requirements. Draft preparation does not prove saving/publication.
+- Transactions are temporary; one expired during long revisions. Save asset IDs/layout/files locally. If missing, create a fresh draft from same working copy and reconstruct; do not claim unsaved changes survived.
 
-## Provera i isporuka
+## Verification and delivery
 
-- **Ne koristi uvećane Canva thumbnails kao finalne natpise ili footer.** To je u ovoj sesiji izazvalo mutne naslove, SWIPE i `progresivnasuza.com`, i korisnik je izričito ukazao na problem dok mu je video bio prihvatljiv. Preview od 480 × 600 nije produkcijski izvor za tekst na 1080 × 1350.
-- Finalni natpisi treba da budu native tekst/vektori ili transparentni raster iscrtan direktno iz fonta na najmanje izlaznoj rezoluciji. U poslednjoj verziji Telegraf natpisi su renderovani na **2160 × 2700**, pa kvalitetno smanjeni pri finalnoj 1080 × 1350 kompoziciji. Beli SWIPE okvir i strelice su ponovo nacrtani kao vektorska geometrija; sajt je iscrtan iz fonta. [Footer u 2× rezoluciji](../assets/dj-set-carousel/footer-white-2x.png) može se koristiti na donjih 140 logičkih piksela.
-- Kada je video dobar, problem mutnog teksta rešavaj na tekstualnom sloju; dodatno povećavanje video rezolucije samo po sebi neće izoštriti natpise. Za kvalitetan H.264 finalni izvoz u ovom testu korišćen je CRF 16 i originalni audio. Ne predstavljaj običan upscale kao dodatni izvorni detalj.
-- Isporuči **odvojen, numerisan MP4 za svaki slajd**: `01-cover.mp4`, zatim svaki set. Korisnik kači slajd po slajd u jedan Instagram karusel. Spojeni video služi samo pregledu i ne zamenjuje pojedinačne fajlove.
-- ZIP sadrži pojedinačne MP4 fajlove i listu setova sa izvornim linkovima i vremenskim oznakama. Spojeni preview može biti zaseban link, izvan ZIP-a da ne duplira veliku količinu videa.
-- Proveri svaki video: dekodira se bez greške, 1080 × 1350, 20 sekundi, audio stream postoji i ima signal. Proveri da cover zaista ima pokret.
-- Pregledaj svaki slajd u stvarnom izvozu i u Canva nacrtu: nema plavog panela/crnih traka, isti uppercase opis, isti beli footer, originalni logo gore desno na setovima, kadar ne odseca važan deo nastupa. Cover koristi izabranog glavnog artista i najnoviji zasebno dogovoren raspored logotipa, kategorije i footer-a.
-- Ako je footer zajednička slika, poređenje hash-a/piksela njenog regiona kroz sve caption slojeve hvata slučajno izostavljen ili zatamnjen footer. Isto proveri prisustvo logotipa na svih N set slajdova; njegov znak nije deo footer-a.
-- Objavljivanje na Instagramu nije obuhvaćeno pripremom fajlova bez posebnog naloga.
+- **Do not enlarge Canva thumbnails for final text/footer.** Caused blurred titles/SWIPE/site while user found video acceptable. 480 × 600 previews cannot supply 1080 × 1350 text.
+- Use native text/vectors or font-rendered transparent raster at least output resolution. Final Telegraf rendered **2160 × 2700**, downsampled in 1080 × 1350 composition. White SWIPE outline/arrows redrawn as vector geometry, website font-rendered. [2× footer](../assets/dj-set-carousel/footer-white-2x.png) fits bottom 140 logical pixels.
+- Fix blurred text in its layer, not merely by enlarging video. Test H.264 export used CRF 16/original audio. Upscaling is not extra original detail.
+- Deliver **separate numbered MP4 per slide**: `01-cover.mp4`, then sets. User uploads slide by slide into one carousel. Combined video is preview only.
+- ZIP includes individual MP4s/source URLs/timestamps. Combined preview may be outside ZIP to avoid video duplication.
+- Verify every video decodes, is 1080 × 1350/20 seconds, has audio stream/signal; cover must move.
+- Review actual exports/Canva draft: no blue panel/bars, matching uppercase descriptions/white footer, original top-right set logos, useful framing. Cover matches chosen artist/latest separate layout/category/footer.
+- Shared-footer pixel/hash comparison across text layers catches missing/darkened copies. Check logos across all N set slides separately; logo is not in footer.
+- Preparing files does not authorize Instagram publication.
 
-## Datirani primer i stanje
+## Dated example and status
 
-- Radni projekat: `{SUZA_PROJECT_ROOT}/carousel-draft/`.
-- Finalna isporuka je `revision-7`: **11 odvojenih video-slajdova**, odobreni Marsh cover sa dužim podnaslovom i novim Telegraf rasporedom, devet setova uključujući Emi Galvána i Astral Projection, pa dogovoreni završni slajd broj 11. Devet set MP4 fajlova i završni video sačuvani su bez promene u odnosu na proverenu verziju 6. Pregled svih 11 slajdova (projektni dosije: `carousel-draft/revision-7/carousel-overview-final.png`), finalni cover (projektni dosije: `carousel-draft/revision-7/01-cover.png`), cover MP4 (projektni dosije: `carousel-draft/revision-7/slides/01-cover.mp4`), spisak sa izvorima i minutažom (projektni dosije: `carousel-draft/revision-7/set-list.md`), finalno stanje (projektni dosije: `carousel-draft/revision-7/final-state.json`) i istorijsko poređenje oštrine teksta (`carousel-draft/revision-4/text-quality-comparison.png`, trenutno nedostupan fajl).
-- Caption za devet setova u `revision-7/instagram-caption.txt` je poslednji dostavljeni nacrt; nije zasebno prihvaćen kao odobren primer objave. Astral Projection je dodat na korisnikov zahtev: Ozora Festival 2026, 00:45:34–00:45:54, posle poređenja tri audio kandidata i njihovih kadrova. Kandidat sa najvišim audio skorom nije automatski konačan izbor; u izabranom se vide artist, bina i publika. Limit od 10 slajdova odnosi se na prethodno dogovorenu buduću varijantu jednog seta.
-- Konkretne izvore, asset/element ID-jeve i trenutni status čitaj iz `carousel-draft/draft-state.json` i najnovijeg `set-list.md`; ne kopiraj prolazne transaction ID-jeve ili potpisane download URL-ove u trajna pravila skill-a.
-- Korisnik je 12. novembra 2026. izričito odgovorio „Sačuvaj ovu verziju” za prethodni prikaz od 10 slajdova; taj Canva commit je potvrđen. Kasnija `revision-6` sa Astralom ima lokalni paket od 11 proverenih videa u istom dizajnu `DAHaua85LOk`, uz potvrđenih devet ugaonih logotipa i isti footer na svih devet setova. Novi cover i Astral video provereni su dekodiranjem i signalom zvuka, a devet nepromenjenih MP4 fajlova poređenjem bajtova sa proverenom verzijom 5. Posle novog preview-a korisnik je izričito odobrio „Sačuvaj dopunu”; commit je potvrđen i readback prikazuje svih 11 stranica. Instagram objava nije potvrđena.
-- Posle čuvanja verzije 6 korisnik je odobrio gore zabeleženi statični Telegraf raspored po screenshot-u `IMG_2402.PNG` i finalnu video izradu. Finalni cover verzije 7 izvezen je i proveren: 1080 × 1350, 24 fps, 20 sekundi, očuvan originalni Marsh audio bitstream i potvrđen pokret; pregled pet kadrova potvrdio je odobren raspored. Finalni cover je trajno sačuvan u istom Canva dizajnu `DAHaua85LOk`, a readback potvrđuje svih 11 stranica. Operativne potvrde čitaj iz `draft-state.json` i `revision-7/final-state.json`. Instagram objava nije potvrđena.
+- Working project `{SUZA_PROJECT_ROOT}/carousel-draft/`.
+- Final `revision-7`: **11 separate video slides**; approved Marsh cover/longer subtitle/new Telegraf layout, nine sets including Emi Galván/Astral Projection, agreed slide-11 ending. Nine set MP4s/final unchanged from verified v6. Evidence: `carousel-draft/revision-7/carousel-overview-final.png`, `carousel-draft/revision-7/01-cover.png`, `carousel-draft/revision-7/slides/01-cover.mp4`, `carousel-draft/revision-7/set-list.md`, `carousel-draft/revision-7/final-state.json`; historical `carousel-draft/revision-4/text-quality-comparison.png` currently unavailable.
+- `revision-7/instagram-caption.txt`: latest delivered draft, not separately accepted. Astral added on request: Ozora Festival 2026, 00:45:34–00:45:54 after three audio/framing candidates. Highest audio score is not automatically final; selected shows artist/stage/audience. Ten-slide cap applies to future single-set variant.
+- Read actual sources/asset-element IDs/status from `carousel-draft/draft-state.json` and latest `set-list.md`; do not store transient transactions/signed URLs in durable rules.
+- User explicitly said “Save this version” November 12 for earlier ten-slide preview; commit confirmed. Later `revision-6` with Astral: 11 verified local videos in `DAHaua85LOk`, nine corner logos/identical set footers. Cover/Astral checked by decoding/audio signal; nine unchanged MP4s byte-compared with verified v5. User then approved “Save the addition”; commit/readback confirmed 11 pages. Instagram publication unconfirmed.
+- After v6, user approved static Telegraf layout from `IMG_2402.PNG` and final video. v7 cover verified 1080 × 1350, 24 fps, 20 seconds, original Marsh audio bitstream/motion preserved; five-frame review confirmed layout. Saved permanently in `DAHaua85LOk`; readback 11 pages. Confirmations in `draft-state.json`, `revision-7/final-state.json`. Instagram publication unconfirmed.

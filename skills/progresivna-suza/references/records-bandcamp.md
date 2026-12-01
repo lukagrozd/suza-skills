@@ -1,48 +1,48 @@
-# Suza Records: Bandcamp katalog
+# Suza Records: Bandcamp catalog
 
-Projektni dosijei navedeni u ovoj referenci nisu deo paketa skillova. Potraži ih u dostupnom Suza projektu ili povezanom Drive-u; bez njih koristi samo datirani sažetak, bez tvrdnje da su dokazi ponovo pregledani.
+Project records named here are not included in the skills package. Find them in the available Suza project or connected Drive; otherwise use only this dated summary without claiming to have reviewed the evidence again.
 
-## Dogovor i izvori
+## Agreement and sources
 
-Direktne korisničke instrukcije, 23. novembar 2026, iz razgovora o dopuni prijavljenog Bandcamp naloga:
+Direct user instructions, November 23, 2026, from the signed-in Bandcamp catalog completion task:
 
-- Mastere i originalne omote uzimaj sa **Google Drive-a**. Korisnik je prekinuo preuzimanje sa Protona jer je sav materijal već na Drive-u. Proton koristi kao dodatni izvor distributerskih metapodataka kada je potreban.
-- **Standard za buduća izdanja: isti postupak i format kao ova dopuna**, korisnik potvrdio 23. novembra 2026: „I na isti nacin cemo kaciti i buduca izdanja”. Koristi Drive mastere i omote, kompletan release/track info i proveru javne objave opisane ispod. Nova izdanja sa Beatport ekskluzivom postavljaj na Bandcamp tek po potvrđenom isteku te ekskluzive; ne pretpostavljaj njeno trajanje.
-- Standardne cene: **EP €5 ili više, pojedinačna traka €2 ili više**. Noviji konkretan nalog ima prednost. Ovo je dogovor o načinu rada, ne automatski raspored niti trajna dozvola za objavljivanje bez konkretnog naloga.
-- „Dodaj info za release, nemoj plain objavu, popuni sva polja lepo”: objavi sadržajno popunjenu stranicu, ne samo audio i naslov.
-- **SUZA039 ne postavljaj ni kao draft zbog Beatport ekskluzive.** Kasniji nalog zamenio je prvobitni plan drafta. Datum prestanka ekskluzive nije dogovoren; ne izračunavaj ga iz release datuma. Za kasnije postavljanje potrebni su novi konkretan nalog i provera dostupnosti za Bandcamp.
+- Get masters and original artwork from **Google Drive**. The user stopped Proton downloads because all material was already on Drive. Use Proton as an additional distributor-metadata source when needed.
+- **Future releases use the same procedure and format as this catalog completion**, confirmed November 23: “We will upload future releases the same way.” Use Drive masters/artwork, complete release/track information and public checks below. Add releases with Beatport exclusivity only after confirmed expiry; do not assume duration.
+- Standard prices: **EP €5 or more, individual track €2 or more**. Newer specific instructions take precedence. This is a workflow agreement, not an automatic schedule or permanent permission to publish without a specific instruction.
+- “Add release information, not a plain post; complete all fields properly”: publish a fully populated page, not just audio and title.
+- **Do not upload SUZA039 even as a draft because of Beatport exclusivity.** This later instruction superseded the initial draft plan. Expiry was not agreed; do not calculate it from release date. Later publication requires a new specific instruction and Bandcamp availability check.
 
-Kanonska odredišta i izvori:
+Canonical destinations and sources:
 
-- [Bandcamp katalog](https://progresivnasuza.bandcamp.com/music).
-- [Drive release folderi](https://drive.google.com/drive/folders/10INlkvKifwwC40y1x0_7usCE0srGpKHd). Traži Audio/WAV i Graphics/Artwork unutar izdanja; postojeću organizaciju ne menjaj.
-- [Suza Records evidencija](https://docs.google.com/spreadsheets/d/1gmI6im5SiPCN-lu4_INZ8XUZ1TCUIkqy5kD7WTICvMY/edit), tabovi `SUZA001-029` i `SUZA030-052`: originalni datumi, UPC i ISRC kodovi. Pre čitanja potvrdi aktuelnu strukturu.
+- [Bandcamp catalog](https://progresivnasuza.bandcamp.com/music).
+- [Drive release folders](https://drive.google.com/drive/folders/10INlkvKifwwC40y1x0_7usCE0srGpKHd). Find Audio/WAV and Graphics/Artwork within each release; preserve organization.
+- [Suza Records records](https://docs.google.com/spreadsheets/d/1gmI6im5SiPCN-lu4_INZ8XUZ1TCUIkqy5kD7WTICvMY/edit), tabs `SUZA001-029` and `SUZA030-052`: original dates, UPC and ISRC. Confirm current structure before reading.
 
-## Popunjavanje i provera
+## Completion and verification
 
-- Zadrži obrazac `[SUZAxxx] Artist - Release EP`, tačnog artista, originalni datum i potvrđeni redosled/verzije traka.
-- About treba da sadrži konkretne informacije o izdanju, originalima, gostima i remikserima. Po potrebi dodaj proverenu raniju vezu sa labelom. Ne izmišljaj zvučne opise ili biografiju; primeni [ton pisanja](ton-i-primeri.md) i [zajednički footer](radni-formati.md#footer).
-- Popuni album credits, tagove, UPC i catalogue number. Svakoj traci dodaj potvrđeni naziv, artist/featured artist, cenu, ISRC, datum i relevantne About/credits podatke. U ovoj dopuni korišćeni su `progressive house`, `house`, `electronic` i All rights reserved.
-- Mastering, autore, publishers, collecting-society status i lyrics unosi samo uz dokaz. „Sva polja” ne znači izmišljanje podataka. Za Coil mastering kredit nije potvrđen i nije prepisan sa drugih izdanja.
-- Proveri stvarne dimenzije i sadržaj omota, ne samo ime fajla. Neki fajlovi nazvani Square bili su široki baneri. Korišćeni omoti bili su kvadratni, najmanje 3000 px; tadašnja forma tražila je najmanje 1400 × 1400 px i najviše 10 MB. Po potrebi kompresuj JPEG bez menjanja sadržaja i proveri aktuelni limit.
-- Koristi cele lossless mastere, ne preview/MP3. Nalog bez Pro opcije tokom ove dopune dozvoljavao je jednu traku po uploadu u istom editoru; sačekaj završetak prethodne.
-- Ako Publish Album nije dostupan, prvo sačuvaj Save Album Draft. Posle nejasnog odgovora proveri Saved/Published i javnu stranicu pre ponovnog klika; trenutni DOM prikaz ponekad je kasnio za stvarnim stanjem.
-- Potvrdi javni URL, naslov, tracklistu, datum, informacije, cene i vidljivost u katalogu. Ispravka postojećeg izdanja ide kroz njegov Edit, bez duplikata; URL posle promene naslova ponovo pročitaj.
+- Preserve `[SUZAxxx] Artist - Release EP`, exact artist, original date and confirmed track order/versions.
+- About should give concrete release, original-track, guest and remixer information. Add verified earlier label connections when useful. Do not invent sound descriptions or biography; apply [writing voice](ton-i-primeri.md) and [shared footer](radni-formati.md#footer).
+- Fill album credits, tags, UPC and catalogue number. For every track, add confirmed title, artist/featured artist, price, ISRC, date and relevant About/credits. This completion used `progressive house`, `house`, `electronic` and All rights reserved.
+- Enter mastering, writers, publishers, collecting-society status and lyrics only with evidence. “All fields” does not mean inventing data. Coil's mastering credit was unconfirmed and was not copied from other releases.
+- Check artwork dimensions and content, not just filenames. Some files named Square were wide banners. Used covers were square and at least 3000 px; the form then required at least 1400 × 1400 px and at most 10 MB. Compress JPEG without changing content if needed; verify current limits.
+- Use full lossless masters, not previews/MP3s. During this completion, the non-Pro account allowed one track upload at a time in the same editor; wait for completion.
+- If Publish Album is unavailable, use Save Album Draft first. After an ambiguous response, check Saved/Published and the public page before clicking again; DOM display sometimes lagged actual state.
+- Verify public URL, title, tracklist, date, information, prices and catalog visibility. Correct existing releases through Edit without duplicates; reread the URL after title changes.
 
-## Potvrđeno stanje, 23. novembar 2026
+## Confirmed status, November 23, 2026
 
-**Javno je 38 izdanja, SUZA001–SUZA038. SUZA039 nije postavljen.** Ovo je datirano stanje, ne trajna tvrdnja o live katalogu.
+**38 releases are public, SUZA001–SUZA038. SUZA039 was not uploaded.** This is dated status, not a permanent live-catalog claim.
 
-- Dodati SUZA022–038: 17 izdanja i 54 trake. Naknadno dodat Coil: ukupno **18 novih izdanja i 57 novih traka** u ovoj sesiji.
-- Ispravljen [SUZA017 Simos Tagias - Vortex EP](https://progresivnasuza.bandcamp.com/album/suza017-simos-tagias-vortex-ep). Audio fajlovi su već nosili SUZA017; naslov je pogrešno navodio SUZA018, a catalogue number bio je prazan. Ispravljeni naslov i broj, bez ponovnog uploada audija.
-- Dodat [SUZA018 Rockka - Coil EP](https://progresivnasuza.bandcamp.com/album/suza018-rockka-coil-ep), datum **14. jun 2024**, UPC **853566743573**. Redosled: Coil, Revelation, Kronic, sve Original Mix. ISRC redom: **US-83Z-24-83380**, **US-83Z-24-83381**, **US-83Z-24-83382**. Stara rupa SUZA017/018 je rešena; ne prijavljuj je kao otvoren problem.
+- Added SUZA022–038: 17 releases and 54 tracks. Coil was added afterward: **18 new releases and 57 new tracks** in the session.
+- Corrected [SUZA017 Simos Tagias - Vortex EP](https://progresivnasuza.bandcamp.com/album/suza017-simos-tagias-vortex-ep). Audio already carried SUZA017; the title incorrectly showed SUZA018 and catalogue number was empty. Corrected title/number without reuploading audio.
+- Added [SUZA018 Rockka - Coil EP](https://progresivnasuza.bandcamp.com/album/suza018-rockka-coil-ep), date **June 14, 2024**, UPC **853566743573**. Order: Coil, Revelation, Kronic, all Original Mix. ISRCs respectively: **US-83Z-24-83380**, **US-83Z-24-83381**, **US-83Z-24-83382**. The old SUZA017/018 gap is resolved; do not report it as open.
 
-Neslaganja izvora potvrđena tokom dopune:
+Source discrepancies confirmed during completion:
 
-- Tabela i omoti: **SUZA030 Boraa - Frozen Memories**, **SUZA031 Macadam Street - Double Absence**. Proton je prikazivao zamenjene brojeve. Bandcamp prati tabelu i omote; zadržana su imena Boraa i MD SOUND sa tih materijala.
-- SUZA023 prva traka je **Remember**, iako se Drive WAV zove Remember To.
-- SUZA028 redosled na Protonu i omotu: **Dstroy**, **Kinetic (Original Mix)**, **Kinetic (Oreiente Interpretation Mix)**. Tabela je prve dve navodila drugačije.
-- SUZA033 Proton redosled: **Leaving the Lights (Original Mix) feat. Civen Z**, **Tarab (Original Mix) feat. Carol Brown**, **Leaving the Lights (Jon Towell Remix)**, **Tarab (Carlos Bacchüs Remix)**. ISRC vezuj za verziju, ne za poziciju reda.
-- Pravi kvadratni omot za SUZA032 bio je `Artwork-Main-Square-1.jpg`, za SUZA037 `Artwork-Main-Square-3.jpg`.
+- Spreadsheet/artwork: **SUZA030 Boraa - Frozen Memories**, **SUZA031 Macadam Street - Double Absence**. Proton showed reversed numbers. Bandcamp follows the spreadsheet/artwork; Boraa and MD SOUND spellings were retained from those materials.
+- SUZA023's first track is **Remember**, although the Drive WAV is named Remember To.
+- SUZA028 Proton/artwork order: **Dstroy**, **Kinetic (Original Mix)**, **Kinetic (Oreiente Interpretation Mix)**. The spreadsheet listed the first two differently.
+- SUZA033 Proton order: **Leaving the Lights (Original Mix) feat. Civen Z**, **Tarab (Original Mix) feat. Carol Brown**, **Leaving the Lights (Jon Towell Remix)**, **Tarab (Carlos Bacchüs Remix)**. Associate ISRCs with versions, not row positions.
+- Actual square artwork: SUZA032 `Artwork-Main-Square-1.jpg`; SUZA037 `Artwork-Main-Square-3.jpg`.
 
-Operativni dokazi u Suza projektu: finalna provera (projektni dosije: `output/bandcamp-catalog/final-verification.json`), objavljeni URL-ovi (projektni dosije: `output/bandcamp-catalog/published-releases.json`), live podaci iz tabele za SUZA022–039 (projektni dosije: `output/bandcamp-catalog/live-sheet-releases.json`), screenshotovi po izdanju i `output/bandcamp-catalog/catalog-complete-001-038.jpg`. Coil podaci i oba ispravljena broja dodatno su pročitani i javno provereni u ovoj sesiji.
+Operational evidence in the Suza project: final verification `output/bandcamp-catalog/final-verification.json`, published URLs `output/bandcamp-catalog/published-releases.json`, live spreadsheet data for SUZA022–039 `output/bandcamp-catalog/live-sheet-releases.json`, release screenshots and `output/bandcamp-catalog/catalog-complete-001-038.jpg`. Coil data and both corrected numbers were additionally reread and publicly checked in this session.

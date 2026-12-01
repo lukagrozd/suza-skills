@@ -1,4 +1,4 @@
 interface:
   display_name: "Suza Editorial"
-  short_description: "Istraživanje vesti, članci i WordPress SEO"
-  default_prompt: "Koristi $suza-editorial za odgovarajući Suza zadatak prema potvrđenim pravilima."
+  short_description: "News research, articles and WordPress SEO"
+  default_prompt: "Use $suza-editorial for the relevant Suza task under the confirmed rules."

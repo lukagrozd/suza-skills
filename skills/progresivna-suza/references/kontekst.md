@@ -1,29 +1,29 @@
-# Kontekst Progresivne Suze
+# Progresivna Suza context
 
-Sastavljeno 1. oktobra 2026. Dopunjeno 2. oktobra pregledom sajta, Instagram uzorka, drugih kanala i medijskih tekstova; detalji u [sajt i Instagram](sajt-i-instagram.md) i [kanali i spoljni izvori](kanali-i-spoljni-izvori.md).
+Compiled October 1, 2026. Updated October 2 after reviewing the website, an Instagram sample, other channels and media coverage; details in [website and Instagram](sajt-i-instagram.md) and [channels and external sources](kanali-i-spoljni-izvori.md).
 
-| Naziv | Uloga |
+| Name | Role |
 | --- | --- |
-| Progresivna Suza | Krovni muzički projekat, zajednica i kanali; korisnik ga često zove Suza. |
-| Progressive Tales | Podcast sa odvojenim guest i host miksom. Koristi ovaj tačan javni naziv. |
-| Progressive Tales: Extended | Mesečni prošireni format: artist miks, priča i razgovor. Javno najavljen u Season Nine Instagram objavi 25. septembra 2026; konkretne epizode i njihov status su u datiranim briefovima. |
-| Progressive Diary | Video razgovori sa artistima. Pregledana zvanična YouTube playlista i opis epizode 008 sa Anthonyjem Pappom; detalji u javnoj referenci. |
-| Elevation Series / Rove Podcast | Zasebni serijali u javnoj Play navigaciji; ne poistovećivati sa Tales ili Extended. |
-| Pulse | Audio podcast ličnih priča iz scene, opisan u Our Story istoriji. |
-| Suza Records | Label i izdanja; u Studiju sekcija Records. |
-| Suza Studio | Interni alat za pripremu, čuvanje, uređivanje i kopiranje sadržaja; nije javni Suza sajt. |
+| Progresivna Suza | Umbrella music project, community and channels; the user often calls it Suza. |
+| Progressive Tales | Podcast with separate guest and host mixes. Use this exact public name. |
+| Progressive Tales: Extended | Monthly extended format: artist mix, story and conversation. Publicly announced in the Season Nine Instagram post on September 25, 2026; specific episodes and statuses are in dated briefs. |
+| Progressive Diary | Video conversations with artists. The official YouTube playlist and episode 008 description with Anthony Pappa were reviewed; details in the public reference. |
+| Elevation Series / Rove Podcast | Separate series in the public Play navigation; do not conflate them with Tales or Extended. |
+| Pulse | Audio podcast of personal scene stories, described in the Our Story history. |
+| Suza Records | Label and releases; the Records section in Studio. |
+| Suza Studio | Internal tool for preparing, saving, editing and copying content; it is not the public Suza website. |
 
-Fokus je progressive house i okolna elektronska scena. To ne znači da svaki gost, miks ili izdanje ima isti zvuk. Our Story navodi početak zajednice 2018. među fanovima iz Srbije i Hrvatske, pokretanje Suza Records 2022. i formiranje udruženja 2023. To je sopstvena javna istorija, ne provera registra. Pojedinačni osnivači, prihodi i kompletan roster nisu utvrđeni.
+The focus is progressive house and the surrounding electronic scene. This does not mean every guest, mix or release sounds the same. Our Story dates the community's beginnings to 2018 among fans from Serbia and Croatia, Suza Records to 2022 and the association to 2023. This is its own public history, not a registry check. Individual founders, revenue and the complete roster have not been established.
 
-Javni Instagram bio naglašava progressive house bez granica i povezivanje kroz muziku, priče i kulturu. U tonu sačuvaj osećaj zajednice i bliskost sa scenom, uz novije korisnikove korekcije protiv generičkog hype-a.
+The public Instagram bio emphasizes progressive house without borders and connection through music, stories and culture. Preserve the community feeling and closeness to the scene, incorporating the user's newer corrections against generic hype.
 
-Širi javni kontekst uključuje klupske događaje, Suza Picnic, srpsko izdanje Cattáneove autobiografije sa Infinity Lighthouse i Blenderom, mural i podršku humanitarnoj akciji. To daje konkretnu osnovu za zajednicu i kulturu; ne predstavlja sve ove projekte kao trenutno aktivne niti svaku pokrivenu žurku kao Suza produkciju.
+Broader public context includes club events, Suza Picnic, the Serbian edition of Cattáneo's autobiography with Infinity Lighthouse and Blender, a mural and support for a charitable initiative. This grounds community and culture in concrete examples; do not present all these projects as currently active or every covered party as a Suza production.
 
-## Tim potvrđen 13. novembra 2026
+## Team confirmed November 13, 2026
 
-Korisnik je u razgovoru o Website 3.0 naveo sedam članova i njihove uloge, potom tražio abecedan redosled. Igor i Ognjen vode podcaste i u smislu menadžerisanja; poslednji tekst za oba je „Podcast Manager & Host”. Prezimena, fotografije i dodatne biografije nisu dostavljeni.
+In the Website 3.0 conversation, the user named seven members and their roles, then requested alphabetical order. Igor and Ognjen also manage the podcasts; the latest wording for both is “Podcast Manager & Host”. Surnames, photographs and additional biographies were not supplied.
 
-| Ime | Engleski prikaz uloge |
+| Name | English role |
 | --- | --- |
 | Aleksandar | Label Manager |
 | Emma | Social Media & Performance |
@@ -33,31 +33,31 @@ Korisnik je u razgovoru o Website 3.0 naveo sedam članova i njihove uloge, poto
 | Marina | PR & Social Media |
 | Ognjen | Podcast Manager & Host |
 
-Ovo nisu automatski artist profili niti dokaz pojedinačnih osnivačkih uloga. Stanje prototipa i About Us raspored su u [Website 3.0 referenci](website-3-0.md).
+These are not automatically artist profiles or evidence of individual founding roles. Prototype status and the About Us layout are in the [Website 3.0 reference](website-3-0.md).
 
-## Sačuvani kanali i kontakti
+## Saved channels and contacts
 
 - Website: https://www.progresivnasuza.com/
 - Instagram: https://www.instagram.com/progresivna_suza/
-- Suza Records Instagram: https://www.instagram.com/suzarecords/ — profil objavljene Yuco najave, vidljive i na glavnom Suza profilu.
+- Suza Records Instagram: https://www.instagram.com/suzarecords/ . Profile of the published Yuco announcement, also visible on the main Suza profile.
 - SoundCloud: https://soundcloud.com/progresivnasuza
 - All Platforms: https://linktr.ee/progresivnasuza
 - Contact: office@progresivnasuza.com
 - Demos: records@progresivnasuza.com
-- Važeće pravilo za pošiljaoca promo mejlova i promo lista su u [Suza Records](suza-records.md#promo-email).
-- YouTube: https://www.youtube.com/@progresivnasuza — potvrđen sa zvaničnog kanala; kanal ID UCsLF_CW-nbexHO001roRMnw.
-- Apple Podcasts: https://podcasts.apple.com/us/podcast/progressive-tales/id1551722099 — link sa sajta, isti show ID i kada platforma prikazuje naziv Progresivna SUZA.
-- Facebook: https://www.facebook.com/progsuza — pregledan javni profil i jedan puni caption; dalji pregled ograničen prijavom.
-- Facebook Community: https://www.facebook.com/groups/progresivnasuza/ — adresa potvrđena sa Linktree-a; sadržaj grupe nije pročitan.
-- Bandcamp: https://progresivnasuza.bandcamp.com/ — pregledan vidljivi katalog i početna izdanja.
-- Beatport label: https://www.beatport.com/label/suza-records/101125 — pregledana javna stranica, nije iscrpan release inventar.
+- Current promo email sender rules and promo list: [Suza Records](suza-records.md#promo-email).
+- YouTube: https://www.youtube.com/@progresivnasuza . Confirmed from the official channel; channel ID UCsLF_CW-nbexHO001roRMnw.
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/progressive-tales/id1551722099 . Website link, same show ID even when the platform displays Progresivna SUZA.
+- Facebook: https://www.facebook.com/progsuza . Public profile and one full caption reviewed; further review limited by sign-in.
+- Facebook Community: https://www.facebook.com/groups/progresivnasuza/ . Address confirmed from Linktree; group content was not read.
+- Bandcamp: https://progresivnasuza.bandcamp.com/ . Visible catalog and earliest releases reviewed.
+- Beatport label: https://www.beatport.com/label/suza-records/101125 . Public page reviewed, not an exhaustive release inventory.
 
-Adrese i obim javnog pregleda datirani su 2. oktobra 2026. Linktree je polazna tačka za buduća ažuriranja; razlikuj potvrđenu adresu od stvarno pročitanog sadržaja.
+Addresses and public review scope are dated October 2, 2026. Linktree is the starting point for future updates; distinguish a confirmed address from content actually read.
 
-## Raspored i konkretni briefovi
+## Schedule and specific briefs
 
-Datumi sezona, plan epizoda i uloge artista su u [datiranim briefovima](aktuelni-briefovi.md). Za termine koristi Europe/Belgrade; CET/CEST i UTC offset zavise od datuma. „Today”, „this Sunday”, „out now” i „pre-order” zavise od stvarne objave i dostupnosti.
+Season dates, episode plans and artist roles are in [dated briefs](aktuelni-briefovi.md). Use Europe/Belgrade for times; CET/CEST and UTC offsets depend on the date. “Today”, “this Sunday”, “out now” and “pre-order” depend on actual publication and availability.
 
-## Granice brenda
+## Brand boundaries
 
-Ovo je lični Suza kontekst. Ne primenjuj Ecom Wizards identitet ili Amazon prodajni format samo zato što su njihovi skill-ovi dostupni. Za konkretan Google, Canva, Sites ili drugi format koristi relevantan alat/skill uz Suza sadržaj, bez proširenja zadatka.
+This is personal Suza context. Do not apply Ecom Wizards branding or Amazon sales formats merely because those skills are available. For a specific Google, Canva, Sites or other format, use the relevant tool/skill with Suza content, without expanding the task.

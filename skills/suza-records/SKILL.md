@@ -1,34 +1,34 @@
 ---
 name: suza-records
-description: Pripremi Suza Records izdanje, distribuciju, privatni promo, katalog i finansije labela.
+description: Prepare Suza Records releases, distribution, private promotion, catalog and label finances.
 ---
 
 # Suza Records
 
-## Zajednička osnova
+## Shared foundation
 
-Pre rada učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md) i njegov kontekst; za pisanje i ton. Vrati se ovde za postupak svoje oblasti, bez ponovnog pokretanja izbora skillova. Relativne putanje računaj od stvarnog foldera fajla (realpath), i kada je otvoren kroz simbolički link. Zajedničke reference i asseti zahtevaju da ovi skillovi ostanu zajedno u Suza projektu. Pročitaj i [zajednički način rada](../progresivna-suza/references/nacin-rada.md).
+Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
 
-## Ulaz i obim
+## Inputs and scope
 
-Za release pronađi katalog, artista, naslov, tracklistu, potvrđene datume i postojeći Sheets/Drive dosije. Za finansije uzmi izvorne izveštaje i period; za promo aktuelnu listu, privatni link i nalog za tu kampanju.
+For a release, find the catalog number, artist, title, tracklist, confirmed dates and existing Sheets/Drive project record. For finances, obtain source reports and period; for promotion, the current list, private link and authorization for that campaign.
 
-## Postupak
+## Workflow
 
-Poveži postojeću Google Sheets evidenciju i Drive materijale sa konkretnim katalogom. Ne pravi paralelnu evidenciju bez potrebe. Za novo izdanje kreni od release postupka; prodaja ide prvo preko Proton distribucije, Bandcamp naknadno. Privatni promo može prethoditi izlasku kada su materijali spremni. Razlikuj pripremljeno, odobreno, poslato i javno dostupno. Za kampanju izaberi samo tražene kanale; Canva grafike poveži sa suza-social-design. Ne izvodi fiksne rokove iz starih kampanja.
+Connect existing Google Sheets records and Drive materials to the specific catalog number. Avoid unnecessary parallel records. For a new release, start with the release procedure; sales go through Proton distribution first, Bandcamp later. Private promotion may precede release when materials are ready. Distinguish prepared, approved, sent and publicly available. Select only requested campaign channels; connect Canva graphics to suza-social-design. Do not derive fixed deadlines from old campaigns.
 
-## Završetak i provera
+## Completion and verification
 
-Isporuči traženi deo release dosijea, metapodatke, copy, promo paket, provereni feedback ili ažuriranu evidenciju sa izvorom i periodom. Za slanje zabeleži pojedinačne rezultate i izostavi neuspele primaoce iz potvrđenog zbira. Za distribuciju i prodavnice navedi stvarno potvrđen status i link, bez pretpostavke da priprema znači upload.
+Deliver the requested part of the release record, metadata, copy, promo package, verified feedback or updated records with source and period. For sending, record individual results and exclude failed recipients from the confirmed total. For distribution and stores, report the actual confirmed status and link; preparation does not imply upload.
 
-## Izaberi reference prema zadatku
+## Select references for the task
 
-- [Ceo release postupak, dosije, redosled faza i otvorene odluke](../progresivna-suza/references/records-release-postupak.md).
-- [Release copy, mastering prepiska, promo liste i pojedinačno slanje](../progresivna-suza/references/suza-records.md).
-- [Odobreni HTML promo template i njegovi asseti](../progresivna-suza/references/records-promo-email-template.md).
-- [YouTube upload, metapodaci, playliste i ID Hunter collab](../progresivna-suza/references/records-youtube.md).
-- [Bandcamp katalog, cene, ekskluzive i ispravke](../progresivna-suza/references/records-bandcamp.md).
-- [Proton i email feedback, citati i grafike](../progresivna-suza/references/records-promo-feedback.md).
-- [Proton, Bandcamp i istorijski Label Engine izveštaji](../progresivna-suza/references/records-prodaja-i-finansije.md).
+- [Full release procedure, project record, phase order and open decisions](../progresivna-suza/references/records-release-postupak.md).
+- [Release copy, mastering correspondence, promo lists and individual sending](../progresivna-suza/references/suza-records.md).
+- [Approved HTML promo template and its assets](../progresivna-suza/references/records-promo-email-template.md).
+- [YouTube uploads, metadata, playlists and ID Hunter collaboration](../progresivna-suza/references/records-youtube.md).
+- [Bandcamp catalog, prices, exclusivity and corrections](../progresivna-suza/references/records-bandcamp.md).
+- [Proton and email feedback, quotes and graphics](../progresivna-suza/references/records-promo-feedback.md).
+- [Proton, Bandcamp and historical Label Engine reports](../progresivna-suza/references/records-prodaja-i-finansije.md).
 
-Za nastavak prethodnog rada koristi [istoriju i stanje](../progresivna-suza/references/istorija-i-stanje.md), pa relevantan dosije. Trajna pravila menjaj u njihovoj izvornoj referenci; aktuelni status čuvaj uz konkretan posao.
+To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

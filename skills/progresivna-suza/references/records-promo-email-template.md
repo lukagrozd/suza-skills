@@ -1,41 +1,41 @@
-# Odobreni Records promo email template
+# Approved Records promo email template
 
-Direktna korisnička instrukcija, 24. novembar 2026: „sacuvaj ovo kao template u suzinom skillu da ubuduce sve records promo mailove saljemo ovako”. Posle TEST v2 poruke Luka je rekao „odlicno” i tražio isto slanje Aleksandru. Ovo čuva prihvaćen format, ne dozvolu za novu kampanju.
+Direct user instruction, November 24, 2026: “Save this as a template in Suza's skill so all future Records promo emails are sent this way.” After TEST v2, Luka said “Excellent” and requested the same email to Aleksandar. This preserves the accepted format, not authorization for a new campaign.
 
-## Kanonski materijali
+## Canonical materials
 
-- [HTML template](../assets/records-promo-email/template.html), bez podataka prethodnog izdanja i privatnog SoundCloud tokena.
-- [Originalni horizontalni Records logo za email](../assets/records-promo-email/suza-records-email.png), bela transparentna PNG verzija, 600 × 123 px. Prikaz u zaglavlju: 198 px na desktopu, 156 px na telefonu.
-- [Veći transparentni logo](../assets/records-promo-email/suza-records-white.png) i [izdvojeni vektorski izvor](../assets/records-promo-email/suza-records-logo-source.pdf). Izvor je korisnikov `My Drive/Progresivna Suza/Press Kit/Logo/suza2.0-logo.pdf`. Ne zamenjuj ga generičkom kapljicom i tekstom otkucanim drugim fontom.
-- [Desktop vizuelna referenca SUZA039](../assets/records-promo-email/suza039-approved-desktop-mockup.jpg). To je dizajnerski mockup, ne screenshot stvarnog Gmail prikaza; konkretan dostavljeni email koristi podržane rezervne fontove.
+- [HTML template](../assets/records-promo-email/template.html), without previous-release data or private SoundCloud token.
+- [Original horizontal Records email logo](../assets/records-promo-email/suza-records-email.png), white transparent PNG, 600 × 123 px. Header display: 198 px desktop, 156 px mobile.
+- [Larger transparent logo](../assets/records-promo-email/suza-records-white.png) and [extracted vector source](../assets/records-promo-email/suza-records-logo-source.pdf). Source: the user's `My Drive/Progresivna Suza/Press Kit/Logo/suza2.0-logo.pdf`. Do not replace it with a generic drop and text in another font.
+- [SUZA039 desktop visual reference](../assets/records-promo-email/suza039-approved-desktop-mockup.jpg). This is a design mockup, not a screenshot of actual Gmail rendering; the delivered email uses supported fallback fonts.
 
-## Format i izgled
+## Format and appearance
 
-Redosled: Records logo i PRIVATE PROMO / katalog; artist, naslov, datum i remix informacija; artwork; personalizovani pozdrav i uvod; **LISTEN & DOWNLOAD HERE**; centrirana napomena u dva reda; tracklista; kratak proveren artist bio; Proton promo blok; potpis; kontakt, Website/Instagram i mogućnost odjave odgovorom.
+Order: Records logo and PRIVATE PROMO/catalog number; artist, title, date and remix information; artwork; personalized greeting/introduction; **LISTEN & DOWNLOAD HERE**; centered two-line note; tracklist; short verified artist bio; Proton promo block; signature; contact, Website/Instagram and unsubscribe-by-reply option.
 
-Prati Suzin sajt: pozadina `#101010`, sadržaj `#18191b`, svetli tekst `#f0ede6`, crveni akcenti. Glavno dugme je `#e00000` sa belim podebljanim tekstom i zaobljenim krajevima. Dugme i oba reda napomene imaju istu horizontalnu sredinu. Margine artworka i teksta su poravnate. Artwork ostaje autentičan, ceo i bez precrtavanja.
+Follow Suza's website: background `#101010`, content `#18191b`, light text `#f0ede6`, red accents. Main button: `#e00000`, bold white text and rounded ends. Center button and both note lines on the same horizontal axis. Align artwork and text margins. Keep artwork authentic, complete and unredrawn.
 
-Desktop vizuelni pravac: Monument Extended naslov i Telegraf tekst. U slatom HTML-u zadrži Arial/Helvetica fallback; Gmail ne mora prikazati custom fontove. Ne obećavaj identičnu tipografiju kao u mockupu. Kritična pozadina i boje moraju biti inline, uz `bgcolor` i solidni `linear-gradient` iz template-a; sačuvaj metadata za `light only` koja služi očuvanju autorskih boja. To je zaštita od automatskog prebojavanja, ne garancija za svaku aplikaciju.
+Desktop direction: Monument Extended heading and Telegraf body. Retain Arial/Helvetica fallbacks in sent HTML; Gmail may not display custom fonts. Do not promise mockup-identical typography. Critical backgrounds/colors must be inline, with template `bgcolor` and solid `linear-gradient`; preserve `light only` metadata intended to retain authored colors. This mitigates automatic recoloring, not a guarantee for every app.
 
-Na telefonu, do 620 px: glavni tekst 17 px; tracklista i Proton tekst 16 px; prateći tekst, remix oznake i footer 14 px; CTA 15 px; naslov 28 px. Ne vraćaj prethodno sitne 10–12 px vrednosti za mobilni tekst. Sačuvaj prored i povećane razmake trackliste iz template-a. Uvod, bio i tracklista ostaju levo poravnati; centriranje CTA-a ne znači centriranje celog mejla.
+On mobile up to 620 px: main text 17 px; tracklist/Proton text 16 px; supporting text, remix labels and footer 14 px; CTA 15 px; title 28 px. Do not restore tiny 10–12 px mobile values. Preserve template leading and enlarged tracklist spacing. Introduction, bio and tracklist stay left-aligned; a centered CTA does not mean centering the whole email.
 
-Proton blok: **Prefer Proton promos?** Zainteresovani odgovaraju sa adresom koju koriste za Proton, radi dodavanja na Suza promo listu. Koristi sačuvani engleski copy iz template-a i odgovor na `records@progresivnasuza.com`. Sam poziv ne dodaje nikoga automatski na Proton.
+Proton block: **Prefer Proton promos?** Interested recipients reply with their Proton email to join Suza's promo list. Use saved English template copy and replies to `records@progresivnasuza.com`. The invitation does not automatically add anyone to Proton.
 
-## Popunjavanje i slanje
+## Filling and sending
 
-Popuni `{{CATALOG}}`, `{{CATALOG_NUMBER}}`, `{{ARTIST}}`, `{{ARTIST_UPPER}}`, `{{RELEASE_TITLE_HTML}}`, `{{RELEASE_DATE}}`, `{{RELEASE_SUBTITLE}}`, `{{PREHEADER}}`, `{{ARTWORK_ALT}}`, `{{GREETING}}`, `{{INTRO_HTML}}`, `{{ARTIST_BIO_HTML}}`, `{{TRACKLIST_ROWS_HTML}}` i `{{PRIVATE_PROMO_URL}}`. HTML-escape običan tekst i URL u atributu. Polja sa `_HTML` sadrže samo kontrolisani HTML: prelom naslova, pasuse/isticanje i redove trackliste koji čuvaju postojeći stil. Proveri da nijedno polje nije ostalo nepopunjeno. Za izdanje bez remixa prilagodi ili ukloni subtitle red bez izmišljanja podatka.
+Fill `{{CATALOG}}`, `{{CATALOG_NUMBER}}`, `{{ARTIST}}`, `{{ARTIST_UPPER}}`, `{{RELEASE_TITLE_HTML}}`, `{{RELEASE_DATE}}`, `{{RELEASE_SUBTITLE}}`, `{{PREHEADER}}`, `{{ARTWORK_ALT}}`, `{{GREETING}}`, `{{INTRO_HTML}}`, `{{ARTIST_BIO_HTML}}`, `{{TRACKLIST_ROWS_HTML}}` and `{{PRIVATE_PROMO_URL}}`. HTML-escape plain text and attribute URLs. `_HTML` fields contain only controlled HTML: title breaks, paragraphs/emphasis and tracklist rows preserving existing styling. Check for unfilled fields. Without a remix, adapt/remove the subtitle row without inventing information.
 
-Datume, naslov, status upcoming/out now, tracklist redosled i bio proveri za novo izdanje. Nikada automatski ne prenosi Audiologs, SUZA039, 27. novembar ili prethodni privatni link. Personalizacija: „Hey Ime,”, a bez pouzdanog imena „Hey,”.
+Verify new release dates, title, upcoming/out-now status, tracklist order and bio. Never automatically carry over Audiologs, SUZA039, November 27 or the previous private link. Personalize with “Hey Name,” or, without a reliable name, “Hey,”.
 
-Šalji stvarni HTML i ugrađene slike, ne celu sliku mejla ili HTML fajl kao prilog. MIME koren `multipart/related`: UTF-8 `text/html`, zatim inline Records PNG sa Content-ID `suza-records-logo` i artwork sa Content-ID `release-artwork`. HTML reference su `cid:suza-records-logo` i `cid:release-artwork`. Optimizuj artwork za email bez vidljivog gubitka kvaliteta, ne šalji original od više megabajta. Pošiljalac i Reply-To su Records, prema [pravilu slanja](suza-records.md#promo-email).
+Send real HTML with embedded images, not a full-email image or HTML attachment. MIME root `multipart/related`: UTF-8 `text/html`, then inline Records PNG with Content-ID `suza-records-logo` and artwork with Content-ID `release-artwork`. HTML references: `cid:suza-records-logo` and `cid:release-artwork`. Optimize artwork for email without visible quality loss; avoid multi-megabyte originals. Sender/Reply-To are Records under the [sending rule](suza-records.md#promo-email).
 
-Pre kampanje pošalji test samo na izričito odobrene adrese. Posle promene dizajna proveri stvarni desktop i mobilni prikaz; lokalni mockup nije inbox test. Ako alat blokira dodatni test zbog nedostajućeg odobrenja, traži konkretno odobrenje i ne menjaj kanal da ga zaobiđeš. Svaki primalac dobija poseban mejl; testovi ne odobravaju slanje celoj promo listi.
+Before a campaign, send tests only to explicitly approved addresses. After design changes, check actual desktop/mobile rendering; a local mockup is not an inbox test. If a tool blocks an additional test for missing approval, request that specific approval; do not change channels to bypass it. Each recipient gets a separate email; tests do not authorize the entire promo list.
 
-## Dokaz prihvatanja
+## Acceptance evidence
 
-TEST v2 poslat 24. novembra 2026, sa From `Suza Records <records@progresivnasuza.com>` i proverenim statusom SENT:
+TEST v2 sent November 24, 2026, From `Suza Records <records@progresivnasuza.com>`, with verified SENT status:
 
-- Luka, `macak89@gmail.com`: Gmail message ID `1a20f595d9c77413`. Sadrži originalni Records logo, mobilne fontove i zaštitu tamnog prikaza. Korisnik zatim rekao „odlicno, posalji i aleksandru”.
-- Aleksandar, `amarkovicaca86@gmail.com`: Gmail message ID `1a20f5a2668beddd`, isti dizajn sa njegovim obraćanjem. Posle slanja korisnik izričito zatražio čuvanje template-a.
+- Luka, `macak89@gmail.com`: Gmail message ID `1a20f595d9c77413`. Original Records logo, mobile fonts and dark-display protection. The user then said “Excellent, send it to Aleksandar too.”
+- Aleksandar, `amarkovicaca86@gmail.com`: Gmail message ID `1a20f5a2668beddd`, same design with his greeting. After sending, the user explicitly requested saving the template.
 
-Lokalni dosije i evidencija: `output/records-email-preview/suza-brand/`, uključujući `test-sends-2026-11-24.json`. Ovo nije potvrda čitanja od strane Aleksandra niti garancija univerzalnog tamnog prikaza.
+Local record/log: `output/records-email-preview/suza-brand/`, including `test-sends-2026-11-24.json`. This does not confirm Aleksandar read it or guarantee universal dark rendering.

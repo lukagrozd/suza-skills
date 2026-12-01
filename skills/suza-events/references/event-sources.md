@@ -1,67 +1,67 @@
-# Izvori Suza događaja
+# Suza event sources
 
-Sačuvano 28. novembra 2026. na korisnikov zahtev „Updateuj skill”, posle dostavljanja četiri tabele. Ovo je mapa stvarno pročitane strukture i ograničenih početnih redova. Nije potpuni pregled, audit formula, potvrda konačnih rezultata niti live status. Izvorne tabele nisu menjane.
+Saved November 28, 2026 at the user's “Update the skill” request after supplying four spreadsheets. This maps the structure and limited initial rows actually read. It is not a complete review, formula audit, confirmation of final results or live status. Source spreadsheets were not edited.
 
-## Operativa Avanturije 2023
+## Avanturija 2023 operations
 
 https://docs.google.com/spreadsheets/d/1h80bxKaGsv7d54OB20oF8RCOiI1fB9mhiuGM_E4hYTg/edit
 
-Naslov: AVANTURIJA23 - by Progresivna SUZA. Pregled: metapodaci i početnih 35 redova svih 12 tabova.
+Title: AVANTURIJA23 - by Progresivna SUZA. Reviewed metadata and first 35 rows of all 12 tabs. Actual tab names below remain unchanged for source lookup.
 
-| Tab | Namena |
+| Tab | Purpose |
 | --- | --- |
-| Dizajn-Materijal | Content, Type, Formats, Deadline, Info; digitalni/print materijali raspoređeni po mesecima |
-| Artists-Hospitality | Letovi, dolazak/odlazak, vreme, vozači, transferi; zasebni blokovi smeštaja i hospitality zahteva |
-| Plan | Montaža po danima, nabavke, satnica nastupa i režim rada ulaza, hrane i obezbeđenja |
-| Oprema | DJ oprema, zvuk, rasveta, konstrukcija i posebni zahtevi; paralelni podaci za 2023/2022 |
-| Kampanje | Kampanja, Od, Do, Trošak, Vrsta, Reach, Clicks, CPR |
-| Smeštaji | Kapacitet, link, kontakt, napomena i cena |
-| Brendly - Majice | Veličine, modeli, raspodela i zbirne količine |
-| Hrana i Piće | Ponuda, cene/tokeni i zasebni istorijski podaci o prodaji |
-| Vaučeri - Arhiva | Pozivnice, slanje, cenovne faze ulaznica i narukvice |
-| Ulaz Spisak | Print/digital pozivnice, nagradni vaučeri i različite kategorije ulaza |
-| Staff Spisak | Organizacija, osoblje, obezbeđenje i kategorije narukvica |
-| Piće | Početno stanje robe i kolone stanja po danima |
+| Dizajn-Materijal | Content, Type, Formats, Deadline, Info; digital/print materials by month |
+| Artists-Hospitality | Flights, arrivals/departures, times, drivers, transfers; separate accommodation/hospitality blocks |
+| Plan | Setup by day, purchases, performance timetable and entrance/food/security operating hours |
+| Oprema | DJ equipment, sound, lighting, structures and special requirements; parallel 2023/2022 data |
+| Kampanje | Campaign, From, To, Cost, Type, Reach, Clicks, CPR |
+| Smeštaji | Capacity, link, contact, note and price |
+| Brendly - Majice | Sizes, models, allocation and total quantities |
+| Hrana i Piće | Offer, prices/tokens and separate historical sales data |
+| Vaučeri - Arhiva | Invitations, sending, ticket-price phases and wristbands |
+| Ulaz Spisak | Printed/digital invitations, prize vouchers and entrance categories |
+| Staff Spisak | Organization, staff, security and wristband categories |
+| Piće | Opening stock and quantities by day |
 
-## Operativa Turije 2022
+## Turija 2022 operations
 
 https://docs.google.com/spreadsheets/d/1-QIuCUpngMhZ6bf9MUEzq1G43WpKreCG31GeY8Gbqu0/edit
 
-Naslov: TURIJA22 - by Progresivna SUZA. Pregled: metapodaci i početnih 40 redova svih sedam tabova.
+Title: TURIJA22 - by Progresivna SUZA. Reviewed metadata and first 40 rows of all seven tabs.
 
-| Tab | Namena |
+| Tab | Purpose |
 | --- | --- |
-| Tasks | Prioritet, Task, Zadužen, Dizajn, Najava, Deadline, Info, Status; blokovi IN PROGRESS/DONE i slobodne beleške |
-| Plan | Zadaci po datumima/danima i zaduženi; montaža, instalacije i tonske probe |
-| Staff + Guest List | Odvojene kategorije osoblja, gostiju, lokalnih gostiju, organizacije i artista |
-| Suza Camp | Task, Zadužen, Potreban Dizajn, Status, Print, Status; infrastruktura, voda, tuševi, sanitarije, pravila i nabavke |
-| Oprema | Glavna i manja bina, DJ oprema, zvuk, rasveta, agregati |
-| Smeštaji | Kapaciteti, kontakti, rezervacije, napomene i istorijske cene |
-| Donacije | Predmet podrške, firma, kontakt, status, odgovor, zadužen za kontakt i kontakt osoba |
+| Tasks | Priority, Task, Owner, Design, Announcement, Deadline, Info, Status; IN PROGRESS/DONE blocks and free notes |
+| Plan | Tasks by date/day and owners; setup, installation and soundchecks |
+| Staff + Guest List | Separate staff, guests, local guests, organization and artist categories |
+| Suza Camp | Task, Owner, Design Needed, Status, Print, Status; infrastructure, water, showers, sanitation, rules and purchases |
+| Oprema | Main/smaller stage, DJ equipment, sound, lighting, generators |
+| Smeštaji | Capacity, contacts, reservations, notes and historical prices |
+| Donacije | Support requested, company, contact, status, reply, contact owner and contact person |
 
-## Finansije Avanturije 2023
+## Avanturija 2023 finances
 
 https://docs.google.com/spreadsheets/d/10x4jOT6U9kCSLPwWZpElfYD2ZXHVmzooyIq1XLXD9AI/edit
 
-Naslov: AVANTURIJA23 - Finansije. Pregled: metapodaci i početnih 55 redova sva četiri taba.
+Title: AVANTURIJA23 - Finansije. Reviewed metadata and first 55 rows of all four tabs.
 
-- `Finansije`: detaljni troškovi, zbirne kategorije, RSD/EUR kolone, izvori finansiranja, vraćanje novca u turama i lična plaćanja u zasebnim blokovima.
-- `Obračun`: prihodi od online/ulaz karata, šankova, hrane, mercha i naknadne naplate; zbirni rezultat, donacije i brojevi karata po kategorijama.
-- `Šankovi`: artikli, ulaz, ostatak, prodato, cena i vrednost; šankovi keš, recke, vaučeri, potrošnja ekipe i drugi blokovi.
-- `Suza ostatak`: preostala roba, dodatne promene količine i navedene vrednosti; deo kolona nema zaglavlja, ne nagađaj njihovo značenje.
+- `Finansije`: detailed costs, summary categories, RSD/EUR columns, funding sources, repayments in installments and personal payments in separate blocks.
+- `Obračun`: online/door ticket, bar, food, merch and later-collection revenue; overall result, donations and ticket counts by category.
+- `Šankovi`: items, incoming stock, remainder, sold, price/value; bar cash, tabs, vouchers, team consumption and other blocks.
+- `Suza ostatak`: remaining stock, further quantity changes and listed values; some columns lack headers, so do not guess meanings.
 
-## Finansije Turije 2022
+## Turija 2022 finances
 
 https://docs.google.com/spreadsheets/d/1kYEtQrpt90nt0XBfHXhQhL28zTLbZLEHF4CYM3I1EnA/edit
 
-Naslov: TURIJA22 - Finansije. Pregled: metapodaci i početnih 55 redova sva tri taba.
+Title: TURIJA22 - Finansije. Reviewed metadata and first 55 rows of all three tabs.
 
-- `Turija 22`: troškovi, statusi, delimični i ukupni zbirovi, navedeni kurs, prihod po izvorima i pripadnost Suzi/Salašu; paralelni blokovi RAZNO i HOSPITALITY sa detaljima i platiocima.
-- `Šankovi`: ulaz, stanje, prodato, vrednost, veliki/mali šank i rashod. Delimične boce/litri i komadna roba zahtevaju različite jedinice.
-- `Karte`: online i ulaz po danima; dnevne, lokalna kategorija, kamp i dvodnevne karte; prihodi, narukvice i odvojene liste drugih kategorija.
+- `Turija 22`: costs, statuses, subtotals/totals, listed exchange rate, revenue sources and Suza/Salaš ownership; parallel RAZNO (miscellaneous) and HOSPITALITY blocks with details/payers.
+- `Šankovi`: incoming stock, remaining stock, sold, value, large/small bar and write-offs. Partial bottles/liters and individual items need different units.
+- `Karte`: online/door by day; day tickets, local category, camping and two-day tickets; revenue, wristbands and separate other-category lists.
 
-## Ponovno korišćenje
+## Reuse
 
-U čitanim podacima postoje vlasnici zadataka, rokovi i statusi: ne uvodi nove kolone pre nego što proveriš postojeće. Jedan tab često sadrži nekoliko nezavisnih tabela sa praznim redovima i različitim zaglavljima. Praznina nije automatski nula, kraj podataka niti neplaćena obaveza.
+Read data already contains task owners, deadlines and statuses: check existing fields before adding columns. A tab often contains multiple independent tables separated by blank rows and different headers. A blank is not automatically zero, end of data or an unpaid liability.
 
-Sve cene, datumi, dobavljači, imena i odgovori odnose se na istorijski događaj. Ne tumači ih kao aktuelnu dostupnost, ponudu ili potvrdu za Avanturiju 2027. Proveri izvore za novo izdanje. U finansijama ne preuzimaj zbir kao auditovan zaključak dok ne proveriš relevantne formule i obuhvat.
+All prices, dates, suppliers, names and replies concern historical events, not current availability, quotes or confirmation for Avanturija 2027. Check sources for a new edition. Do not treat financial totals as audited conclusions before checking relevant formulas and coverage.

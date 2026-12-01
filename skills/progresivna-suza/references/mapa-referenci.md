@@ -1,37 +1,35 @@
-# Detaljna mapa Suza referenci
+# Detailed Suza reference map
 
-Sačuvana pri podeli 28. novembra 2026. Koristi za precizan legacy zadatak; tekuće postupke biraj kroz specijalizovane skillove.
+Saved during the November 28, 2026 split. Use for precise legacy tasks; choose current workflows through specialist skills.
 
+For every Suza task, load [context](kontekst.md); for writing/revision, also [voice](ton-i-primeri.md). Then open only needed references:
 
-Za svaki Suza zadatak učitaj [kontekst](kontekst.md). Za pisanje ili reviziju učitaj i [ton pisanja](ton-i-primeri.md). Zatim otvori samo reference potrebne konkretnom zadatku:
-
-| Zadatak | Referenca |
+| Task | Reference |
 | --- | --- |
-| Tales najava, host/guest tracklist caption, tracklista ili platformski opis | [Progressive Tales](progressive-tales.md) |
-| Ceo postupak novog Suza Records izdanja, faze, dosije, sledeći korak ili otvorene odluke | [Postupak novog izdanja](records-release-postupak.md), sa potvrđenim redosledom Proton pa naknadno Bandcamp i jasno označenim otvorenim stavkama |
-| Release najava, Reel, promo mejlovi, promo lista ili odobreno pojedinačno slanje | [Suza Records](suza-records.md) |
-| Upload Suza Records traka na YouTube, optimizacija kanala i arhive, naslov/opis, tagovi, thumbnail, release playlista ili ID Hunter collab | [YouTube izdanja](records-youtube.md), uključujući datirano SUZA039 stanje i granice potvrđene objave |
-| Bandcamp dopuna kataloga, objava EP-a, release info, cene, audio/omoti ili ispravka kataloškog broja | [Bandcamp katalog](records-bandcamp.md), uključujući stanje SUZA001–038 i izuzeće SUZA039 zbog Beatport ekskluzive |
-| Feedback za Suza izdanje iz mejla i Protona, promo grafika ili feedback karusel | [Promo feedback i grafike](records-promo-feedback.md) |
-| Ažuriranje Suza Records tabele prodaje i finansija, Proton/Bandcamp izveštaji ili istorijski Label Engine podaci | [Prodaja i finansije labela](records-prodaja-i-finansije.md) |
-| Redizajn Suza Website 3.0, navigacija, arhive, artist atlas, About Us/tim, Shop/knjiga, interni hosting, izbor CMS-a ili promocija novog sajta | [Website 3.0: odluke, kod, hosting i karusel](website-3-0.md); razlikuj potvrđene izmene, nacrte i preostale poslove |
-| Vraćanje starih intervjua, vesti ili galerija, poređenje HTML/WP arhive, nedostajuće kategorije, EN/ES brojevi, uklanjanje srpskog ili izdvajanje ID Finder postova sa Suza sajta | [Arhiva, jezici i izdvojeni ID Finder](arhiva-jezici-i-id-finder.md); potvrđeno stanje i dokazi od 27. novembra 2026. |
-| Website intervju, SEO/rewrite paket, prateći audio/video ili Canva copy | [Intervjui i Rewrite Desk](intervjui-i-rewrite.md) |
-| Članak iz mejla, press paketa, linka ili nalepljenog teksta; uređivanje arhive, SEO ili WordPress draft/objava | [WordPress, rewriting i SEO](wordpress-seo.md), uz [Intervjui i Rewrite Desk](intervjui-i-rewrite.md) za urednički format; za nastavak konkretnog rada pročitati [Balance 2027 draft](istorija-i-stanje.md#balance-croatia-2027-wordpress-proba-12-novembar-2026) ili [poslednju SEO grupu i mesto nastavka](istorija-i-stanje.md#seo-nastavak-85-clanaka-13-novembar-2026) |
-| Calendar događaji, YouTube setovi za Recommended / Suza Recommends, dnevno istraživanje ili nastavak izbora | [Calendar, Recommended i dnevno istraživanje](calendar-i-recommended.md), uključujući prioritete, evidenciju i datirani izbor; za vesti dodatno učitaj WordPress referencu ispod |
-| Dnevno pronalaženje i prikupljanje vesti za sajt | [Dnevni izbor vesti](wordpress-seo.md#dnevni-izbor-vesti-za-sajt); postojeći raspored i odobren Explorations primer su u [stanju 16. novembra](istorija-i-stanje.md#anjunadeep-explorations-2027-i-dnevne-vesti-16-novembar-2026) |
-| Suza vizuelni pravac, edukativni video/Reel ili intervju scena | [Vizuelni identitet i video](vizuelni-identitet-i-video.md); za izradu koristi odgovarajući produkcijski skill |
-| Filmski serijal, prerada filmskih slajdova ili nastavak Garnier/Moby Canva karusela | [Filmski serijal](filmski-serijal.md), uz uredničke Canva karusele za fontove, footer, native QA i isporuku |
-| Instagram video-karusel jednog novog seta ili selekcije DJ setova, YouTube isečci, Canva template, video-cover, footer ili revizije ovog formata | [Video-karuseli DJ setova](video-karuseli-setova.md) |
-| Canva NEWS/release karusel i njegov Instagram caption, cover naslov/podnaslov, tekstualna polja, fotografije, hashtag footer, SVG SWIPE, završni COMMENT ili korisnikove ručne dorade | Pre Canva izrade učitaj [Uredničke Canva karusele](urednicki-canva-karuseli.md), uključujući sačuvani pregled i odobreni SVG; za caption primeni [pravila i primer](urednicki-canva-karuseli.md#caption-uz-newsrelease-karusel). Za izvore i HQ fotografije učitaj [vizuelni identitet](vizuelni-identitet-i-video.md) |
-| Postojeći Reel kao prvi slajd, pa dodatni tekst i fotografije u istom karuselu | [Mešoviti Instagram karusel](vizuelni-identitet-i-video.md#mešoviti-instagram-karusel-reel-tekst-i-fotografije) |
-| Planiranje narednih karusela, učinak LEGO/Quattro/GU ili A/B test statičnog i pokretnog prvog slajda | [A/B test prvog slajda](vizuelni-identitet-i-video.md#ab-test-statičan-ili-pokretan-prvi-slajd); razlikuj preneta zapažanja, hipoteze i rezultate testa |
-| Odobreni primeri i konkretne korisnikove korekcije | [Primeri i uredničke korekcije](primeri-i-korekcije.md); biraj odgovarajuću vrstu sadržaja |
-| Party Guide / ADE, zajednički footer ili raniji predlog promo cenovnika | [Pregled radnih formata](radni-formati.md) |
-| Čuvanje ili isporuka materijala na Google Drive-u | [Poseban Drive folder za content](radni-formati.md#google-drive-isporuka); izdvoji svaki content paket u namenski folder unutar korisnikovog projekta |
-| Datumi, konkretna epizoda, plan događaja ili drugi brief | [Datirani briefovi i status](aktuelni-briefovi.md) |
-| Istorija projekta, javne rubrike i objave na sajtu/Instagramu | [Sajt i Instagram](sajt-i-instagram.md) |
-| Odobrena Facebook objava website članka na Suza Page-u i deljenje u Community grupu | [Facebook: Page i grupa](kanali-i-spoljni-izvori.md#facebook-objava-članka-na-page-u-i-u-grupi), uključujući proveru identiteta, preview-ja i oba permalinka |
-| Diary, drugi kanali, kulturni projekti, label istorija ili spoljni izvori | [Kanali i spoljni izvori](kanali-i-spoljni-izvori.md) |
-| Nastavak Studija, SUZA038/SUZA039, prethodno promo slanje, „gde smo stali” ili dokaz iz starog razgovora | [Istorija i stanje](istorija-i-stanje.md), zatim potreban lokalni dosije ili konkretan razgovor; za Sony/Marsh članke i najavljene ručne Canva dorade čitaj [stanje 16. novembra](istorija-i-stanje.md#sony-mdr-3r-i-marsh-home-16-novembar-2026) |
-
+| Tales announcement, host/guest tracklist caption, tracklist/platform description | [Progressive Tales](progressive-tales.md) |
+| Full new Records release procedure, phases, record, next steps/open decisions | [New-release procedure](records-release-postupak.md), confirmed Proton-first/Bandcamp-later order and explicit open items |
+| Release announcement/Reel, promo emails/lists or authorized individual sending | [Suza Records](suza-records.md) |
+| Records YouTube tracks, channel/archive optimization, title/description/tags/thumbnail, release playlist/ID Hunter collab | [YouTube releases](records-youtube.md), dated SUZA039 status/publication limits |
+| Bandcamp catalog completion, EP publication/info/prices/audio/artwork/catalog corrections | [Bandcamp catalog](records-bandcamp.md), SUZA001–038 and SUZA039 Beatport-exclusivity exception |
+| Email/Proton release feedback, promo graphics/carousel | [Promo feedback and graphics](records-promo-feedback.md) |
+| Records sales/finance spreadsheet, Proton/Bandcamp reports/historical Label Engine | [Label sales and finances](records-prodaja-i-finansije.md) |
+| Website 3.0 redesign/navigation/archives/artist atlas/About Us/team/Shop/book/internal hosting/CMS/website promotion | [Website 3.0: decisions, code, hosting and carousel](website-3-0.md); distinguish confirmed changes, drafts/outstanding work |
+| Restoring interviews/news/galleries, HTML/WP comparison, missing categories, EN/ES counts, removing Serbian/separating ID Finder | [Archive, languages and separate ID Finder](arhiva-jezici-i-id-finder.md), November 27 confirmed status/evidence |
+| Website interview, SEO/rewrite, supporting audio/video/Canva copy | [Interviews and Rewrite Desk](intervjui-i-rewrite.md) |
+| Article from email/press/link/pasted text, archive editing/SEO/WordPress draft–publish | [WordPress, rewriting and SEO](wordpress-seo.md), plus [interviews](intervjui-i-rewrite.md) for format; continuation: [Balance 2027 draft](istorija-i-stanje.md#balance-croatia-2027-wordpress-test-november-12-2026) or [latest SEO batch](istorija-i-stanje.md#seo-continuation-of-85-articles-november-13-2026) |
+| Calendar events, Recommended/Suza Recommends YouTube sets, daily research/selection continuation | [Calendar, Recommended and daily research](calendar-i-recommended.md), priorities/logs/dated choices; for news also WordPress below |
+| Daily website news discovery/collection | [Daily news selection](wordpress-seo.md#daily-website-news-selection); schedule/accepted Explorations example in [November 16 status](istorija-i-stanje.md#anjunadeep-explorations-2027-and-daily-news-november-16-2026) |
+| Visual direction, educational video/Reels/interview scene | [Visual identity and video](vizuelni-identitet-i-video.md); produce through relevant specialist skill |
+| Film series, film-slide rewrites/Garnier–Moby continuation | [Film series](filmski-serijal.md), plus editorial Canva for fonts/footer/native QA/delivery |
+| Single-new-set or DJ-selection Instagram video carousel, YouTube clips/Canva template/video cover/footer/revisions | [DJ set video carousels](video-karuseli-setova.md) |
+| Canva NEWS/release and caption, cover headings, text boxes/photos/hashtag footer/SVG SWIPE/final COMMENT/manual edits | Before production, [Editorial Canva carousels](urednicki-canva-karuseli.md), saved overview/approved SVG; caption [rules/example](urednicki-canva-karuseli.md#newsrelease-carousel-caption); sources/HQ [visual reference](vizuelni-identitet-i-video.md) |
+| Existing Reel first, then text/photos in same carousel | [Mixed Instagram carousel](vizuelni-identitet-i-video.md#mixed-instagram-carousel-reel-text-and-photographs) |
+| Planning carousels, LEGO/Quattro/GU performance or static/moving first-slide A/B | [First-slide A/B](vizuelni-identitet-i-video.md#ab-test-static-or-moving-first-slide); distinguish reported observations/hypotheses/test results |
+| Approved examples/specific user corrections | [Examples and editorial corrections](primeri-i-korekcije.md), relevant type only |
+| Party Guide/ADE, shared footer/earlier promo-rate proposal | [Working formats](radni-formati.md) |
+| Saving/delivering to Google Drive | [Dedicated content folder](radni-formati.md#google-drive-delivery); separate package inside user's project |
+| Dates, specific episodes/event plans/other briefs | [Dated briefs and status](aktuelni-briefovi.md) |
+| Project history, public sections/website–Instagram posts | [Website and Instagram](sajt-i-instagram.md) |
+| Authorized website-article Facebook Page/Community sharing | [Facebook Page and group](kanali-i-spoljni-izvori.md#facebook-article-publication-on-page-and-group), identity/preview/both permalinks |
+| Diary, other channels/cultural projects/label history/external sources | [Channels and external sources](kanali-i-spoljni-izvori.md) |
+| Studio continuation, SUZA038/039, prior promo sending, where we stopped/old-chat evidence | [History and status](istorija-i-stanje.md), then needed record/chat; Sony/Marsh/manual Canva edits: [November 16](istorija-i-stanje.md#sony-mdr-3r-and-marsh-home-november-16-2026) |

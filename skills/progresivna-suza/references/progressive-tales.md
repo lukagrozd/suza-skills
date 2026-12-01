@@ -1,53 +1,53 @@
 # Progressive Tales
 
-Za najave, host i guest tracklist captione i platformske opise učitaj ovu referencu. Za website intervju koristi [intervjue i Rewrite Desk](intervjui-i-rewrite.md). Aktuelni termini i artisti su u [briefovima](aktuelni-briefovi.md).
+Load this reference for announcements, host/guest tracklist captions and platform descriptions. For website interviews, use [interviews and Rewrite Desk](intervjui-i-rewrite.md). Current times/artists are in [briefs](aktuelni-briefovi.md).
 
-## Ulaz i obim paketa
+## Inputs and package scope
 
-Ulaz: broj epizode, datum/vreme, gost, host, njihove biografije, odvojene trackliste i profili, posebnost epizode, linkovi za slušanje i intervju. Intervju je sa gostom. Materijali mogu stići kroz više poruka.
+Inputs: episode number, date/time, guest, host, their biographies, separate tracklists/profiles, episode-specific details, listening and interview links. The interview is with the guest. Materials may arrive across multiple messages.
 
-| Socials | Sadržaj |
+| Socials | Content |
 | --- | --- |
-| Announcement | Gost/host, relevantna biografija, posebnost i tačna dostupnost. |
-| Interview post | Konkretna tema ili stvaran citat guest odgovora i intervju link. Bez odgovora pripremi pitanja ili jasno označen uvodni nacrt. |
-| Guest tracklist post | Caption uz guest miks i njegovu tracklistu. |
-| Host tracklist post | Odvojen caption uz host miks. |
-| Guest interview Canva post | Naslovnica, odabrani odgovori i CTA prema stvarnom template-u. Ova konkretna rubrika tražena je nakon ranijeg uklanjanja opšte Canva rubrike. |
+| Announcement | Guest/host, relevant biography, special features and exact availability. |
+| Interview post | Concrete topic or actual guest-answer quote and interview link. Without answers, prepare questions or a clearly labeled introductory draft. |
+| Guest tracklist post | Caption accompanying the guest mix and tracklist. |
+| Host tracklist post | Separate caption for the host mix. |
+| Guest interview Canva post | Cover, selected answers and CTA matching the actual template. This specific section was requested after the general Canva section was removed. |
 
-| Platforms | Sadržaj |
+| Platforms | Content |
 | --- | --- |
-| SoundCloud guest | Kratak guest bio, njegova tracklista/mreže, intervju link, Suza footer. |
-| SoundCloud host | Kratak host bio, njegova tracklista/mreže, Suza footer. |
-| YouTube description | Odvojene guest i host sekcije, odgovarajuće biografije/trackliste/mreže, guest intervju link i jedan footer na kraju. |
+| SoundCloud guest | Short guest bio, their tracklist/socials, interview link, Suza footer. |
+| SoundCloud host | Short host bio, their tracklist/socials, Suza footer. |
+| YouTube description | Separate guest/host sections, corresponding bios/tracklists/socials, guest interview link and one final footer. |
 
-Podcast Website article sa SEO poljima i Story tekst uklonjeni su iz standardnog Studio paketa. Ne vraćaj ih automatski; napravi ih kada su izričito traženi. Website kao kanal i guest intervju ostaju relevantni.
+Podcast Website article with SEO fields and Story text were removed from the standard Studio package. Do not restore them automatically; create them when explicitly requested. Website as a channel and the guest interview remain relevant.
 
-### Platformsko pakovanje i audio uvod
+### Platform packaging and audio introduction
 
-U „Sređivanje opisa sezone”, 10. oktobra 2026, korisnik je tražio odvojene SoundCloud opise i čuvanje stila. Sačuvani format naslova je `PT{broj} Host Mix | {Artist}` i `PT{broj} Guest Mix | {Artist}`. YouTube opis objedinjuje dve jasno odvojene sekcije; SoundCloud dobija poseban opis za svaki miks. Uvod je kratak i činjeničan; kompletne trackliste i profili pripadaju odgovarajućem artistu. [Prihvaćeni izvodi](primeri-i-korekcije.md#platformski-opisi-pt281). Za novi zadatak prati noviji stvarni kanal template kada postoji.
+In “Editing the season description”, October 10, 2026, the user requested separate SoundCloud descriptions and preservation of the style. Saved title format: `PT{number} Host Mix | {Artist}` and `PT{number} Guest Mix | {Artist}`. YouTube combines two clearly separate sections; SoundCloud gets one description per mix. Introductions are brief/factual; full tracklists/profiles belong to the corresponding artist. [Accepted excerpts](primeri-i-korekcije.md#pt281-platform-descriptions). Follow a newer actual channel template when available.
 
-Korisnik je 7. oktobra u „Napiši uvodni script za epizodu 281” tražio engleski tekst za AI voice na početku audio seta, pa kraću verziju. Neka uvod kratko predstavi serijal, epizodu, gosta/hosta i stvarnu posebnost. Broj epizode ispiši rečima u tekstu za govor; proveri izgovor imena. Mesečni extended format je potvrđen za Season Nine, nije automatski raspored svih budućih sezona. Nije potvrđeno da je taj audio uvod generisan ili objavljen.
+In “Write an introductory script for episode 281”, October 7, the user requested English copy for an AI voice at the start of the audio set, then a shorter version. Briefly introduce the series, episode, guest/host and actual distinguishing detail. Spell episode numbers out for speech and check name pronunciation. The monthly extended format was confirmed for Season Nine, not automatically for every future season. Generation/publication of this audio introduction was not confirmed.
 
-## Tracklista
+## Tracklist
 
-Izričito korisničko pravilo:
+Explicit user rule:
 
 ```text
 01. Artist - Track Name (Mix) [Label]
 ```
 
-Sredi numeraciju, razmake, separator, zagrade i redosled polja. Očuvaj redosled traka i tačna imena. Ne dopisuj „Original Mix” ili label ako nisu dati; nepoznato označi u radnom nacrtu i navedi za dopunu. Za 100+ traka dozvoli tri cifre.
+Normalize numbering, spacing, separator, brackets and field order. Preserve track order and exact names. Do not add “Original Mix” or a label if absent; mark unknowns in the working draft and list pending additions. Allow three digits for 100+ tracks.
 
-### Instagram captioni za host i guest trackliste
+### Instagram captions for host and guest tracklists
 
-Korisnik je 11. oktobra 2026. odobrio finalne PT281 captione za Hobin Rudea i D-Noxa i tražio da se sačuvaju za naredne epizode. [Odobreni primeri](primeri-i-korekcije.md#odobreni-captioni-za-trackliste-progressive-tales-281) pokazuju željenu dužinu i meru nabrajanja.
+On October 11, 2026, the user approved final PT281 Hobin Rude/D-Nox captions and requested saving them for future episodes. [Approved examples](primeri-i-korekcije.md#approved-tracklist-captions-progressive-tales-281) show the desired length and amount of listing.
 
-- Kada korisnik nalepi trackliste za novu epizodu, pripremi odvojene engleske captione za hosta i guesta, prema dostavljenim ulogama.
-- Napiši kratak sažetak selekcije, uz nekoliko odabranih izvođača i nekoliko labela iz stvarne trackliste. Ne prepisuj sve izvođače i izdavačke kuće. Najnovija korekcija dopušta više artist imena nego prvobitni sažetak bez imena; PT281 primeri imaju šest do sedam artist kredita i tri labela, što je primer mere, a ne obavezan broj.
-- Uključi konkretan detalj kada postoji u materijalu, na primer artistove produkcije ili saradnje, remix, unreleased ili vinyl-only traku. Sačuvaj razliku između autora originala i remiksera; ne povezuj artista sa pogrešnim labelom. Zvuk ne zaključuj iz naslova traka.
-- Počni imenom i ulogom ili kratkim kontekstom epizode. Sezonu, otvaranje, produženo trajanje i druge posebnosti koristi samo kada važe za tu epizodu; ne prenosi Season Nine opening na svaki sledeći caption.
-- Dodaj kratak poziv da se pogleda tracklista, poput „Swipe through the tracklist to explore the music behind the mix.” Formulaciju prilagodi captionu.
-- Završna informacija za objavljene mikseve dostupne na obe platforme: „🎧 Listen to the full mix on SoundCloud and Apple Podcasts.” Za budući ili nepotvrđeno dostupan miks uskladi formulaciju sa stvarnim statusom. U ovu info rečenicu ne dodaj druge platforme automatski.
-- Zadrži prirodan Suza ton, kratke pasuse i konkretne informacije. Izostavi generičke opise zvuka, nepotrebnu biografiju, opšti platformski footer i automatske hashtagove.
+- When new episode tracklists are pasted, prepare separate English host/guest captions according to supplied roles.
+- Briefly summarize the selection with selected artists and labels from the actual tracklist. Do not list everyone. The latest correction permits more artist names than the original nameless summary; PT281 uses six to seven artist credits and three labels as an indication of balance, not a mandatory count.
+- Include concrete supplied details: own productions/collaborations, remixes, unreleased or vinyl-only tracks. Distinguish original writers/remixers and avoid linking artists to incorrect labels. Do not infer sound from titles.
+- Start with name/role or brief episode context. Use season, opening, extended duration and other features only when true; do not carry Season Nine opening into every subsequent caption.
+- Add a brief tracklist invitation, e.g. “Swipe through the tracklist to explore the music behind the mix.” Adapt wording to the caption.
+- Final information for published mixes available on both platforms: “🎧 Listen to the full mix on SoundCloud and Apple Podcasts.” For future/unverified availability, match actual status. Do not automatically add other platforms to this sentence.
+- Keep natural Suza voice, short paragraphs and concrete information. Omit generic sound descriptions, unnecessary biography, general platform footer and automatic hashtags.
 
-Za platformske opise koristi [zajednički footer](radni-formati.md#footer).
+For platform descriptions, use the [shared footer](radni-formati.md#footer).

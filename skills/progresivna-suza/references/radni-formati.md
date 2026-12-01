@@ -1,29 +1,29 @@
-# Radni formati: pregled i zajednički elementi
+# Working formats: overview and shared elements
 
-Generiši samo izlaze koje zadatak traži. Detaljna pravila su razdvojena po formatu; ova stranica služi kao pregled i čuva zajednički footer i Party Guide dogovore.
+Generate only requested outputs. Detailed rules are separated by format; this page provides an overview and preserves the shared footer and Party Guide agreements.
 
-| Zadatak | Pročitaj |
+| Task | Read |
 | --- | --- |
-| Tales najava, tracklista, host ili guest caption, platformski opis | [Progressive Tales](progressive-tales.md) |
-| Release najava, Reel za traku, promo email | [Suza Records](suza-records.md) |
-| Website intervju, SEO/rewrite paket, prateći snimci, Canva copy | [Intervjui i Rewrite Desk](intervjui-i-rewrite.md) |
-| Instagram video-karusel DJ setova, video-cover, sajt i swipe unutar slajda | [Video-karuseli DJ setova](video-karuseli-setova.md) |
-| Reel na prvom slajdu, zatim dodatni tekst i fotografije | [Mešoviti Instagram karusel](vizuelni-identitet-i-video.md#mešoviti-instagram-karusel-reel-tekst-i-fotografije) |
-| Odobreni primeri i korisnikove korekcije | [Primeri i uredničke korekcije](primeri-i-korekcije.md) |
-| Party Guide / ADE | [Dogovori za vodič](#ade--party-guide) |
+| Tales announcement, tracklist, host/guest caption, platform description | [Progressive Tales](progressive-tales.md) |
+| Release announcement, track Reel, promo email | [Suza Records](suza-records.md) |
+| Website interview, SEO/rewrite package, supporting recordings, Canva copy | [Interviews and Rewrite Desk](intervjui-i-rewrite.md) |
+| Instagram DJ set video carousel, video cover, website and swipe inside slides | [DJ set video carousels](video-karuseli-setova.md) |
+| Reel on slide one, followed by additional text/photos | [Mixed Instagram carousel](vizuelni-identitet-i-video.md#mixed-instagram-carousel-reel-text-and-photographs) |
+| Approved examples and user corrections | [Examples and editorial corrections](primeri-i-korekcije.md) |
+| Party Guide / ADE | [Guide agreements](#ade--party-guide) |
 
-## Google Drive isporuka
+## Google Drive delivery
 
-Direktne korisničke instrukcije, 22. novembar 2026: „uvek sve cuvaj u jednom folderu na driveu, nemoj da razbacujes”, zatim preciziranje: „uvek poseban folder pravi za ovaj content, nemoj da mesas sa ostalim”.
+Direct user instructions, November 22, 2026: “Always save everything in one Drive folder, don't scatter it”, then clarification: “Always create a separate folder for this content, don't mix it with other material.”
 
-- Za svaki konkretan content paket ili kampanju napravi poseban, jasno imenovan Drive folder. Ako korisnik pošalje opšti projektni ili release folder, u njemu napravi namenski content podfolder, npr. Promo Content. Sve fajlove tog paketa i naredne dorade čuvaj u tom jednom folderu. Ne mešaj ih sa ostalim release materijalima i ne otpremaj ih u My Drive root. Za dorade koristi isti content folder.
-- Postojeće release foldere Graphics, Reels i Audio ostavi za njihov postojeći materijal. Ako content paketu treba podela, njegove podfoldere napravi unutar namenskog content foldera. Prethodne verzije koje smo sami napravili mogu u arhivu unutar tog content foldera; ne premeštaj tuđe postojeće materijale bez razloga.
-- Pri doradi već isporučenog fajla koristi njegov postojeći Drive ID kada se menja isti deliverable, tako da link ostane stabilan. Pre pisanja proveri da nema korisnikovih naknadnih izmena koje bi bile pregažene.
-- Na kraju isporuči jedan glavni link do namenskog content foldera. Direktan preview link dodaj samo kada olakšava pregled.
+- Create a separate clearly named Drive folder per content package/campaign. If supplied a general project/release folder, create a dedicated content subfolder, e.g. Promo Content. Keep all package files and subsequent revisions there. Do not mix them with other release materials or upload to My Drive root. Reuse the same content folder for revisions.
+- Leave existing Graphics, Reels and Audio release folders for their current material. If the content package needs subdivisions, create them within its dedicated folder. Our earlier versions may go into an archive inside that folder; do not move others' existing materials without reason.
+- When revising the same delivered file, retain its existing Drive ID for a stable link. Check for subsequent user changes before writing to avoid overwriting them.
+- Deliver one main link to the dedicated content folder. Add a direct preview only when useful.
 
 ## Footer
 
-Poslednje korisničke oznake su Website, All Platforms, Contact i Demos. Direktni linkovi zamenjuju stare gate.sc redirect adrese:
+Latest user labels: Website, All Platforms, Contact and Demos. Direct links replace old gate.sc redirects:
 
 ```text
 Website: https://www.progresivnasuza.com/
@@ -32,48 +32,48 @@ Contact: office@progresivnasuza.com
 Demos: records@progresivnasuza.com
 ```
 
-Elevation Series enquiries i podcast email stavka su uklonjeni iz opisa. Footer ide u platform opise i na kraj release tekstova. Ne dodaj ga kratkom naslovu za vizual ili svakoj privatnoj poruci. YouTube opis dobija jedan zajednički footer.
+Elevation Series enquiries and the podcast email entry were removed from descriptions. Use the footer in platform descriptions and at the end of release copy, not short visual headings or every private message. YouTube gets one shared footer.
 
-Za vizuelni footer unutar karusela DJ setova koristi [pravila tog formata](video-karuseli-setova.md#footer-i-originalni-logo).
+For visual footers in DJ set carousels, use the [format rules](video-karuseli-setova.md#footer-and-original-logo).
 
 ## ADE / Party Guide
 
-U „Predloži drugi naslov” korisnik je rekao da bi zadržao Party Guide. ADE može biti posebno izdanje pomenuto u captionu ili jedan event u Europe segmentu sa punim rasponom datuma. To je konkretan urednički izbor, ne univerzalna struktura vodiča.
+In “Suggest another title”, the user said they would retain Party Guide. ADE may be a special edition mentioned in the caption or one event in the Europe segment with the full date range. This is a specific editorial choice, not a universal guide structure.
 
-Za cover naslove daj kratke opcije koje staju u prelom; asistentov favorit nije korisnikova odluka. Datume, lineup i venue proveri za konkretan vodič.
+Offer short cover-title options that fit the layout; the assistant's favorite is not the user's decision. Verify dates, lineup and venue for each guide.
 
-## Linkovi ka preseljenim odeljcima
+## Links to moved sections
 
-Za vizuelne i video smernice koristi [posebnu referencu](vizuelni-identitet-i-video.md).
+For visual/video guidance, use the [dedicated reference](vizuelni-identitet-i-video.md).
 
 ### Progressive Tales
 
-[Pravila Tales paketa](progressive-tales.md#ulaz-i-obim-paketa).
+[Tales package rules](progressive-tales.md#inputs-and-package-scope).
 
-### Tracklista
+### Tracklist
 
-[Format trackliste](progressive-tales.md#tracklista).
+[Tracklist format](progressive-tales.md#tracklist).
 
-### Instagram captioni za host i guest trackliste
+### Instagram captions for host and guest tracklists
 
-[Caption pravila](progressive-tales.md#instagram-captioni-za-host-i-guest-trackliste).
+[Caption rules](progressive-tales.md#instagram-captions-for-host-and-guest-tracklists).
 
-### Website intervjui: izbor audio i video linkova
+### Website interviews: selecting audio and video links
 
-[Pravilo izbora snimaka](intervjui-i-rewrite.md#website-intervjui-izbor-audio-i-video-linkova).
+[Recording selection rule](intervjui-i-rewrite.md#website-interviews-selecting-audio-and-video-links).
 
 ### Records
 
-[Pravila Suza Records](suza-records.md).
+[Suza Records rules](suza-records.md).
 
 ### Rewrite Desk / Canva
 
-[Rewrite i Canva copy](intervjui-i-rewrite.md#rewrite-desk--canva).
+[Rewrite and Canva copy](intervjui-i-rewrite.md#rewrite-desk--canva).
 
-## Promo cenovnik kao radni predlog
+## Promo rate card as a working proposal
 
-Iz „Promo rates for Progresivna Suza”, 8. oktobar 2026, pregledano 12. novembra. Korisnik je tražio okvirne cene i ceo spisak. Asistentov predlog je: tri Story objave 25 €, feed/carousel plus jedan Story 50 €, Reel plus dva Storyja 75 €, release paket sa Reelom, feedom i tri Storyja 110 €, dva takva release paketa mesečno 190 €. „Kadar” je na korisnikovo pitanje preciziran kao pojedinačna Story objava.
+From “Promo rates for Progresivna Suza”, October 8, 2026, reviewed November 12. The user requested indicative prices and a full list. Assistant proposal: three Stories €25; feed/carousel plus one Story €50; Reel plus two Stories €75; release package with Reel, feed and three Stories €110; two such release packages monthly €190. At the user's question, “frame” was clarified as one Story post.
 
-Ovo nisu usvojene tarife, poslata ponuda ili dokaz prodaje paketa. Predlog je pretpostavljao da artist/label dostavlja materijale, a uključivao copy, jednostavnu adaptaciju, termin i statistiku; dizajn od nule i zahtevnija montaža posebno. Ne obećavaj preglede, slušanja ili prodaju na osnovu istorijskog predloga. Statistika sa tadašnjeg screenshota nije aktuelni kanal reach.
+These are not adopted rates, a sent offer or evidence of package sales. The proposal assumed artist/label-supplied materials and included copy, simple adaptation, scheduling and statistics; design from scratch and complex editing cost extra. Do not promise views, listens or sales from this historical proposal. Screenshot statistics then are not current reach.
 
-U „Naplaćivanje promo mikseva”, 10. oktobar, korisnik je pitao o simboličnoj naplati kao promociji. To je istraživačka ideja, bez potvrde da je Suza uvela plaćeno Tales gostovanje ili nove javne cene.
+In “Charging for promo mixes”, October 10, the user asked about a symbolic promotional fee. This is an exploratory idea, not confirmation of paid Tales appearances or new public prices.

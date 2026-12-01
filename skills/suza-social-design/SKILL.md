@@ -1,33 +1,33 @@
 ---
 name: suza-social-design
-description: Izradi Suza Canva karusele, DJ set video-karusele, Reels, captione i odobrenu distribuciju na društvene kanale.
+description: Create Suza Canva carousels, DJ set video carousels, Reels, captions and authorized social distribution.
 ---
 
 # Suza Social & Design
 
-## Zajednička osnova
+## Shared foundation
 
-Pre rada učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md) i njegov kontekst; za pisanje i ton. Vrati se ovde za postupak svoje oblasti, bez ponovnog pokretanja izbora skillova. Relativne putanje računaj od stvarnog foldera fajla (realpath), i kada je otvoren kroz simbolički link. Zajedničke reference i asseti zahtevaju da ovi skillovi ostanu zajedno u Suza projektu. Pročitaj i [zajednički način rada](../progresivna-suza/references/nacin-rada.md).
+Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
 
-## Ulaz i obim
+## Inputs and scope
 
-Pronađi provereni brief ili članak, traženi format, postojeći Canva dizajn/template i njegove ručne dorade. Za DJ setove pronađi originalne snimke, proverene vremenske opsege i kredite. Ako nema novog template-a, koristi odgovarajući odobreni primer iz referenci.
+Find the verified brief or article, requested format, existing Canva design/template and its manual edits. For DJ sets, find original recordings, verified time ranges and credits. If no new template exists, use the appropriate approved reference example.
 
-## Postupak
+## Workflow
 
-Izaberi odgovarajući format i pročitaj njegova pravila pre izrade. Koristi odobrene assete i stvarne korisnikove dorade, uz dodatno istraživanje izvora i HQ fotografija. Za izradu koristi raspoloživi Canva ili video produkcijski alat i njegove instrukcije. Proveri native izvoze, prelom, logo, footer, SWIPE/COMMENT, foto kredite i editabilnost. Isporuči radni dizajn, caption i tražene izvoze. Za članak uključi suza-editorial. Facebook Page i grupu izvrši prema zajedničkom content workflow-u i potvrdi oba permalinka; Instagram objavu ne izvodi iz samog zahteva za dizajn.
+Choose the format and read its rules before production. Use approved assets and actual user edits, with additional source and HQ photo research. Use the available Canva or video production tool and its instructions. Check native exports, layout, logo, footer, SWIPE/COMMENT, photo credits and editability. Deliver the working design, caption and requested exports. Involve suza-editorial for an article. Execute Facebook Page/group steps under the shared content workflow and confirm both permalinks; a design request does not itself authorize Instagram publication.
 
-## Završetak i provera
+## Completion and verification
 
-Isporuči editabilni dizajn, caption i tražene native izvoze, uz proveru svih strana ili klipova. Ne predstavljaj overview ili mockup kao završni izvoz. Za video proveri trajanje, odnos stranica, rezove i stvarni audio/video izlaz; ne tvrdi da je proverena reprodukcija ako je pregledan samo still. Za odobrene društvene objave navedi stvarni status i permalink svakog kanala.
+Deliver the editable design, caption and requested native exports, checking every page or clip. Do not present an overview or mockup as a final export. For video, verify duration, aspect ratio, cuts and actual audio/video output; do not claim playback verification after reviewing only a still. For authorized social posts, report the actual status and permalink of each channel.
 
-## Izaberi reference prema zadatku
+## Select references for the task
 
-- [NEWS/release dizajn, odobreni SVG, caption i native QA](../progresivna-suza/references/urednicki-canva-karuseli.md).
-- [DJ set cover, video slajdovi, logo i footer](../progresivna-suza/references/video-karuseli-setova.md).
-- [Vizuelni pravac, dodatno istraživanje, HQ fotografije, mešoviti karusel i A/B test](../progresivna-suza/references/vizuelni-identitet-i-video.md).
-- [Garnier/Moby filmski serijal i nastavak formata](../progresivna-suza/references/filmski-serijal.md).
-- [Facebook Page + Community workflow i potvrda permalinkova](../progresivna-suza/references/kanali-i-spoljni-izvori.md).
-- [Footer, Party Guide/ADE, Drive isporuka i promo cenovnik kao predlog](../progresivna-suza/references/radni-formati.md).
+- [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/urednicki-canva-karuseli.md).
+- [DJ set cover, video slides, logo and footer](../progresivna-suza/references/video-karuseli-setova.md).
+- [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/vizuelni-identitet-i-video.md).
+- [Garnier/Moby film series and format continuation](../progresivna-suza/references/filmski-serijal.md).
+- [Facebook Page/Community workflow and permalink verification](../progresivna-suza/references/kanali-i-spoljni-izvori.md).
+- [Footer, Party Guide/ADE, Drive delivery and proposed promo rate card](../progresivna-suza/references/radni-formati.md).
 
-Za nastavak prethodnog rada koristi [istoriju i stanje](../progresivna-suza/references/istorija-i-stanje.md), pa relevantan dosije. Trajna pravila menjaj u njihovoj izvornoj referenci; aktuelni status čuvaj uz konkretan posao.
+To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

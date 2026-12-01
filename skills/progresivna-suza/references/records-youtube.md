@@ -1,74 +1,73 @@
-# Suza Records: YouTube izdanja
+# Suza Records: YouTube releases
 
-## Priprema i objava
+## Preparation and publication
 
-Sačuvano 27. novembra 2026. na korisnikov zahtev „updateuj skill”, iz razgovora o uploadu SUZA039.
+Saved November 27, 2026 at the user's request to update the skill, from the SUZA039 upload conversation.
 
-- Radi na kanalu **Progresivna Suza**, `UCsLF_CW-nbexHO001roRMnw`. U ovoj sesiji korisnik je izabrao **Safari**; to je kontekst sesije, ne trajna zabrana drugih browsera.
-- Naziv `Track1.mp4` nije dokaz naslova niti redosleda u izdanju. Proveri tekst u samom videu i uporedi trajanje sa izvorom. SUZA039 Track1 bio je The Sun, iako je prvi na Beatportu The Moon.
-- Za pojedinačnu traku korišćen je naslov `Artist - Track (Mix) [Suza Records]`. Opis počinje proverenim Beatport buy linkom, zatim nazivom konkretne trake i izdanja, artistom/remikserom, labelom, katalogom, datumom i potvrđenim mastering kreditom. Dodaj tačnu tracklistu i Suza footer prema [Records smernicama](suza-records.md). Ovo je izvedeni format iz izvršene sesije, ne zasebno odobren univerzalni copy template.
-- Koristi odgovarajući postojeći YouTube artwork za svaku traku. PNG može zahtevati manji JPEG za thumbnail; sačuvaj izvornik i vizuelno proveri naziv i mix na izvoznoj slici. Ne oslanjaj se na sufikse `1`, `1-1` i `2`.
-- Postavi relevantne tagove za artista, traku, mix, katalog, label i potvrđeni žanr. Upload defaults su u ovoj sesiji uključivali nepovezana DJ imena i podcast tag; zameni ih za konkretno izdanje. Kategorija je bila Music.
-- `Reuse details` može preneti naslov, opis, playlistu, tagove, jezik, remixing i kategoriju. Posle kopiranja promeni podatke konkretne trake, proveri stvarno izabranu playlistu i zasebno proveri izjave i saradnike. Ne pretpostavljaj da je sve preneto.
-- Izjave o sponzorstvu i AI sadržaju zasnivaj na potvrđenim činjenicama. Korisnik je za ova tri SUZA039 videa potvrdio da nema sponzorstva ni AI muzike/realističnog sadržaja. To nije trajna izjava za buduća izdanja.
-- Razlikuj upload u toku, obradu, sačuvanu automatsku javnu objavu i stvarno potvrđenu javnu objavu. Studio je u ovoj sesiji nakon Publish tokom uploada prikazao: video će biti javan kada upload i obrada završe; browser tab mora ostati otvoren do kraja uploada. Korisnik je izričito dozvolio nastavak ostalih traka dok upload radi u pozadini.
-- Više fajlova može biti u upload redu, a svaki ima `Edit video`. Nastavi pripremu sledeće trake bez čekanja prethodne kada je to korisnikov dogovor. Ne prijavljuj sve kao objavljeno samo zato što je javna objava podešena.
-- Content ID claim nije sam po sebi blokada gledanja. Proveri konkretan status i prijavi stvarni efekat. Ne pokreći dispute ili uklanjanje prijave bez odgovarajućeg naloga.
-- Potvrda javne objave videa i vidljivost playliste su odvojene radnje. U ovoj sesiji automatska kontrola odbila je promenu nove playliste iz Private u Public i zatražena je posebna potvrda. To je zabeleženi ishod kontrole ove sesije, ne novo univerzalno pravilo o dozvolama.
+- Work on **Progresivna Suza**, `UCsLF_CW-nbexHO001roRMnw`. The user chose **Safari** in this session; this is session context, not a permanent ban on other browsers.
+- `Track1.mp4` does not prove title or release order. Check text in the video and compare duration with the source. SUZA039 Track1 was The Sun, although Beatport lists The Moon first.
+- Individual-track title used: `Artist - Track (Mix) [Suza Records]`. Description begins with verified Beatport buy link, followed by the specific track/release, artist/remixer, label, catalog number, date and confirmed mastering credit. Add exact tracklist and Suza footer under [Records guidance](suza-records.md). This is a format derived from the executed session, not a separately approved universal copy template.
+- Use the appropriate existing YouTube artwork per track. PNG may need a smaller JPEG thumbnail; retain the original and visually verify title/mix on the export. Do not rely on suffixes `1`, `1-1` and `2`.
+- Set relevant artist, track, mix, catalog, label and confirmed-genre tags. Upload defaults included unrelated DJ names and a podcast tag in this session; replace them for the release. Category was Music.
+- `Reuse details` may carry title, description, playlist, tags, language, remixing and category. After copying, change track-specific data, verify the selected playlist and separately check declarations/collaborators. Do not assume everything transferred.
+- Base sponsorship and AI declarations on confirmed facts. For these three SUZA039 videos, the user confirmed no sponsorship or AI music/realistic content. This is not a permanent declaration for future releases.
+- Distinguish upload, processing, saved automatic public publication and actually verified public publication. After Publish during upload, Studio said the video would become public after upload/processing; the tab must stay open until upload finishes. The user explicitly authorized continuing other tracks while upload ran in the background.
+- Multiple files may queue, each with `Edit video`. Continue preparing the next track without waiting when agreed. Do not report all as published merely because public publication is configured.
+- A Content ID claim is not itself a viewing block. Check the specific status and actual effect. Do not dispute/remove claims without an appropriate instruction.
+- Public-video verification and playlist visibility are separate actions. Automatic review rejected changing the new playlist from Private to Public in this session, and separate confirmation was requested. This is a recorded session outcome, not a new universal permission rule.
 
-## ID Hunter collab
+## ID Hunter collaboration
 
-Korisnik je 27. novembra tražio: „takodje treba da se doda collab sa id hunterom”. Za ovo izdanje dodaj **ID Hunter, @IDHunter**, potvrđen u rezultatima sa 12,9 hiljada pretplatnika, a ne slično nazvan kanal. Broj pretplatnika je datirani identifikacioni podatak.
+On November 27, the user requested adding a collaboration with ID Hunter. For this release, add **ID Hunter, @IDHunter**, identified in results with 12.9K subscribers, not a similarly named channel. Subscriber count is dated identification data.
 
-U Studio: Invite a collaborator → izaberi kanal → Create link → zatvori prikaz linka → **Save** u dijalogu saradnika. Samo kreiranje linka nije završno čuvanje. U ovoj sesiji `Allow analytics viewing` ostao je isključen.
+In Studio: Invite a collaborator → choose channel → Create link → close link view → **Save** in the collaborator dialog. Creating a link alone does not finish saving. `Allow analytics viewing` remained off in this session.
 
-Sačuvan poziv može imati status **Pending acceptance**. Ne predstavljaj ga kao prihvaćen collab. Kopiraj i isporuči stvarni link; slanje poruke artistu ili kanalu je odvojeno od pravljenja poziva. Ovo odobrenje važi za SUZA039, nije trajno ovlašćenje za sve buduće collabove.
+A saved invitation may be **Pending acceptance**; do not call it accepted. Copy/deliver the actual link; messaging an artist/channel is separate from creating an invitation. This approval covers SUZA039, not every future collaboration.
 
-## SUZA039: potvrđeno stanje 27. novembra 2026.
+## SUZA039: confirmed status, November 27, 2026
 
-Izvor: ova sesija, Safari YouTube Studio i javna [Beatport stranica](https://www.beatport.com/release/the-moon-the-sun/7701992). Ovo je poslednji opaženi status, ne naknadna live provera.
+Source: this session, Safari YouTube Studio and public [Beatport page](https://www.beatport.com/release/the-moon-the-sun/7701992). Last observed status, not a later live check.
 
-- Aktuelan naslov: **Audiologs - The Moon & the Sun**, Suza Records, **SUZA039**, release datum **27. novembar 2026.** Beatport kupovina bila je aktivna.
-- Beatport redosled: The Moon (Original Mix), 7:53; The Sun (Original Mix), 7:56; The Sun (Sound Fusion Remix), 6:41.
-- Korisnik je odobrio javnu objavu odmah nakon obrade i potvrdio da navedene izjave za sponzorstvo/AI glase No.
+- Current title: **Audiologs - The Moon & the Sun**, Suza Records, **SUZA039**, release **November 27, 2026**. Beatport purchasing was active.
+- Beatport order: The Moon (Original Mix), 7:53; The Sun (Original Mix), 7:56; The Sun (Sound Fusion Remix), 6:41.
+- The user approved public publication immediately after processing and confirmed No for the stated sponsorship/AI declarations.
 
-| Lokalni fajl na Desktopu | Stvarna traka | YouTube | Poslednji potvrđen status |
+| Local Desktop file | Actual track | YouTube | Last confirmed status |
 | --- | --- | --- | --- |
-| Track1.mp4 | The Sun (Original Mix) | https://youtu.be/EJCJrpLtkZU | Studio prikazao Video published i Public, 27. novembra. Content ID prijava: nema trenutnog ograničenja gledanja, moguće ograničenje prihoda. |
-| Track2.mp4 | The Moon (Original Mix) | https://youtu.be/fG0P3LONpMY | Javna objava potvrđena 27. novembra kroz javne video metapodatke, nakon završetka uploada i obrade. |
-| Track3.mp4 | The Sun (Sound Fusion Remix) | https://youtu.be/Y5_dMbjUL9M | Javna objava potvrđena 27. novembra kroz javne video metapodatke, nakon završetka uploada i obrade. |
+| Track1.mp4 | The Sun (Original Mix) | https://youtu.be/EJCJrpLtkZU | Studio showed Video published and Public, November 27. Content ID claim: no current viewing restriction, possible revenue restriction. |
+| Track2.mp4 | The Moon (Original Mix) | https://youtu.be/fG0P3LONpMY | Public publication confirmed November 27 through public video metadata after upload/processing. |
+| Track3.mp4 | The Sun (Sound Fusion Remix) | https://youtu.be/Y5_dMbjUL9M | Public publication confirmed November 27 through public video metadata after upload/processing. |
 
-Sva tri videa imaju popunjene naslove, opise, tagove, odgovarajuće thumbnailove i sačuvane ID Hunter pozive sa statusom Pending acceptance.
+All three have completed titles, descriptions, tags, corresponding thumbnails and saved ID Hunter invitations marked Pending acceptance.
 
-**Collab link koji je Studio vratio za sva tri poziva:** https://studio.youtube.com/channel/UCHvfBFcHuk8Pc_-eHNs_ojQ/collaboration/UCsLF_CW-nbexHO001roRMnw
+**Collaboration link Studio returned for all three invitations:** https://studio.youtube.com/channel/UCHvfBFcHuk8Pc_-eHNs_ojQ/collaboration/UCsLF_CW-nbexHO001roRMnw
 
-**Playlista:** `[SUZA039] Audiologs - The Moon & the Sun EP`. Studio je potvrdio **3 videa**, vidljivost **Private**. Zatražena potvrda za Public nije odgovorena pre zahteva za ažuriranje skill-a. Ne pretvaraj tu otvorenu potvrdu u odobrenje.
+**Playlist:** `[SUZA039] Audiologs - The Moon & the Sun EP`. Studio confirmed **3 videos**, visibility **Private**. The requested Public confirmation had no answer before the skill update request. Do not treat it as approval.
 
-**Lokalni materijali:**
+**Local materials:**
 
-- Izvorni artwork: `{GOOGLE_DRIVE_ROOT}/Progresivna Suza/2.Suza Records/SUZA039 Audiologs - The Moon & The Soon EP/Graphics/`. `Soon` je stvarni naziv foldera, nije aktuelni naslov izdanja.
+- Original artwork: `{GOOGLE_DRIVE_ROOT}/Progresivna Suza/2.Suza Records/SUZA039 Audiologs - The Moon & The Soon EP/Graphics/`. `Soon` is the actual folder name, not the current release title.
 - `Artwork-Main-Youtube-1.png` = The Sun (Original Mix).
 - `Artwork-Main-Youtube-2.png` = The Moon (Original Mix).
 - `Artwork-Main-Youtube-1-1.png` = The Sun (Sound Fusion Remix).
-- Manji provereni thumbnailovi i operativni snapshot: `{SUZA_PROJECT_ROOT}/output/suza039-youtube/`, uključujući `status.json`. Snapshot nije live stanje.
+- Smaller verified thumbnails and operational snapshot: `{SUZA_PROJECT_ROOT}/output/suza039-youtube/`, including `status.json`. A snapshot is not live status.
 
-Sva tri postojeća video ID-a potvrđena su javno dostupna 27. novembra. Ne uploaduj ponovo iste fajlove. Otvoreno je prihvatanje collaba i odluka o javnoj playlisti.
+All three existing video IDs were confirmed public November 27. Do not reupload those files. Collaboration acceptance and public-playlist decision remain open.
 
+## Existing-channel optimization
 
-## Optimizacija postojećeg kanala
+Updated November 27, 2026 after the user requested “Sort everything out” while continuing channel work.
 
-Dopunjeno 27. novembra 2026. na zahtev korisnika „sredjuj sve”, u nastavku rada na YouTube kanalu.
-
-- Naslov, thumbnail i opis imaju veći značaj za pronalaženje sadržaja od tagova. Tagovi pre svega pomažu kod varijanti pisanja i čestih grešaka. Ne obećavaj rast pregleda zbog popunjavanja tagova. Izvor: [YouTube, Add tags to your YouTube videos](https://support.google.com/youtube/answer/146402).
-- Koristi ime stvarnog artista, naziv trake/serijala i tačan format sadržaja. Za intervju klip naslov treba da identifikuje sagovornika. Ne dodaj nepovezana poznata DJ imena radi pretrage.
-- Prazan opis dopuni potvrđenim izvođačem, serijalom, epizodom, događajem i datumom kada su poznati, uz zvanične linkove. Sačuvaj postojeće trackliste, host/guest uloge, muzičke i produkcijske kredite i artist kontakte. Ne izmišljaj nedostajuću tracklistu.
-- Sam footer, društveni linkovi ili tekst `Bonus Mix Inquiry` nisu opis konkretnog snimka. Pri auditu traži podatke o izvođaču i sadržaju izvan generičkog footera; pojavljivanje imena u artist URL-u nije dovoljno.
-- Kod preuzimanja izvođača iz naslova razlikuj `with`, `With`, `by`, `b2b`, crtice i naziv događaja posle separatora. Događaj nije deo imena izvođača. Sačuvaj dijakritike i potvrđeni artist spelling. Pre masovne primene proveri izuzetke kao što su godišnji miksevi, warmup i rəʊv.
-- Opis stare objave ne treba da predstavlja već objavljeno izdanje kao upcoming ili pre-order. Zameni taj tekst trajnim informacijama o konkretnom izdanju, potvrđenim datumom i aktivnim buy linkom.
-- Videos, Shorts i Live su odvojeni Studio pregledi. Ne pretpostavljaj da grupna izmena jednog pregleda obuhvata ostale. Posle izbora prve stranice proveri i dodatni Select all pre tvrdnje da su obuhvaćeni svi snimci.
-- Za grupne tagove koristi Add kada čuvaš postojeće relevantne tagove. Ako uklanjaš stara nepovezana default imena, izdvoji stvarno relevantne snimke i vrati njihove odgovarajuće artist tagove.
-- Muzičke snimke i DJ mikseve svrstaj u Music kada je stara kategorija pogrešna. Ne pretpostavljaj da je kategorija pravilna zato što su tagovi sačuvani.
-- Grupni Update videos prvo može ostati u obradi. Sačekaj završetak pre nove grupne izmene, zatim proveri konkretan stari snimak i sačuvana polja. Za pojedinačan Save proveri sadržaj i potvrdu čuvanja, a ne samo izvedeni klik.
-- Potvrđen rezultat sesije 27. novembra: prošireni opis i ključne reči kanala, ispravljeni upload defaults, opisi 63 playliste i osnovne tag izmene u Videos, Shorts i Live. Pojedinačno je obrađen 461 video, uključujući 112 praznih/kratkih opisa, 169 dodatnih opisa sa footerom i 86 naknadno otkrivenih opisa bez konkretnih informacija. Brojevi grupa nisu zbir svih jedinstvenih izmena. Završna provera obuhvatila je artist kredite, slovne greške u naslovima i SUZA037 datume.
-- Grupna promena kategorije svih izabranih Videos snimaka na Music završila je obradu; dva stara kontrolna snimka ranije označena People & Blogs ponovo su pročitana kao Music. Sva četiri Live zapisa zasebno su sačuvana kao Music. Vidljivost snimaka ostala je prema postojećem stanju.
-- Operativna evidencija i početni javni audit 875 videa: `output/youtube-optimization-2026-11-27/progress.json` i `public-details-all.jsonl`. To je datirani lokalni snapshot, ne live status niti dokaz da je svih 875 opisa pojedinačno prerađeno. Pojedinačan klik Save nije dovoljan dokaz: ako je opis nestao posle učitavanja ili Save ostaje aktivan, sačuvaj nacrt i ponovo proveri stvarno sačuvano polje.
+- Title, thumbnail and description matter more for discovery than tags. Tags mainly help spelling variants/common mistakes. Do not promise view growth from tags. Source: [YouTube, Add tags to your YouTube videos](https://support.google.com/youtube/answer/146402).
+- Use the actual artist, track/series and exact content format. Interview clips should identify the interviewee. Do not add unrelated famous DJs for search.
+- Fill empty descriptions with confirmed performer, series, episode, event/date when known, and official links. Preserve existing tracklists, host/guest roles, music/production credits and artist contacts. Do not invent missing tracklists.
+- A footer, social links or `Bonus Mix Inquiry` alone do not describe the recording. Audit for performer/content information beyond generic footers; a name appearing in an artist URL is insufficient.
+- When extracting performers from titles, distinguish `with`, `With`, `by`, `b2b`, hyphens and event names after separators. Events are not part of performer names. Preserve diacritics and confirmed spelling. Check exceptions such as annual mixes, warmups and rəʊv before bulk changes.
+- Old posts should not describe already released records as upcoming/preorder. Replace those phrases with durable release information, confirmed date and active buy link.
+- Videos, Shorts and Live are separate Studio views. Bulk edits to one do not imply coverage of others. After selecting page one, check the additional Select all before claiming all recordings are included.
+- Use Add for bulk tags when preserving relevant tags. If removing unrelated default names, identify genuinely relevant recordings and restore their artist tags.
+- Categorize music recordings/DJ mixes as Music when the old category is wrong. Saved tags do not establish the category is correct.
+- Bulk Update videos may remain processing. Wait before another bulk edit, then check an actual old recording and saved fields. For individual Save, verify contents and saving confirmation, not just the click.
+- Confirmed November 27 result: expanded channel description/keywords, corrected upload defaults, 63 playlist descriptions and basic tag edits in Videos, Shorts and Live. Individually processed 461 videos, including 112 empty/short descriptions, 169 additional footer descriptions and 86 later-discovered descriptions lacking specific information. These group counts are not additive unique-change totals. Final checks covered artist credits, title typos and SUZA037 dates.
+- Bulk category change of all selected Videos to Music completed; two old controls previously People & Blogs reread as Music. All four Live records were separately saved as Music. Existing visibility was retained.
+- Operational log/initial public audit of 875 videos: `output/youtube-optimization-2026-11-27/progress.json` and `public-details-all.jsonl`. This is a dated local snapshot, not live status or evidence all 875 descriptions were individually rewritten. A Save click is insufficient: if a description disappears after reload or Save remains active, preserve the draft and recheck the actual saved field.

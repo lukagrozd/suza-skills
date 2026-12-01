@@ -1,32 +1,32 @@
-# Intervjui i Rewrite Desk
+# Interviews and Rewrite Desk
 
-Za uredničku preradu intervjua i drugih website tekstova, prateće muzičke linkove i raspored copy-ja za Canva koristi ovu referencu. Za Tales platformske opise koristi [Progressive Tales](progressive-tales.md).
+Use this reference for editorial rewrites of interviews/website text, supporting music links and Canva field copy. For Tales platform descriptions, use [Progressive Tales](progressive-tales.md).
 
-## Instagram i YouTube najava razgovora
+## Instagram and YouTube conversation announcements
 
-Korisnikove korekcije iz „Napiši najavu za Nicolasa Rada”, 10. novembar 2026, pregledane 12. novembra:
+User corrections from “Write an announcement for Nicolas Rada”, November 10, 2026, reviewed November 12:
 
-- Kada je razgovor o albumu ili drugoj konkretnoj temi, to napiši odmah u uvodu, pa dodaj odabranu biografiju. Korisnik: „o albumu smo pricali”, „to je primarno gore stavi odma”.
-- Vrati odvojenu kompletnu Instagram najavu i YouTube opis kada su oba tražena. Tekst za kopiranje ne prekidaj istraživačkim citatima; korisnik je tražio „lepo sve ispisi” nakon verzije sa linkovima.
-- Ako korisnik potvrdi engleski prevod, u YouTube opis uključi: „English subtitles are available. Turn on captions (CC) and select English in the video settings.” Ne zaključuj da svaki Suza intervju već ima engleske titlove.
-- Premijeru, vreme snimanja i kasniju dostupnost razlikuj. „Letos smo razgovarali” nije datum objavljivanja. Konkretni Rada brief je u [datiranim beleškama](aktuelni-briefovi.md#nicolas-rada).
+- When a conversation concerns an album or specific topic, state it immediately, then add selected biography. User: “We talked about the album”, “That's primary, put it at the top immediately.”
+- Return separate complete Instagram announcement and YouTube description when both are requested. Do not interrupt copyable text with research citations; the user requested “Write it all out properly” after a linked version.
+- If the user confirms an English translation, include in YouTube: “English subtitles are available. Turn on captions (CC) and select English in the video settings.” Do not assume all Suza interviews have English subtitles.
+- Distinguish premiere, recording time and later availability. “We spoke this summer” is not a publication date. The specific Rada brief is in [dated notes](aktuelni-briefovi.md#nicolas-rada).
 
-## Website intervjui: izbor audio i video linkova
+## Website interviews: selecting audio and video links
 
-Direktno korisničko pravilo od 9. oktobra 2026, potvrđeno u razgovoru o D-Nox intervjuu: „mislio sam da generalno potrazis linkove koji ce pratiti odgovore. ne sve naravno”, zatim „sacuvaj ovo kao pravilo za suzu”.
+Direct user rule, October 9, 2026, confirmed in the D-Nox interview conversation: “I meant generally look for links to accompany the answers, not all of them of course”, then “Save this as a Suza rule.”
 
-- Za intervju biraj nekoliko proverenih YouTube ili SoundCloud snimaka koji prate konkretne odgovore, na primer pomenuto izdanje, saradnju ili nastup. Postavi ih uz relevantne odgovore; ne dodaj snimak uz svako pitanje. Broj prilagodi sadržaju, bez fiksnog zahteva za dva linka.
-- Ne pretpostavljaj da zahtev za linkovima znači traženje Suza podcast epizode ili da artist već ima Suza guest mix. Izbor prati teme razgovora, a postojeće gostovanje proveri samo kada je relevantno za zahtev.
-- Prednost daj zvaničnim artist ili label kanalima. Proveri naslov, autora i vezu sa odgovorom pre uključivanja linka. Prateće snimke predstavi urednički, bez menjanja artistovih odgovora da bi se uklopili u izabrani snimak.
+- Choose a few verified YouTube/SoundCloud recordings accompanying specific answers, such as a mentioned release, collaboration or performance. Place them beside relevant answers, not every question. Adapt count to content; no fixed two-link requirement.
+- A link request does not necessarily mean finding the Suza podcast episode or imply an existing Suza guest mix. Follow conversation topics; check an existing appearance only when relevant.
+- Prefer official artist/label channels. Verify title, creator and relation to the answer before including links. Introduce recordings editorially without altering artist answers to fit them.
 
-Ovo odobrenje važi za pravilo izbora linkova; D-Nox nacrt i carousel nisu time potvrđeni kao finalni primeri stila.
+This approves the link-selection rule; it does not establish the D-Nox draft/carousel as final voice examples.
 
 ## Rewrite Desk / Canva
 
-Korisnik nalepi press release ili tekst sa sajta; rezultat je nova urednička verzija za website, SEO podaci, caption i tekst raspoređen po konkretnim Canva poljima. Sačuvaj činjenice i izvor; ne radi samo zamenu sinonima i ne dodaj citate ili ticket linkove koji ne postoje.
+The user pastes a press release or website text; output is a new editorial website version, SEO data, caption and copy assigned to specific Canva fields. Preserve facts/source; do more than synonym replacement and do not add nonexistent quotes or ticket links.
 
-Za detaljan SEO paket i unos ili objavu u WordPressu učitaj [WordPress, rewriting i SEO](wordpress-seo.md). Caption i Canva raspored pripremi samo kada su traženi; sam zahtev za website članak ih ne podrazumeva.
+For detailed SEO and WordPress entry/publication, load [WordPress, rewriting and SEO](wordpress-seo.md). Prepare captions/Canva layouts only when requested; a website-article request does not imply them.
 
-Korisnikov template: https://canva.link/8xlrd6bumqdx8ld. Raniji pregled zabeležio je 9 stranica, 1080 × 1350, naslovnicu, body blokove, vizuelne stranice 4 i 6 i završne informacije. To je tadašnji izgled: pregledaj stvarni template za zadatak koji zavisi od njegovih polja. Za konkretan dizajn zadrži original i radi u kopiji.
+User template: https://canva.link/8xlrd6bumqdx8ld. Earlier review recorded 9 pages, 1080 × 1350, cover, body blocks, visual pages 4/6 and closing information. This was its appearance then: inspect the actual template when fields matter. Preserve the original and design in a copy.
 
-Broj slajdova prilagodi sadržaju; Studio opcije su Auto / 5 / 7 / 9 / Custom. Ne razvlači kratak tekst. Daj polja „Slide 1 — Headline”, „Slide 2 — Body”, itd., ne generičan outline. Naslovnica → sadržaj po temama → potrebne vizuelne strane → informacije/CTA. Tekst nije vizuelno uklopljen dok dizajn nije pregledan.
+Adapt slide count to content; Studio options are Auto / 5 / 7 / 9 / Custom. Do not stretch short copy. Supply fields such as “Slide 1: Headline”, “Slide 2: Body”, not a generic outline. Cover → topical content → necessary visuals → information/CTA. Text is not visually fitted until the design is reviewed.

@@ -1,30 +1,30 @@
 ---
 name: suza-web-studio
-description: Razvijaj Suza Website 3.0 i interni Studio; radi na CMS-u, hostingu, arhivama, jezicima i ID Finder izdvajanju.
+description: Develop Suza Website 3.0 and internal Studio; work on CMS, hosting, archives, languages and separating ID Finder.
 ---
 
 # Suza Web & Studio
 
-## Zajednička osnova
+## Shared foundation
 
-Pre rada učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md) i njegov kontekst; za pisanje i ton. Vrati se ovde za postupak svoje oblasti, bez ponovnog pokretanja izbora skillova. Relativne putanje računaj od stvarnog foldera fajla (realpath), i kada je otvoren kroz simbolički link. Zajedničke reference i asseti zahtevaju da ovi skillovi ostanu zajedno u Suza projektu. Pročitaj i [zajednički način rada](../progresivna-suza/references/nacin-rada.md).
+Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
 
-## Ulaz i obim
+## Inputs and scope
 
-Pronađi stvarni projekat, njegov AGENTS.md, aktuelni kod, okruženje i korisnikov cilj. Za arhivu i migraciju uzmi postojeći inventar i relevantne izvore; hardkodovane putanje i brojeve iz starih beleški proveri pre upotrebe.
+Find the actual project, its AGENTS.md, current code, environment and user goal. For archives and migration, obtain the existing inventory and relevant sources; verify hardcoded paths and figures from old notes before use.
 
-## Postupak
+## Workflow
 
-Prvo pronađi relevantan kod i aktuelno stanje projekta. Odvoji javni sajt od internog Studija; prethodni prototip ili datirani pregled nije dokaz današnjeg produkcijskog stanja. Poveži traženu izmenu sa potvrđenim odlukama, sprovedi je u odgovarajućem projektu i proveri rezultat. Za migraciju arhive sačuvaj inventar, jezike i dokaze o nedostajućem sadržaju. Redovno pisanje članka i SEO obradu usmeri na suza-editorial. Razlikuj lokalnu izmenu, deployment i potvrđeni javni rezultat.
+First locate relevant code and current project status. Separate the public website from internal Studio; an earlier prototype or dated review is not evidence of today's production state. Connect the requested change to confirmed decisions, implement it in the appropriate project and verify the result. For archive migration, preserve the inventory, languages and evidence of missing content. Route ordinary article writing and SEO to suza-editorial. Distinguish local edits, deployment and verified public results.
 
-## Završetak i provera
+## Completion and verification
 
-Isporuči konkretnu izmenu koda ili traženi tehnički nalaz, sa proverenim ponašanjem i preostalim ograničenjima. Za UI proveri relevantan desktop i mobilni prikaz; za migraciju uporedi inventar pre i posle. Lokalni uspeh ne označavaj kao produkcijski deployment. Objavu promene potvrdi tek nakon provere stvarnog javnog rezultata.
+Deliver the concrete code change or requested technical finding, with verified behavior and remaining limitations. For UI, check relevant desktop and mobile views; for migration, compare inventories before and after. Local success does not establish production deployment. Confirm publication only after checking the actual public result.
 
-## Izaberi reference prema zadatku
+## Select references for the task
 
-- [Potvrđene odluke, kod, hosting, navigacija, artist atlas, About Us i Shop](../progresivna-suza/references/website-3-0.md).
-- [HTML/WP arhiva, nedostajuće kategorije, EN/ES i izdvojeni ID Finder](../progresivna-suza/references/arhiva-jezici-i-id-finder.md).
-- [Datirana istorija Studija i prethodnih tehničkih poslova](../progresivna-suza/references/istorija-i-stanje.md).
+- [Confirmed decisions, code, hosting, navigation, artist atlas, About Us and Shop](../progresivna-suza/references/website-3-0.md).
+- [HTML/WP archive, missing categories, EN/ES and separate ID Finder](../progresivna-suza/references/arhiva-jezici-i-id-finder.md).
+- [Dated Studio history and previous technical work](../progresivna-suza/references/istorija-i-stanje.md).
 
-Za nastavak prethodnog rada koristi [istoriju i stanje](../progresivna-suza/references/istorija-i-stanje.md), pa relevantan dosije. Trajna pravila menjaj u njihovoj izvornoj referenci; aktuelni status čuvaj uz konkretan posao.
+To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

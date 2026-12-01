@@ -1,43 +1,43 @@
-# Zajednički način rada
+# Shared workflow
 
-Uređeno 28. novembra 2026. pri završavanju podele skillova. Ovaj dokument uređuje kontinuitet rada; konkretan obuhvat objave i odobrenja ostaje u osnovnim pravilima glavnog skilla i referenci kanala.
+Edited November 28, 2026, when completing the skill split. This document governs continuity; specific publication scope and approvals remain in the main skill's core rules and channel references.
 
-## Početak i nedostajući podaci
+## Intake and missing information
 
-Prvo koristi dostavljeni brief, aktuelni dosije i dostupne povezane izvore. Ne traži ponovo podatke koji su već dostupni. Stari odobreni primer određuje format, a ne nove datume, linkove, uloge ili status.
+Use the supplied brief, current project record and available connected sources first. Do not request information already available. An old approved example defines format, not new dates, links, roles or status.
 
-Ako nešto nedostaje, završi nezavisne pripremne korake. Pitaj samo za podatak ili odluku koja zaista blokira sledeći korak. Otvorene poslovne odluke iz referenci nisu razlog da se zaustavi ceo zadatak niti dozvola da im samostalno izmisliš odgovor. Placeholderi pripadaju nacrtu i ne smeju ostati u finalnom javnom sadržaju.
+If something is missing, complete independent preparation steps. Ask only for information or a decision that actually blocks the next step. Open business decisions in references are neither a reason to stop the entire task nor permission to invent answers. Placeholders belong in drafts and must not remain in final public content.
 
-Za kratke korekcije vrati samo traženi gotov tekst; ne nameći puni dosije ili paket. Za veći posao koristi postojeći namenski dosije i [Drive pravilo](radni-formati.md#google-drive-isporuka), bez dupliranja izvorne tabele.
+For short corrections, return only the requested finished text; do not impose a full record or package. For larger work, use the existing dedicated record and [Drive rule](radni-formati.md#google-drive-delivery), without duplicating the source spreadsheet.
 
-## Povezivanje oblasti
+## Connecting domains
 
-Glavni skill koordinira traženi obuhvat, a specijalizovani skill odgovara za svoj rezultat. Jednom učitana zajednička pravila ne učitavaj ponovo kroz petlju. Dodatni skill učitaj samo kada zadatak stvarno zahteva njegov rezultat.
+The main skill coordinates the requested scope; the specialist skill is responsible for its deliverable. Do not reload shared rules through a loop. Load another skill only when the task actually requires its output.
 
-Pri prelasku prenesi temu/katalog/epizodu, potvrđeni brief i izvore, postojeće rezultate i njihove lokacije, otvorene dopune i trenutno ovlašćenje za objavu ili slanje. To je prenos konteksta unutar rada; ne podrazumeva pokretanje drugog agenta ili slanje poruke timu.
+At transitions, carry over the topic/catalog number/episode, confirmed brief and sources, existing deliverables and locations, outstanding additions and current publication or sending authorization. This transfers context within the work; it does not imply launching another agent or messaging the team.
 
-## Statusi i završetak
+## Status and completion
 
-| Status | Potreban osnov |
+| Status | Required basis |
 | --- | --- |
-| Pripremljeno | Rezultat postoji i pregledan je u traženom formatu. |
-| Odobreno | Postoji primenjiv korisnički nalog ili konkretno odobrenje. |
-| Sačuvano | Potvrđeno čuvanje u stvarnom odredištu. |
-| Poslato | Potvrđen rezultat slanja za odgovarajućeg primaoca. |
-| Objavljeno | Potvrđen javni rezultat, uz provereni permalink. |
+| Prepared | The deliverable exists and has been reviewed in the requested format. |
+| Approved | An applicable user instruction or specific approval exists. |
+| Saved | Saving to the actual destination is confirmed. |
+| Sent | Sending to the relevant recipient is confirmed. |
+| Published | The public result is confirmed with a verified permalink. |
 
-Za složeni paket prati svaki kanal i EN/ES verziju zasebno; jedan završen deo ne znači da je ceo paket završen. Završno navedi rezultate i dostupne linkove, obavljene provere i samo stvarne preostale blokade. Ako alat ili pristup ne radi, sačuvaj već pripremljen materijal i jasno navedi nezavršen korak.
+For complex packages, track each channel and EN/ES version separately; one completed part does not complete the package. Report results and available links, checks performed and only actual remaining blockers. If a tool or access fails, preserve prepared material and clearly identify the unfinished step.
 
-Skill ne prenosi naloge, pristupe i prijavljenost između korisnika ili sesija. Iskoristi dostupne alate i već data ovlašćenja; ne zahtevaj novo odobrenje bez potrebe, ali pripremu ne pretvaraj u dozvolu za slanje.
+A skill does not transfer accounts, access or sign-in between users or sessions. Use available tools and existing authorization; do not require unnecessary new approval, but do not treat preparation as sending permission.
 
-## Održavanje
+## Maintenance
 
-Ton i identitet menjaj u zajedničkim referencama. Specifičan postupak menjaj u referenci njegove oblasti. Konkretan status i dokaze čuvaj u dosijeu, a odobreni primer označi njegovim stvarnim statusom i datumom. Sačuvaj izvor odluke i zameni prevaziđeno pravilo umesto dodavanja protivrečnog duplikata.
+Change voice and identity in shared references. Change a specific procedure in its domain reference. Keep specific status and evidence in the project record; label approved examples with their actual status and date. Preserve the decision source and replace superseded rules instead of adding contradictory duplicates.
 
-## Prenos na drugi računar
+## Moving to another computer
 
-Repozitorijum sadrži AGENTS.md, šest skillova, zajedničke reference i assete. Otvori celu lokalnu kopiju kao Codex projekat. Ne premeštaj pojedinačan specijalizovani skill bez zajedničke osnove.
+The repository contains AGENTS.md, six skills, shared references and assets. Open the entire local copy as a Codex project. Do not move an individual specialist skill without the shared foundation.
 
-`{SUZA_PROJECT_ROOT}` označava dostupni radni Suza projekat, ako postoji; nije fiksna putanja niti obećanje da je ceo projekat uključen u ovaj repozitorijum. `{GOOGLE_DRIVE_ROOT}` označava korisnikovu lokalnu Drive kopiju kada je ima. Za podatke koristi i raspoloživi Drive konektor. Istorijske cPanel putanje i scratch folderi su datirani kontekst, ne direktorijumi koje treba kreirati na novom računaru.
+`{SUZA_PROJECT_ROOT}` denotes the available working Suza project, if present; it is not a fixed path or a promise that the entire project is included in this repository. `{GOOGLE_DRIVE_ROOT}` denotes the user's local Drive copy, when present. Also use the available Drive connector for data. Historical cPanel paths and scratch folders are dated context, not directories to create on a new computer.
 
-Operativni dosijei, izvorni kod sajta, audio i dokazi ranijih objava nisu svi uključeni u paket skillova. Njihovo odsustvo ne sprečava korišćenje formata, tona i postupaka. Za konkretan nastavak potraži potreban izvor, a ako nije dostupan jasno navedi nedostatak. Nalozi i pristupi servisima povezuju se zasebno.
+Operational records, website source code, audio and past publication evidence are not all included in the skills package. Their absence does not prevent using formats, voice and procedures. To resume specific work, locate the required source; if unavailable, clearly state what is missing. Accounts and service access are connected separately.

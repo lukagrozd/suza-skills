@@ -1,4 +1,4 @@
 interface:
   display_name: "Suza Records"
-  short_description: "Izdavanje, privatni promo i finansije Suza labela"
-  default_prompt: "Koristi $suza-records za odgovarajući Suza zadatak prema potvrđenim pravilima."
+  short_description: "Releases, private promotion and label finances"
+  default_prompt: "Use $suza-records for the relevant Suza task under the confirmed rules."

@@ -1,31 +1,31 @@
 ---
 name: suza-editorial
-description: Istraži Suza vesti, događaje, DJ/audio tehnologiju i setove; pripremi intervjue, EN/ES članke i WordPress SEO.
+description: Research Suza news, events, DJ/audio technology and sets; prepare interviews, EN/ES articles and WordPress SEO.
 ---
 
 # Suza Editorial
 
-## Zajednička osnova
+## Shared foundation
 
-Pre rada učitaj [zajednička Suza pravila](../progresivna-suza/SKILL.md) i njegov kontekst; za pisanje i ton. Vrati se ovde za postupak svoje oblasti, bez ponovnog pokretanja izbora skillova. Relativne putanje računaj od stvarnog foldera fajla (realpath), i kada je otvoren kroz simbolički link. Zajedničke reference i asseti zahtevaju da ovi skillovi ostanu zajedno u Suza projektu. Pročitaj i [zajednički način rada](../progresivna-suza/references/nacin-rada.md).
+Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
 
-## Ulaz i obim
+## Inputs and scope
 
-Prihvati link, mejl, press materijal, nalepljen tekst ili nalog za istraživanje. Utvrdi povod, datum, primarne izvore, postojeće Suza objave i aktuelni draft/publish dogovor. Za izmenu postojećeg članka pronađi ID, jezik i povezani prevod.
+Accept a link, email, press material, pasted text or research instruction. Establish the news angle, date, primary sources, existing Suza coverage and current draft/publish agreement. For edits to an existing article, find its ID, language and linked translation.
 
-## Postupak
+## Workflow
 
-Utvrdi temu i traženi format. Za nov sadržaj proveri primarne izvore, datum i postojeće objave kako bi izbegao duplikate. Razdvoji potvrđene činjenice, nepotvrđene navode i urednički tekst. Pripremi originalan tekst prema WordPress pravilima, sa EN/ES verzijama, SEO poljima, tagovima, fotografijama, kreditima i featured image kada su deo zahteva. Intervjue ne kopiraj kao sopstvene. Za Canva paket uključi suza-social-design. Pre WordPress upisa utvrdi dogovoreni draft/publish status. Dnevno istraživanje samo po sebi ne kreira niti menja automatizaciju.
+Establish the topic and requested format. For new content, verify primary sources, date and existing coverage to avoid duplicates. Separate confirmed facts, unverified claims and editorial text. Prepare original text under WordPress rules, with EN/ES versions, SEO fields, tags, photographs, credits and featured image when requested. Do not copy interviews as your own. Involve suza-social-design for a Canva package. Establish the agreed draft/publish status before WordPress writes. Daily research does not itself create or change an automation.
 
-## Završetak i provera
+## Completion and verification
 
-Za članak isporuči EN/ES tekst i odgovarajuća SEO polja, medije i kredite prema WordPress referenci. Za objavu proveri oba povezana javna članka i njihove URL-ove; za draft navedi stvarne draft linkove/ID-eve. Za izbor vesti vrati proverene kandidate i razlog relevantnosti, bez automatskog pretvaranja izbora u objave. Za arhivu sačuvaj postojeće URL-ove i medije.
+For an article, deliver EN/ES text and the appropriate SEO fields, media and credits under the WordPress reference. For publication, verify both linked public articles and their URLs; for drafts, provide actual draft links/IDs. For news selection, return verified candidates and their relevance without automatically publishing them. Preserve existing URLs and media in archive work.
 
-## Izaberi reference prema zadatku
+## Select references for the task
 
-- [Izvori, dnevni izbor, rewriting, EN/ES, SEO i WordPress](../progresivna-suza/references/wordpress-seo.md).
-- [Intervju format, prateći audio/video i Rewrite Desk](../progresivna-suza/references/intervjui-i-rewrite.md).
-- [Calendar događaji, Recommended setovi, prioriteti i evidencija](../progresivna-suza/references/calendar-i-recommended.md).
-- [Istorijski uzorak objava i javne rubrike](../progresivna-suza/references/sajt-i-instagram.md).
+- [Sources, daily selection, rewriting, EN/ES, SEO and WordPress](../progresivna-suza/references/wordpress-seo.md).
+- [Interview format, supporting audio/video and Rewrite Desk](../progresivna-suza/references/intervjui-i-rewrite.md).
+- [Calendar events, Recommended sets, priorities and records](../progresivna-suza/references/calendar-i-recommended.md).
+- [Historical publication sample and public sections](../progresivna-suza/references/sajt-i-instagram.md).
 
-Za nastavak prethodnog rada koristi [istoriju i stanje](../progresivna-suza/references/istorija-i-stanje.md), pa relevantan dosije. Trajna pravila menjaj u njihovoj izvornoj referenci; aktuelni status čuvaj uz konkretan posao.
+To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

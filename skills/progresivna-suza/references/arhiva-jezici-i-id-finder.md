@@ -1,58 +1,58 @@
-# Arhiva, jezici i izdvojeni ID Finder
+# Archive, languages and separate ID Finder
 
-Potvrđeno 27. novembra 2026. u ovom chatu. Korisnik je tražio obnovu intervjua, galerija i starih vesti/događaja, španske verzije, uklanjanje srpskog i zatim: „skloni tih 86 ID Finder postova skroz sa Suza sajta i sacuvaj ih posebno za drugi projekat”. Na kraju je izričito zatražio ažuriranje skilla. Brojevi su datirani rezultati; pri novom radu proveri živo stanje.
+Confirmed November 27, 2026 in this chat. The user requested restored interviews, galleries and old news/events, Spanish versions, removal of Serbian, then “Remove those 86 ID Finder posts entirely from Suza's website and save them separately for another project”, followed by an explicit skill update. Counts are dated results; check live status for new work.
 
-## Pravila za nastavak
+## Continuation rules
 
-- ID Finder pripada drugom projektu. Ne vraćaj njegove objave na Suza sajt tokom buduće obnove arhive i ne uključuj ih u Suza EN/ES pokrivenost. Ova referenca pokriva granicu prema Suza sajtu, ne uređivački rad drugog projekta.
-- Razlikuj obrisanu objavu od postojeće objave bez kategorije, nepovezanog prevoda i zastarelog keša. U ovoj obnovi veliki deo „nestalog” sadržaja postojao je u WordPressu, ali nije bio vidljiv u javnim rubrikama. Ne pravi duplikat pre provere ID-ja, URL-a, statusa, kategorija i WPML veze.
-- Jednak broj kartica nije dokaz da postoji prevod. Španski Read je ranije prikazivao i engleski zamenski sadržaj. Proveri povezani, objavljeni ES post, stvarni naslov/tekst i javnu adresu. Za poređenje arhiva koristi skupove izvornih ID-jeva i kanonskih URL-ova, uz eksplicitna izuzeća za drugi projekat.
-- Broj svih WP postova nije broj Read članaka. Galerije i Diary imaju svoje prikaze; jedna objava može pripadati i Read-u i galeriji. Ne sabiraj rubrike kao da su disjunktne i ne obećavaj podudarnost svih WordPress tipova sadržaja na osnovu provere članaka.
-- Pri obnovi sačuvaj originalne datume, autore, EN adrese, odgovore sagovornika, trackliste, fotografije i kredite. Nedostajuću fotografiju ne zamenjuj izmišljenom. Posle promena kategorija ili jezičkih veza očisti relevantan keš i proveri obične anonimne javne URL-ove, ne samo prijavljeni prikaz ili adresu sa dodatim query parametrom.
-- Srpski je isključen kao aktivni jezik. To ne znači da su svi istorijski SR zapisi obrisani iz baze. Pre brisanja medijskih zapisa proveri zajedničke datoteke i reference u EN/ES sadržaju; oznaka jezika nije dokaz da je fotografija nekorišćena.
+- ID Finder belongs to another project. Do not restore its posts to Suza during future archive recovery or include them in Suza EN/ES coverage. This reference defines Suza's boundary, not the other project's editorial workflow.
+- Distinguish deleted posts, existing uncategorized posts, unlinked translations and stale cache. Much “missing” content existed in WordPress but was absent from public sections. Check ID, URL, status, categories and WPML links before creating duplicates.
+- Matching card counts do not prove translations. Spanish Read previously included English fallback content. Check linked published ES posts, actual title/body and public URL. Compare source-ID/canonical-URL sets with explicit exclusions for the other project.
+- All WP posts are not Read article counts. Galleries/Diary have separate views; a post may belong to Read and gallery. Do not sum overlapping sections or promise all-content-type parity from article checks.
+- Preserve original dates, authors, EN addresses, interviewee answers, tracklists, photographs and credits. Do not invent missing photos. After category/language changes, clear relevant cache and check ordinary anonymous public URLs, not only signed-in or query-parameter views.
+- Serbian is disabled as an active language, not necessarily deleted from the database. Before deleting media, check shared files and EN/ES references; a language label does not prove a photograph is unused.
 
-## Potvrđeno stanje posle izdvajanja
+## Confirmed status after separation
 
-| Obuhvat | EN | ES |
+| Scope | EN | ES |
 |---|---:|---:|
-| Objavljeni Suza postovi | 178 | 178 |
-| Članci u javnom Read katalogu | 141 | 141 |
-| Foto-albumi | 29 | 29 |
+| Published Suza posts | 178 | 178 |
+| Public Read catalog articles | 141 | 141 |
+| Photo albums | 29 | 29 |
 
-- Svih 56 intervjua iz dostavljenog spiska je prisutno i prevedeno. Prvih 16 obnovljeno je i urednički/SEO sređeno; dodatnih devet intervjua vraćeno je pravilnim kategorijama. Ne tvrdi da je u toj drugoj operaciji prepisan ceo tekst.
-- Naknadno dodato 38 stvarnih ES prevoda: jedan Burning Man stream, devet Progressive Diary stranica i 28 albuma. Ranije preveden 29. album dobio je i povezanu kategoriju Galería. Nijedan objavljeni ES post nije ostao bez kategorije ili u Sin categorizar.
-- Galerija prikazuje ukupno 1.247 fotografija. Dve fotografije iz Buba & Hobin Rude albuma, medijski ID-jevi 14104 i 14102, nedostajale su već u staroj arhivi. Ne prikazuj ih kao vraćene.
-- WPML aktivni jezici: English i Spanish. Dodatak „Srpski prevod na latinici” je deaktiviran. Javna `/sr/` ruta vraća 404. Istorijski SR zapisi su sačuvani: od 3.288 medijskih zapisa, 3.209 deli datoteke sa EN/ES medijima. Nije izvršeno masovno trajno brisanje SR podataka.
+- All 56 listed interviews exist and are translated. First 16 restored and editorially/SEO revised; another nine restored through correct categories. Do not claim the second operation rewrote complete texts.
+- Added 38 real ES translations: one Burning Man stream, nine Progressive Diary pages, 28 albums. The previously translated 29th album also received linked Galería category. No published ES post remained uncategorized or in Sin categorizar.
+- Gallery displays 1,247 photographs. Two Buba & Hobin Rude images, media IDs 14104/14102, were already missing in the old archive; do not call them restored.
+- Active WPML languages: English/Spanish. “Srpski prevod na latinici” (Serbian Latin translation) plugin deactivated. Public `/sr/` returns 404. Historical SR records retained: 3,209 of 3,288 media records share files with EN/ES media. No bulk permanent SR deletion occurred.
 
-### Šta znači „sve iz HTML-a”
+### Meaning of “everything from the HTML”
 
-Sačuvani `website-redesign-2026/dist/read-data.js` sadrži 133 članka. Svih 133 izvornih ID-jeva nalazi se u sadašnjem EN i ES Read katalogu. Širi stari izvoz `audit-2026-11-20/seo-restructure/live-posts-before.json` ima 262 zapisa, ali 260 različitih javnih adresa. Dva duplirana zapisa dele adresu sa aktivnim intervjuom:
+Saved `website-redesign-2026/dist/read-data.js` contains 133 articles. All 133 source IDs exist in current EN/ES Read. Broader old `audit-2026-11-20/seo-restructure/live-posts-before.json` export has 262 records but 260 distinct public addresses; two duplicates share active interview URLs:
 
-- Miloš Miladinović: stari duplikat 5331, aktivni EN 5329, ES 22188.
-- Navar: stari duplikat 8714, aktivni EN 8668, ES 22150.
+- Miloš Miladinović: old duplicate 5331, active EN 5329, ES 22188.
+- Navar: old duplicate 8714, active EN 8668, ES 22150.
 
-Od 260 starih različitih adresa, 174 pripadaju Suza sadržaju i imaju EN/ES verzije. Ostalih 86 pripada ID Finderu i sada su namerno uklonjene. Ne proglašavaj te uklonjene URL-ove novom greškom migracije. Četiri Suza posta dodata posle tog izvoza daju sadašnjih 178. Ova potvrda ne predstavlja zaseban audit svih proizvoda, stranica, podcast zapisa ili drugih WP tipova sadržaja.
+Of 260 old distinct URLs, 174 are Suza content with EN/ES versions. The other 86 are intentionally removed ID Finder posts, not new migration errors. Four Suza posts added after export produce current 178. This is not a separate audit of all products, pages, podcast records or other WP types.
 
-## Prikaz i provera novih prevoda
+## Display and verification of new translations
 
-- Postojeći dodatak Suza Photo Archive je ažuriran na 1.0.4. Izvor: `website-redesign-2026/wordpress/suza-gallery/`, uključujući `language-repair.php`. Pre sledećeg ažuriranja pročitaj aktuelni kod, ne vraćaj stari ZIP.
-- Španski adapter koristi `_suza_es_source` i `_suza_es_draft` (`article`, `album`, `video`) uz stvarnu WPML vezu. Sama oznaka jezika ranije nije bila dovoljna za novi izgled i kartice. Obična buduća WPML čuvanja albuma i Diary stranica sada registruju odgovarajući tip; Read članci imaju raniji adapter opisan u WordPress referenci.
-- Stare javne španske galerijske/video-rute `/es/galeria/.../` i `/es/ver/.../` ostaju kanonske. Normalni WPML linkovi novih albuma/video-prevoda preusmeravaju na njih. Prati stvarni javni redirect i canonical; ne nagađaj špansku adresu niti smatraj uredno preusmerenje nedostajućim prevodom.
-- Diary plejer učitava iframe tek posle klika na „Ver episodio”. Proveri `data-video`, originalni YouTube ID i otvaranje plejera; odsustvo iframe-a u početnom HTML-u nije dokaz da snimak nedostaje. Prevod stranice ne znači da snimak ima španske titlove.
-- Alat „Suza Translation Repair” je napravljen za konkretnu proverenu grupu od 38 prevoda, sa privatnim backupom i proverom nepromenjenih EN izvora. Nije opšti alat za ponovno masovno objavljivanje arhive niti potreban korak za svaki novi članak.
+- Existing Suza Photo Archive plugin updated to 1.0.4. Source: `website-redesign-2026/wordpress/suza-gallery/`, including `language-repair.php`. Read current code before updating; do not restore an old ZIP.
+- Spanish adapter uses `_suza_es_source` and `_suza_es_draft` (`article`, `album`, `video`) with actual WPML links. Language labels alone previously did not enable new layouts/cards. Normal future WPML album/Diary saves now register type; Read uses the earlier adapter in the WordPress reference.
+- Old public Spanish `/es/galeria/.../` and `/es/ver/.../` routes remain canonical. Normal WPML links for new album/video translations redirect there. Follow actual redirects/canonical; do not guess Spanish addresses or treat correct redirects as missing translations.
+- Diary loads an iframe only after “Ver episodio”. Check `data-video`, original YouTube ID and player opening; no initial iframe does not mean missing video. A page translation does not imply Spanish video subtitles.
+- “Suza Translation Repair” was built for the verified batch of 38 translations with private backup and unchanged-EN verification. It is not a general bulk archive republication tool or a required step for every new article.
 
-## ID Finder: izdvajanje je završeno
+## ID Finder: separation completed
 
-Svih 86 postova premešteno je u WordPress korpu; korpa nije ispražnjena. Provereno je svih 86 starih javnih adresa: 404/410. Nema ih u javnom REST katalogu ni u `post-sitemap.xml`. WP Rocket keš je očišćen. Pre toga su brojevi bili 264 EN / 178 ES, upravo zbog ovih 86 EN postova; posle izdvajanja su 178 / 178.
+All 86 posts moved to WordPress Trash; Trash was not emptied. All 86 old public URLs checked: 404/410. Absent from public REST catalog and `post-sitemap.xml`. WP Rocket cache cleared. Before separation: 264 EN / 178 ES because of these 86 EN posts; afterward 178 / 178.
 
-Zasebna arhiva sadrži 86 originalnih postova, 79 originalnih fotografija, WordPress WXR sa postovima i attachment zapisima, JSON, metapodatke, trackliste, datume, autore, tagove, SHA-256 manifest i lokalni HTML pregled. Fotografije na Suza serveru nisu brisane jer mogu biti zajedničke. Video/audio ostaju originalni spoljni linkovi; njihove datoteke nisu preuzimane. Nijedan drugi projekat nije kreiran niti je ova arhiva tamo objavljena.
+Separate archive contains 86 original posts, 79 original photos, WordPress WXR with posts/attachments, JSON, metadata, tracklists, dates, authors, tags, SHA-256 manifest and local HTML overview. Server photos were not deleted because they may be shared. Video/audio remain original external links; files were not downloaded. No other project was created or received this archive.
 
-## Dokazi i mesto nastavka
+## Evidence and continuation
 
-Putanje su relativne u odnosu na Suza projekat `{SUZA_PROJECT_ROOT}/`:
+Paths are relative to `{SUZA_PROJECT_ROOT}/`:
 
-- `output/site-archive-restored-2026-11-27/VRACENO.md` i `backup-comparison.json`: obnova kategorija i potvrda očuvanog sadržaja/identiteta.
-- `output/spanish-completion-2026-11-27/ZAVRSENO.md`, `FINAL-VERIFICATION.json`, `38-live-pages-verified.json`: španska dopuna i javne provere.
-- `output/html-completeness-2026-11-27/PROVERA.md` i `COMPARISON.json`: poređenje HTML-a, duplikata i tadašnjih brojeva. Ovaj izveštaj prethodi uklanjanju ID Findera.
-- `output/ID-Finder-Archive-86-posts-2026-11-27.zip`: završna zasebna arhiva za drugi projekat, ZIP proveren.
-- `output/id-finder-separated-2026-11-27/`: raspakovana arhiva; `REMOVAL-VERIFIED.json` i `public-86-url-checks.json` potvrđuju uklanjanje. Ovo je završno stanje posle prethodnih audita.
+- `output/site-archive-restored-2026-11-27/VRACENO.md` and `backup-comparison.json`: category restoration/content and identity preservation.
+- `output/spanish-completion-2026-11-27/ZAVRSENO.md`, `FINAL-VERIFICATION.json`, `38-live-pages-verified.json`: Spanish additions/public checks.
+- `output/html-completeness-2026-11-27/PROVERA.md` and `COMPARISON.json`: HTML/duplicate/count comparison before ID Finder removal.
+- `output/ID-Finder-Archive-86-posts-2026-11-27.zip`: final separate archive, ZIP checked.
+- `output/id-finder-separated-2026-11-27/`: extracted archive; `REMOVAL-VERIFIED.json` and `public-86-url-checks.json` confirm removal and supersede earlier audits' status.

@@ -1,85 +1,85 @@
-# Suza Records: postupak novog izdanja
+# Suza Records: new-release procedure
 
-Sačuvano 24. novembra 2026. Izvor: korisnik je nakon pregleda postupka zatražio „sačuvaj ovaj postupak u Suza skill, a ono što još nismo definisali ostavi jasno označeno kao otvoreno” i ponovio: **„Prodaja prvo ide preko Protona, Bandcamp naknadno.”**
+Saved November 24, 2026. Source: after reviewing the procedure, the user requested “Save this procedure in the Suza skill, and clearly mark what we have not yet defined as open”, repeating: **“Sales go through Proton first, Bandcamp later.”**
 
-Ovo je potvrđen okvir rada, ne tvrdnja da su sve faze tehnički naučene ili već izvršene za konkretno izdanje. Otvorene stavke ispod nisu usvojeni rokovi, zaduženja ili pravila. Njihovo postojanje ne blokira nezavisne pripremne korake. Čuvanje postupka nije nalog za novu kampanju, javni upis, slanje ili periodično ažuriranje; primeni konkretno ovlašćenje i aktuelna operatorova pravila.
+This is a confirmed workflow framework, not a claim that all phases have been technically learned or executed for a specific release. Open items below are not adopted deadlines, responsibilities or rules. They do not block independent preparation. Saving the procedure does not authorize a new campaign, public write, sending or recurring update; apply specific authorization and current operator rules.
 
-## Redosled i dosije izdanja
+## Sequence and release record
 
-Osnovni tok: priprema → mastering i artwork → Proton distribucija i početak prodaje → promocija i praćenje → naknadno Bandcamp → prodaja i finansije. Privatni promo i javne najave mogu prethoditi početku prodaje kada su materijali spremni i termini potvrđeni; ova mapa ne propisuje nepostojeće rokove.
+Basic flow: preparation → mastering and artwork → Proton distribution and sales launch → promotion and monitoring → Bandcamp later → sales and finances. Private promotion and public announcements may precede sales when materials are ready and dates confirmed; this map does not impose nonexistent deadlines.
 
-Za konkretno izdanje poveži katalog, artista, tačan naslov, tracklistu sa redosledom/verzijama/gostima/remikserima, potvrđene datume, Drive folder, proveren bio i zvanične profile. Uz svaku fazu vodi stvarni status, izvor ili dokaz, nedostatke i sledeći korak. Planirano, pripremljeno, odobreno, poslato i javno dostupno nisu isti statusi.
+For each release, connect catalog number, artist, exact title, tracklist with order/versions/guests/remixers, confirmed dates, Drive folder, verified bio and official profiles. Track actual status, source/evidence, gaps and next step per phase. Planned, prepared, approved, sent and publicly available are distinct.
 
-Sačuvaj postojeću organizaciju Audio/Graphics/Reels foldera. Naš sadržaj, verzije i izvoze izdvoji u namenski Promo Content podfolder prema [Drive pravilu](radni-formati.md#google-drive-isporuka). Ne nameći novi sistem evidencije ili novu kopiju postojeće tabele bez potrebe konkretnog zadatka.
+Preserve the existing Audio/Graphics/Reels folder organization. Put our content, versions and exports in a dedicated Promo Content subfolder under the [Drive rule](radni-formati.md#google-drive-delivery). Do not impose a new tracking system or duplicate spreadsheet without a task-specific need.
 
-## 1. Audio i mastering
+## 1. Audio and mastering
 
-Prikupi dogovorene verzije i uskladi nazive sa tracklistom. Za Henri Hurtig / Cid Inc mastering primeni [sačuvani način prepiske](suza-records.md): katalog, privatni SoundCloud link, potpis Luka i stvarni rok; ako rok nije zadat, pitaj kada može da uklopi. Priprema mejla nije dokaz slanja.
+Collect agreed versions and match names to the tracklist. For Henri Hurtig / Cid Inc mastering, follow the [saved correspondence approach](suza-records.md): catalog number, private SoundCloud link, Luka signature and actual deadline; if none is given, ask when he can fit it in. Preparing an email does not prove sending.
 
-Finalne mastere čuvaj na Drive-u, jasno odvojene od premastera i preview fajlova. Ne označavaj mastering završenim ili odobrenim samo na osnovu poslatog zahteva.
+Keep final masters on Drive, clearly separate from premasters and previews. A sent request does not establish completed or approved mastering.
 
-**OTVORENO:** tehničke specifikacije, postupak prijema/provere i odobravanja mastera, osoba koja konačno odobrava zvuk.
+**OPEN:** technical specifications, receipt/checking and approval procedure, and final sound approver.
 
-## 2. Metapodaci i artwork
+## 2. Metadata and artwork
 
-Uskladi artist imena, naslov, katalog, nazive/verzije/redosled traka, goste, autore, remiksere i potvrđene kredite. Poveži UPC i ISRC kada budu dodeljeni, sa tačnom verzijom trake. Zabeleži potvrđene datume, preorder i eventualnu ekskluzivu.
+Reconcile artist names, title, catalog number, track names/versions/order, guests, writers, remixers and confirmed credits. Link assigned UPC and ISRC codes to the exact track version. Record confirmed dates, preorder and any exclusivity.
 
-Proveri sadržaj i stvarne dimenzije originalnog omota i traženih adaptacija. Neslaganja između tabele, artworka i Protona razreši uz potvrđene izvore i sačuvaj belešku; ne prenosi ih neopaženo niti samostalno prepravljaj sve izvore. Poznati primeri i izuzeci su u [Bandcamp referenci](records-bandcamp.md).
+Check original artwork contents and actual dimensions and requested adaptations. Resolve discrepancies between spreadsheet, artwork and Proton using confirmed sources and keep a note; do not propagate them unnoticed or independently rewrite every source. Known examples/exceptions are in the [Bandcamp reference](records-bandcamp.md).
 
-**OTVORENO:** način dokumentovanja odobrenja prava, autorskih/remix dogovora i udela, odgovorne osobe i mesto čuvanja potvrđene dokumentacije. Ne izmišljaj prava, procente ili ugovorne uslove.
+**OPEN:** how rights approvals, author/remix agreements and shares are documented, responsible people and location of confirmed documentation. Do not invent rights, percentages or contract terms.
 
-## 3. Proton distribucija i početak prodaje
+## 3. Proton distribution and sales launch
 
-**Prodaja prvo ide preko Protona, odnosno njegove distribucije; Bandcamp postavljamo naknadno.** Proton nije zamena za direktan prodajni link konkretne prodavnice.
+**Sales go through Proton distribution first; Bandcamp is added later.** Proton does not replace a store's direct sales link.
 
-Pripremi finalni audio, artwork i kompletne potvrđene metapodatke. Nakon autorizovanog unosa proveri prihvaćeno izdanje, stvarne datume, dodeljene kodove i prodajne linkove. Za javni copy razlikuj najavljen preorder, aktivan preorder i dostupnu kupovinu. Beatport CTA i format po kanalu prati prema [Records pravilima](suza-records.md#najave-izdanja).
+Prepare final audio, artwork and complete confirmed metadata. After authorized entry, verify acceptance, actual dates, assigned codes and store links. Distinguish announced preorder, active preorder and available purchase in public copy. Follow [Records rules](suza-records.md#release-announcements) for Beatport CTA and channel format.
 
-Studio default od 14 dana za preorder služi pripremi; stvarni SoundSystem/Beatport datum i dostupnost imaju prednost. Ne tvrdi da je distribucija završena bez potvrde.
+Studio's 14-day preorder default aids preparation; actual SoundSystem/Beatport dates and availability take precedence. Do not claim completed distribution without confirmation.
 
-**OTVORENO:** dokumentovan tehnički postupak Proton unosa, obavezna polja/specifikacije, rokovi predaje, izbor prodavnica i način potvrđivanja uslova i trajanja ekskluzive. Ovaj okvir nije dokaz da je sam Proton upload već naučen.
+**OPEN:** documented technical Proton entry procedure, required fields/specifications, delivery deadlines, store selection, and confirmation of exclusivity terms and duration. This framework does not prove the Proton upload process has been learned.
 
-## 4. Privatni promo
+## 4. Private promotion
 
-Kada su materijali spremni, proveri privatnu SoundCloud playlistu, redosled i mogućnost preuzimanja. Popuni [odobreni HTML template](records-promo-email-template.md) novim podacima, originalnim artworkom, kratkim biografskim uvodom i tačnom tracklistom.
+When materials are ready, verify the private SoundCloud playlist, order and downloads. Fill the [approved HTML template](records-promo-email-template.md) with new data, original artwork, short biographical introduction and exact tracklist.
 
-Koristi aktuelnu Promo List, proverenu personalizaciju i deduplikaciju adresa. Pošiljalac, test, zaseban mejl za svakog primaoca, odobrenje kampanje, Sent provera i evidencija slanja određeni su u [promo email pravilima](suza-records.md#promo-email). Privatni link/token ostaje van javnog sadržaja.
+Use the current Promo List, verified personalization and deduplicated addresses. Sender, tests, individual emails, campaign approval, Sent checks and logging follow the [promo email rules](suza-records.md#promo-email). Keep private links/tokens out of public content.
 
-**Potvrđen termin pripreme promoa:** odmah čim stignu finalni masteri pripremi privatnu SoundCloud playlistu/share link i paket za postojeće mailing liste, pre release-a. Ovo je preneti korisnikov dogovor iz razgovora „Organizacija Suza sistema”, unet ovde 28. novembra 2026; nije tvrdnja da je taj razgovor ponovo otvoren. Samo slanje prati konkretno ovlašćenje kampanje.
+**Confirmed preparation timing:** as soon as final masters arrive, prepare the private SoundCloud playlist/share link and package for existing mailing lists, before release. This relays the user's agreement from “Organizing the Suza system”, recorded here November 28, 2026; it does not claim that conversation was reopened. Sending follows specific campaign authorization.
 
-**OTVORENO:** eventualni follow-up i operativni postupak dodavanja zainteresovanih kontakata na Proton promo listu. Poziv u mejlu sam ne dodaje kontakt na Proton.
+**OPEN:** possible follow-up and the operational process for adding interested contacts to Proton's promo list. An email invitation does not itself add a contact.
 
-## 5. Javna promocija
+## 5. Public promotion
 
-Pripremi glavnu najavu sa kratkim proverenim artist uvodom, zaseban Reel caption za svaku traku i tražene platformske opise/vizuale. Beatport poziv uskladi sa stvarnim statusom i dostupnim putem kupovine. Prati [Records sadržaj i ton](suza-records.md).
+Prepare the main announcement with a short verified artist introduction, a separate Reel caption per track and requested platform descriptions/visuals. Match the Beatport CTA to actual status and purchase route. Follow [Records content and voice](suza-records.md).
 
-Canva karusel, website članak i feedback grafike nisu automatski deo svakog Records paketa. Dodaj ih prema konkretnom zahtevu; kada je izričito zatraženo „završi content”, primeni taj zasebno definisan obuhvat iz glavnog skilla.
+A Canva carousel, website article and feedback graphics are not automatic parts of every Records package. Add them when requested; an explicit “complete the content” invokes the main skill's separately defined scope.
 
-**OTVORENO:** minimalni obavezni paket, raspored objava i zaduženja tima za svako izdanje. Ne izvodi fiksan kalendar iz prethodnog release primera.
+**OPEN:** minimum required package, publication schedule and team responsibilities per release. Do not derive a fixed calendar from an earlier example.
 
-## 6. Feedback i provera izlaska
+## 6. Feedback and release verification
 
-Prikupi pune mejl odgovore i Feedback konkretnog Proton izdanja prema [postupku za feedback](records-promo-feedback.md). Čuvaj citat, ocenu, artista, traku i izvor. Razlikuj podršku, ocenu, zahvalnicu i obećanje budućeg slušanja; deduplikuj osobe preko izvora. Grafike su zaseban format na zahtev.
+Collect full email replies and the specific Proton release's Feedback under the [feedback procedure](records-promo-feedback.md). Keep quote, rating, artist, track and source. Distinguish support, ratings, thanks and promises to listen; deduplicate people across sources. Graphics are a separate requested format.
 
-Na dan izlaska proveri javnu prodajnu stranicu, naslov, omot, tracklistu i dostupnost kupovine pre potvrđenog „out now” copy-ja.
+On release day, check the public store page, title, artwork, tracklist and purchasing before confirmed “out now” copy.
 
-**OTVORENO:** termini ponovnog prikupljanja feedbacka i kriterijum za dodatnu promo objavu.
+**OPEN:** feedback refresh times and criteria for an additional promotional post.
 
-## 7. Bandcamp naknadno
+## 7. Bandcamp later
 
-Ovo je naknadna faza nakon početka prodaje kroz Proton. Ako postoji Beatport ekskluziva, potvrdi njen istek pre postavljanja; trajanje se ne pretpostavlja. Sačuvaj i konkretna release izuzeća iz [Bandcamp reference](records-bandcamp.md), uključujući zabranu drafta za SUZA039 dok ne postoji novi odgovarajući nalog i provera.
+This phase follows the Proton sales launch. Verify any Beatport exclusivity expiry before posting; do not assume duration. Preserve release-specific exceptions in the [Bandcamp reference](records-bandcamp.md), including no SUZA039 draft without a new appropriate instruction and verification.
 
-Koristi Drive lossless mastere i originalni omot. Popuni release i track info, About, credits, tagove, katalog, UPC/ISRC, originalni release datum i dogovorene cene. Posle autorizovane objave proveri javni URL, naslov, tracklistu, datum, cene i vidljivost u katalogu. Detaljan način rada i važeće cene ostaju u Bandcamp referenci.
+Use Drive lossless masters and original artwork. Complete release and track info, About, credits, tags, catalog number, UPC/ISRC, original release date and agreed prices. After authorized publication, verify public URL, title, tracklist, date, prices and catalog visibility. Detailed workflow and current prices remain in the Bandcamp reference.
 
-**OTVORENO:** tačan razmak do Bandcampa kada ekskluzive nema i da li naknadno Bandcamp postavljanje dobija posebnu promo objavu. Ne zakazuj ga samostalno.
+**OPEN:** exact delay before Bandcamp without exclusivity, and whether later Bandcamp publication gets separate promotion. Do not schedule it yourself.
 
-## 8. Prodaja i finansije
+## 8. Sales and finances
 
-Koristi postojeću kanonsku tabelu i [postupak prodaje i finansija](records-prodaja-i-finansije.md). Sales prati Proton prodaju i streamove, Bandcamp prodaju preračunatu u trake i zamrznutu Label Engine istoriju. Finances prati tantijeme, plaćeno/neisplaćeno, Bandcamp prihod/naknade i sačuvane troškove.
+Use the existing canonical spreadsheet and [sales/finance procedure](records-prodaja-i-finansije.md). Sales tracks Proton sales/streams, Bandcamp sales converted to tracks and frozen Label Engine history. Finances tracks royalties, paid/unpaid amounts, Bandcamp revenue/fees and recorded costs.
 
-Ne sabiraj valute, ne dupliraj stare i nove all-time zbirove i ne izjednačavaj obračunati prihod sa prilivom na račun. Label Engine se rutinski ne proverava ponovo.
+Do not add currencies together, duplicate old and new all-time totals, or equate accrued revenue with money received. Do not routinely recheck Label Engine.
 
-**OTVORENO:** ritam ažuriranja, obračun potvrđenih udela i isplata artistima, raspodela troškova i obuhvat finansijskog rezultata pojedinačnog izdanja. Ne računaj profit ili obaveze iz nepoznatih dogovora.
+**OPEN:** update cadence, calculations of confirmed shares and artist payments, cost allocation and scope of individual release results. Do not calculate profit or liabilities from unknown agreements.
 
-## Prioriteti za dopunu postupka
+## Priorities for completing the procedure
 
-Prvo dokumentovati Proton unos i rokove; zatim odobravanje mastera, prava i udele; raspored promocije i zaduženja; termin naknadnog Bandcampa; obračun i isplate artistima. Ovo su otvoreni poslovi za učenje, ne nalog da ih sada izvršimo ili samostalno definišemo. Kada korisnik potvrdi odluku, zameni odgovarajuću otvorenu stavku uz datum i izvor i poveži detaljan postupak bez dupliranja pravila.
+First document Proton entry and deadlines; then master approval, rights/shares, promotion schedule and responsibilities, later Bandcamp timing, and artist accounting/payments. These are open learning tasks, not instructions to execute or define them now. When the user confirms a decision, replace the corresponding open item with date/source and link the detailed procedure without duplicating rules.
