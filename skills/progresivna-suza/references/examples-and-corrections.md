@@ -56,7 +56,7 @@ Episode number, artists, album, date/platforms belong to PT282, not future episo
 
 Earlier Sound Fusion & E.F.G., Sound Passage EP example included announcement, Hobin Rude remix, concrete Hernán Cattáneo support details and release. Use such details only with evidence for that release. “Highly anticipated”, “outstanding”, “stunning” and “A powerful progressive journey is on its way” are not durable guidance: later Yuco instructions request less hype.
 
-Later Beatport review shows Sonic Passage. “Sound Passage” preserves the conversational example's origin, not confirmed release metadata. Discrepancy/primary link: [channels and external sources](kanali-i-spoljni-izvori.md).
+Later Beatport review shows Sonic Passage. “Sound Passage” preserves the conversational example's origin, not confirmed release metadata. Discrepancy/primary link: [channels and external sources](channels-and-external-sources.md).
 
 Warm opening from the user's Yuco brief:
 
@@ -72,7 +72,7 @@ For a special Tales name, the user wanted something like “Selected” after re
 
 ## Announcement saved at the user's request: SUZA039
 
-Saved November 12, 2026. User requested dates, then “Write something about Audiologs” and the full announcement, followed by saving everything learned in Suza's skill. This supports keeping accepted copy, not claiming publication. Facts/sources/dates/check limits: [SUZA039 brief](aktuelni-briefovi.md#suza039-audiologs---the-sun--the-moon).
+Saved November 12, 2026. User requested dates, then “Write something about Audiologs” and the full announcement, followed by saving everything learned in Suza's skill. This supports keeping accepted copy, not claiming publication. Facts/sources/dates/check limits: [SUZA039 brief](dated-briefs.md#suza039-audiologs---the-sun--the-moon).
 
 Example shows warm welcome, brief verified artist introduction, EP roles, separate preorder/release dates, catalog number, exact tracklist/footer. “Artist bio” is a response source, not an order link. No Beatport URL was available here; apply the [sales-link rule](suza-records.md#release-announcements) for active sales posts. No fixed length/phrasing requirement for future announcements.
 
@@ -100,7 +100,7 @@ Example shows warm welcome, brief verified artist introduction, EP roles, separa
 
 ## Approved promo email: SUZA039
 
-Saved November 11, 2026 from this individual-promo-email conversation. User checked first test, removed feedback sentence, added “upcoming release”, chose “LISTEN & DOWNLOAD HERE”, requested second test, reviewed updated list and said “Send”. Sent 112 individual messages; detailed [SUZA039 record](istorija-i-stanje.md#suza039-promo-sending). Approved/sent example, not public publication.
+Saved November 11, 2026 from this individual-promo-email conversation. User checked first test, removed feedback sentence, added “upcoming release”, chose “LISTEN & DOWNLOAD HERE”, requested second test, reviewed updated list and said “Send”. Sent 112 individual messages; detailed [SUZA039 record](history-and-status.md#suza039-promo-sending). Approved/sent example, not public publication.
 
 Private URL replaced here with a descriptive placeholder. Actual link/individual Gmail IDs remain in the campaign record. Artist/title/catalog/status/tracklist belong to SUZA039 and change per release.
 
@@ -173,7 +173,7 @@ SoundCloud guest:
 >
 > D-Nox joins us for the opening edition of Progressive Tales Season 9 with an extended guest mix.
 
-Full descriptions then contain corresponding artist profiles, tracklists and one footer. Historical footer included “Support the show”, `https://paypal.me/progresivnasuza`; recorded as part of that accepted example without rechecking or requiring it everywhere. Preserve current [footer labels](radni-formati.md#footer). Assistant summary said “Original Mix where missing”, but no direct instruction to invent versions was seen; [exact-credit rules](progressive-tales.md#tracklist) remain.
+Full descriptions then contain corresponding artist profiles, tracklists and one footer. Historical footer included “Support the show”, `https://paypal.me/progresivnasuza`; recorded as part of that accepted example without rechecking or requiring it everywhere. Preserve current [footer labels](working-formats.md#footer). Assistant summary said “Original Mix where missing”, but no direct instruction to invent versions was seen; [exact-credit rules](progressive-tales.md#tracklist) remain.
 
 ## Differences visible in the published sample
 
@@ -183,7 +183,7 @@ These are sample-derived conclusions, not instructions for identical posts. The 
 
 ## NEWS/release carousel caption: Dave Seaman
 
-Saved November 13, 2026. For Mirrorball Sleaze, user requested more-content-on-website information, then complete caption, then immediately asked to update the skill. This supports keeping an accepted future example, not claiming Instagram publication/new cover-title selection. [Application rules](urednicki-canva-karuseli.md#newsrelease-carousel-caption).
+Saved November 13, 2026. For Mirrorball Sleaze, user requested more-content-on-website information, then complete caption, then immediately asked to update the skill. This supports keeping an accepted future example, not claiming Instagram publication/new cover-title selection. [Application rules](editorial-canva-carousels.md#newsrelease-carousel-caption).
 
 > Dave Seaman’s debut artist album, Mirrorball Sleaze, is out on Selador.
 >

@@ -15,7 +15,7 @@ description: Apply the shared Suza voice, identity and working rules; connect Re
 - Generate only the requested material. For a short revision, return finished text without a long explanation; for requests meaning more, shorter or remove, change the requested part.
 - Do not invent links, quotes, mix versions, agreements or times. Verify dates, availability and operational status when the task depends on them. Put missing information in a working note.
 - Always credit the photographer in the visible caption when the name is known from the filename, metadata, press materials, source website or another reliable source. Preserve that information before renaming files; do not leave the credit only in alt text or internal notes, or guess from an unclear label. In English, use “Photo: First Last.” Direct user instruction, November 12, 2026.
-- When preparing carousels and other visual Suza posts, supplement supplied material with online research and HQ photographs or a faithful upscale that does not change the content. Follow the [research and quality rules](references/vizuelni-identitet-i-video.md#additional-research-and-hq-photographs).
+- When preparing carousels and other visual Suza posts, supplement supplied material with online research and HQ photographs or a faithful upscale that does not change the content. Follow the [research and quality rules](references/visual-identity-and-video.md#additional-research-and-hq-photographs).
 - Distinguish a Suza event, reporting, video collaboration, podcast appearance and label release. Public Suza content and the internal Suza Studio serve different purposes.
 - **“Complete the content” (“završi content”) means the full Suza package:** editable Canva design with caption and export package, a complete WordPress article with SEO fields, tags, photographs, credits and featured image, then **after the article is published**, share its public URL with short English copy on the [Suza Facebook Page](https://www.facebook.com/progsuza) and immediately in the [Suza group](https://www.facebook.com/groups/progresivnasuza/). Do not stop at Canva or wait for a separate reminder about the article/Facebook. This request covers the Facebook Page and group for that specific topic; do not request separate approval for them once the article is published. Follow the current agreement for website publication status; do not turn a draft, review or announced manual edits into publication yourself. Direct user instruction, November 16, 2026. For production, load editorial Canva carousels, WordPress/SEO and Facebook references from the relevant specialist skills.
 - Preparing a draft independently does not authorize sending or publishing it. Respect specific authorization and the scope of “complete the content” above; Instagram publication, paid promotion and other channels require an appropriate instruction.
@@ -24,7 +24,7 @@ If opened through a symbolic link (for example, the global Codex folder), resolv
 
 ## Choose a domain
 
-Load [context](references/kontekst.md) and, for writing, [voice and examples](references/ton-i-primeri.md). Load only the relevant specialist skill; do not open every domain for a simple task.
+Load [context](references/context.md) and, for writing, [voice and examples](references/writing-voice.md). Load only the relevant specialist skill; do not open every domain for a simple task.
 
 | Domain | Skill |
 | --- | --- |
@@ -35,7 +35,7 @@ Load [context](references/kontekst.md) and, for writing, [voice and examples](re
 | Suza Events | [suza-events](../suza-events/SKILL.md) |
 | Suza Web & Studio | [suza-web-studio](../suza-web-studio/SKILL.md) |
 
-Apply the [shared workflow](references/nacin-rada.md) to intake, transitions between domains, statuses and final delivery.
+Apply the [shared workflow](references/shared-workflow.md) to intake, transitions between domains, statuses and final delivery.
 
 ## Connect the complete content package
 
@@ -45,10 +45,10 @@ For “complete the content”, connect suza-editorial for the EN/ES article and
 
 Shared references and assets remain in this folder. Event procedures and 2022/2023 sources belong to [suza-events](../suza-events/SKILL.md), with event and label finances kept separate. Specialist skills read them through relative paths; do not copy shared rules.
 
-- [Examples and corrections](references/primeri-i-korekcije.md): load only the relevant format.
-- [Dated briefs](references/aktuelni-briefovi.md): episodes, events and times.
-- [History and status](references/istorija-i-stanje.md): resume specific work, then check the current project record.
-- [Detailed reference map](references/mapa-referenci.md): precise legacy cases and saved sections.
+- [Examples and corrections](references/examples-and-corrections.md): load only the relevant format.
+- [Dated briefs](references/dated-briefs.md): episodes, events and times.
+- [History and status](references/history-and-status.md): resume specific work, then check the current project record.
+- [Detailed reference map](references/reference-map.md): precise legacy cases and saved sections.
 
 - [Package quality and private records](references/package-quality.md): public/private separation, workflow maturity and regression checks.
 

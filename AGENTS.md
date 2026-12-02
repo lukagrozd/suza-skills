@@ -14,4 +14,4 @@ Load the shared foundation and only the relevant domain. Shared references and a
 
 For private source aliases, current project records, workflow maturity and pre-publication checks, follow `skills/progresivna-suza/references/package-quality.md`. Public brief/history indexes are not live operational records.
 
-For completed skill-package changes, follow the standing GitHub publication instruction in [the shared workflow](skills/progresivna-suza/references/nacin-rada.md#publish-the-latest-skill-version).
+For completed skill-package changes, follow the standing GitHub publication instruction in [the shared workflow](skills/progresivna-suza/references/shared-workflow.md#publish-the-latest-skill-version).

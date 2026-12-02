@@ -7,7 +7,7 @@ description: Research Suza news, events, DJ/audio technology and sets; prepare i
 
 ## Shared foundation
 
-Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/shared-workflow.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 
@@ -24,8 +24,8 @@ For an article, deliver EN/ES text and the appropriate SEO fields, media and cre
 ## Select references for the task
 
 - [Sources, daily selection, rewriting, EN/ES, SEO and WordPress](../progresivna-suza/references/wordpress-seo.md).
-- [Interview format, supporting audio/video and Rewrite Desk](../progresivna-suza/references/intervjui-i-rewrite.md).
-- [Calendar events, Recommended sets, priorities and records](../progresivna-suza/references/calendar-i-recommended.md).
-- [Historical publication sample and public sections](../progresivna-suza/references/sajt-i-instagram.md).
+- [Interview format, supporting audio/video and Rewrite Desk](../progresivna-suza/references/interviews-and-rewrite.md).
+- [Calendar events, Recommended sets, priorities and records](../progresivna-suza/references/calendar-and-recommended.md).
+- [Historical publication sample and public sections](../progresivna-suza/references/website-and-instagram.md).
 
-To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.
+To resume previous work, use [history and status](../progresivna-suza/references/history-and-status.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

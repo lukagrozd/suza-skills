@@ -2,7 +2,7 @@
 
 Project records named here are not in the skills package. Find them in the available Suza project/connected Drive; otherwise use only the dated summary, without claiming to rereview evidence.
 
-Saved November 12, 2026 from other Suza chats. These are specific user decisions/dated production tests, not a complete brand book. [Sources and review scope](istorija-i-stanje.md#other-chat-review-november-12-2026).
+Saved November 12, 2026 from other Suza chats. These are specific user decisions/dated production tests, not a complete brand book. [Sources and review scope](history-and-status.md#other-chat-review-november-12-2026).
 
 ## Additional research and HQ photographs
 
@@ -26,7 +26,7 @@ Source: user relayed feedback November 18, 2026 on recent LEGO, Quattro/GU carou
 
 ## Instagram DJ set video carousels
 
-For new YouTube DJ sets/Canva templates, use the [dedicated production reference](video-karuseli-setova.md), with its own cover, description, original-logo/visual-footer rules.
+For new YouTube DJ sets/Canva templates, use the [dedicated production reference](dj-set-video-carousels.md), with its own cover, description, original-logo/visual-footer rules.
 
 ## Mixed Instagram carousel: Reel, text and photographs
 
@@ -37,7 +37,7 @@ User's November 12 direction: existing Reel as first slide, then additional text
 - Match new slides to the material's identity. Use a graphic overview to agree layout before final production; existing Reel is input.
 - LEGO/Daft Punk corrections November 12: **center headings/subheadings, remove slide numbering, add more textual context**. Latest choice after earlier clean-text requests favors **full-slide photos when composition provides room/readable text**. Clean text surfaces remain an option when useful; do not automatically make every slide a photo plus separate text panel. Applies to this mixed format, not DJ-set/all Suza formats.
 - Two-line titles use **tighter leading**, matching **BALANCE 2027** (`DAHUpVCo3_Q`). Retain centered Telegraf bold/regular hierarchy. Match visible spacing; local CSS values are not confirmed native Canva measurements. Tight leading applies to titles, not paragraphs.
-- Graphic slides use **original Suza logo**, sharp readable footer and outlined **SWIPE**. Logo top left, NEWS top right; final slide may ask a question/use COMMENT per brief. Do not redraw the drop. **November 13 NEWS/graphic correction favors smaller `#progresivnasuza` over website**, with photo credit in caption. Details, Canva workflow/manual edits: [editorial carousels](urednicki-canva-karuseli.md). Older LEGO below retains historical website footer; this does not change the separately approved DJ-set footer. Adapt positioning without copying DJ-clip coordinates automatically.
+- Graphic slides use **original Suza logo**, sharp readable footer and outlined **SWIPE**. Logo top left, NEWS top right; final slide may ask a question/use COMMENT per brief. Do not redraw the drop. **November 13 NEWS/graphic correction favors smaller `#progresivnasuza` over website**, with photo credit in caption. Details, Canva workflow/manual edits: [editorial carousels](editorial-canva-carousels.md). Older LEGO below retains historical website footer; this does not change the separately approved DJ-set footer. Adapt positioning without copying DJ-clip coordinates automatically.
 - Actual Canva references reviewed: **BALANCE 2027** (`DAHUpVCo3_Q`), **Northern Exposure** (`DAHQIgpFcXM`), **Henry Saiz 20 years** (`DAHLaJyN4e0`), **Parra For Cuva - Nacar** (`DAHJ7IraLqU`). Adapt layout to topic/latest corrections. Current test/status: `mixed-carousel-dexnroxewfw/state.json`; observations: `mixed-carousel-dexnroxewfw/canva-references/style-notes.md` in the working project.
 - Set slide count, aspect, duration/layout per task. DJ-set 20-second, 4:5 and ten-slide-single-set rules do not automatically transfer.
 

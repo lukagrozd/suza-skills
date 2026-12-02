@@ -45,7 +45,7 @@ Working package: `output/suza-cinema-2026-11-16/` in the Suza project. `source-i
 - Moby uses distributor stills, poster/original 1080p trailer, no generated faces/archive. Preserve known film/distributor credits in captions; cinematographer credit does not automatically identify every archive photographer.
 - HTML ZIP import rejected packages over 10 MB in this session. Include only used assets; retain HQ originals and size production JPEGs for actual frames. Check native Telegraf/bold after import, not only local render.
 
-For editability, precommit previews, photo credits/exports, use [editorial Canva reference](urednicki-canva-karuseli.md), without adding publication permissions.
+For editability, precommit previews, photo credits/exports, use [editorial Canva reference](editorial-canva-carousels.md), without adding publication permissions.
 
 ## Last native review, November 16, 2026
 

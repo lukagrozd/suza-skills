@@ -8,7 +8,7 @@ Use the supplied brief, current project record and available connected sources f
 
 If something is missing, complete independent preparation steps. Ask only for information or a decision that actually blocks the next step. Open business decisions in references are neither a reason to stop the entire task nor permission to invent answers. Placeholders belong in drafts and must not remain in final public content.
 
-For short corrections, return only the requested finished text; do not impose a full record or package. For larger work, use the existing dedicated record and [Drive rule](radni-formati.md#google-drive-delivery), without duplicating the source spreadsheet.
+For short corrections, return only the requested finished text; do not impose a full record or package. For larger work, use the existing dedicated record and [Drive rule](working-formats.md#google-drive-delivery), without duplicating the source spreadsheet.
 
 ## Connecting domains
 
@@ -31,6 +31,8 @@ For complex packages, track each channel and EN/ES version separately; one compl
 A skill does not transfer accounts, access or sign-in between users or sessions. Use available tools and existing authorization; do not require unnecessary new approval, but do not treat preparation as sending permission.
 
 ## Maintenance
+
+Write reusable package instructions, reference prose, headings and reference filenames in English. Preserve brand/person/event names and exact source tab or field identifiers as literals, with an English explanation where needed. The language used with the operator or in a public deliverable follows the shared foundation.
 
 Change voice and identity in shared references. Change a specific procedure in its domain reference. Keep specific status and evidence in the project record; label approved examples with their actual status and date. Preserve the decision source and replace superseded rules instead of adding contradictory duplicates.
 

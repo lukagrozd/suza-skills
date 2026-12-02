@@ -7,7 +7,7 @@ description: Plan Suza events, Avanturija and Turija, including tasks, booking, 
 
 ## Shared foundation
 
-Load the [shared Suza rules](../progresivna-suza/SKILL.md), [context](../progresivna-suza/references/kontekst.md) and [workflow](../progresivna-suza/references/nacin-rada.md); for writing, also load [voice](../progresivna-suza/references/ton-i-primeri.md). Do not add the Tales footer to events. Resolve relative paths from the file's real directory (realpath). Do not loop between the router and this skill.
+Load the [shared Suza rules](../progresivna-suza/SKILL.md), [context](../progresivna-suza/references/context.md) and [workflow](../progresivna-suza/references/shared-workflow.md); for writing, also load [voice](../progresivna-suza/references/writing-voice.md). Do not add the Tales footer to events. Resolve relative paths from the file's real directory (realpath). Do not loop between the router and this skill.
 
 ## Inputs and sources
 

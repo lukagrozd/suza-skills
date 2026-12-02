@@ -25,9 +25,11 @@ cd suza-skills
 
 Open the downloaded folder as a project in Codex. [AGENTS.md](AGENTS.md) points to the local skills and their shared rules. This setup does not require copying individual skills into a global skills folder.
 
+Package instructions, reference prose and reference filenames are in English. Exact external tab names, original titles and historical source paths remain unchanged where needed for reliable lookup; English explanations accompany source labels.
+
 Keep the entire package together: specialist skills use relative links to the shared foundation. To request a skill explicitly, provide its path, such as `skills/suza-events/SKILL.md`.
 
-Load the shared foundation and the relevant specialist, then only the references needed for the task. Already loaded skills do not need to be reopened. Read the current project record before resuming work; dated examples are guidance, not live status. The [reference map](skills/progresivna-suza/references/mapa-referenci.md) helps locate more specific material.
+Load the shared foundation and the relevant specialist, then only the references needed for the task. Already loaded skills do not need to be reopened. Read the current project record before resuming work; dated examples are guidance, not live status. The [reference map](skills/progresivna-suza/references/reference-map.md) helps locate more specific material.
 
 Example requests:
 
@@ -45,17 +47,17 @@ Example requests:
 
 ### Shared voice and complete content packages
 
-Speak Serbian with the user. Public copy defaults to English, and website articles have English and Spanish versions under the [editorial language rules](skills/progresivna-suza/references/wordpress-seo.md). The [voice reference](skills/progresivna-suza/references/ton-i-primeri.md) and [working formats](skills/progresivna-suza/references/radni-formati.md) preserve approved wording, original assets, credits, footers and delivery conventions.
+Speak Serbian with the user. Public copy defaults to English, and website articles have English and Spanish versions under the [editorial language rules](skills/progresivna-suza/references/wordpress-seo.md). The [voice reference](skills/progresivna-suza/references/writing-voice.md) and [working formats](skills/progresivna-suza/references/working-formats.md) preserve approved wording, original assets, credits, footers and delivery conventions.
 
 “Complete the content” connects an editable Canva design, caption and exports with a complete WordPress article, SEO fields, tags, photographs, credits and featured image. Once the article is published under the agreed authority, the workflow includes its public URL on the Facebook Page and immediately in the Community group, with both permalinks verified. A draft agreement remains a draft agreement; Instagram and paid promotion are separate. The [shared skill](skills/progresivna-suza/SKILL.md) defines the full scope.
 
 ### Records releases
 
-The [release procedure](skills/progresivna-suza/references/records-release-postupak.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
+The [release procedure](skills/progresivna-suza/references/records-release-procedure.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
 
 Final Proton scheduling/submission, delivery deadlines, store selection and exclusivity terms remain open steps. Check the current project record and service requirements before continuing; the skill does not establish that a release has been scheduled or distributed.
 
-The remaining Records references cover the [approved HTML promo email](skills/progresivna-suza/references/records-promo-email-template.md), [individual promo sending and copy](skills/progresivna-suza/references/suza-records.md), [YouTube uploads](skills/progresivna-suza/references/records-youtube.md), [feedback collection and graphics](skills/progresivna-suza/references/records-promo-feedback.md), [later Bandcamp publication](skills/progresivna-suza/references/records-bandcamp.md) and [sales, royalties and finances](skills/progresivna-suza/references/records-prodaja-i-finansije.md). Label finances and event finances have separate workflows.
+The remaining Records references cover the [approved HTML promo email](skills/progresivna-suza/references/records-promo-email-template.md), [individual promo sending and copy](skills/progresivna-suza/references/suza-records.md), [YouTube uploads](skills/progresivna-suza/references/records-youtube.md), [feedback collection and graphics](skills/progresivna-suza/references/records-promo-feedback.md), [later Bandcamp publication](skills/progresivna-suza/references/records-bandcamp.md) and [sales, royalties and finances](skills/progresivna-suza/references/records-sales-and-finances.md). Label finances and event finances have separate workflows.
 
 ### Progressive Tales
 
@@ -63,15 +65,15 @@ The [Tales procedure](skills/progresivna-suza/references/progressive-tales.md) p
 
 ### Editorial research, Calendar and Recommended
 
-[Suza Search](skills/progresivna-suza/references/calendar-i-recommended.md) covers Calendar, Recommended sets and scene news, with primary-source verification, freshness checks, deduplication and saved continuation records. Calendar takes priority, while each full scan still investigates all three areas. Existing refresh authority and news-review status are documented there; installing the skill does not create or enable an automation.
+[Suza Search](skills/progresivna-suza/references/calendar-and-recommended.md) covers Calendar, Recommended sets and scene news, with primary-source verification, freshness checks, deduplication and saved continuation records. Calendar takes priority, while each full scan still investigates all three areas. Existing refresh authority and news-review status are documented there; installing the skill does not create or enable an automation.
 
-The [WordPress and SEO reference](skills/progresivna-suza/references/wordpress-seo.md) covers broad scene research, significant progressive albums, clubs, artists/labels, regional stories, culture and DJ/audio technology, plus original EN/ES articles, linked translations, media and public verification. It distinguishes ordinary Calendar gigs from news and excludes rewriting third-party interviews as Suza's own. [Suza interviews and Rewrite Desk](skills/progresivna-suza/references/intervjui-i-rewrite.md) have their own source, wording and supporting audio/video rules.
+The [WordPress and SEO reference](skills/progresivna-suza/references/wordpress-seo.md) covers broad scene research, significant progressive albums, clubs, artists/labels, regional stories, culture and DJ/audio technology, plus original EN/ES articles, linked translations, media and public verification. It distinguishes ordinary Calendar gigs from news and excludes rewriting third-party interviews as Suza's own. [Suza interviews and Rewrite Desk](skills/progresivna-suza/references/interviews-and-rewrite.md) have their own source, wording and supporting audio/video rules.
 
-The [film-series reference](skills/progresivna-suza/references/filmski-serijal.md) connects ongoing discovery with the existing shared EN/ES guide and separate film carousels. Older films can be new recommendations without being called new releases. Candidate selection, guide updates and publication are separate stages.
+The [film-series reference](skills/progresivna-suza/references/film-series.md) connects ongoing discovery with the existing shared EN/ES guide and separate film carousels. Older films can be new recommendations without being called new releases. Candidate selection, guide updates and publication are separate stages.
 
 ### Social design and video
 
-Use the appropriate reference for [editorial/news carousels](skills/progresivna-suza/references/urednicki-canva-karuseli.md), [DJ set video carousels](skills/progresivna-suza/references/video-karuseli-setova.md), or [mixed carousels and visual direction](skills/progresivna-suza/references/vizuelni-identitet-i-video.md). These cover narrative, authentic HQ media, visible photographer credits, original logos, layout, editable Canva delivery and native export checks. A preview or contact sheet is not a final export, and a still-image review does not verify video playback. [Facebook distribution](skills/progresivna-suza/references/kanali-i-spoljni-izvori.md) includes active Page identity, link-preview checks and separate Page/group results.
+Use the appropriate reference for [editorial/news carousels](skills/progresivna-suza/references/editorial-canva-carousels.md), [DJ set video carousels](skills/progresivna-suza/references/dj-set-video-carousels.md), or [mixed carousels and visual direction](skills/progresivna-suza/references/visual-identity-and-video.md). These cover narrative, authentic HQ media, visible photographer credits, original logos, layout, editable Canva delivery and native export checks. A preview or contact sheet is not a final export, and a still-image review does not verify video playback. [Facebook distribution](skills/progresivna-suza/references/channels-and-external-sources.md) includes active Page identity, link-preview checks and separate Page/group results.
 
 ### Events and event finances
 
@@ -81,7 +83,7 @@ The [event source map](skills/suza-events/references/event-sources.md) identifie
 
 [Website 3.0](skills/progresivna-suza/references/website-3-0.md) records design/navigation decisions, listening and video archives, artist profiles, hosting and technical continuation. Keep the public website and internal Studio separate, and check the actual code and environment before implementation or deployment.
 
-The [archive and language procedure](skills/progresivna-suza/references/arhiva-jezici-i-id-finder.md) covers recovery without duplicates, preservation of original authors/dates/URLs/media, linked real EN/ES translations and public checks after cache changes. ID Finder belongs to a separate project and must not be restored into Suza's archive. Recorded migration counts and prototype snapshots are dated evidence, not promises about the current live site.
+The [archive and language procedure](skills/progresivna-suza/references/archive-languages-and-id-finder.md) covers recovery without duplicates, preservation of original authors/dates/URLs/media, linked real EN/ES translations and public checks after cache changes. ID Finder belongs to a separate project and must not be restored into Suza's archive. Recorded migration counts and prototype snapshots are dated evidence, not promises about the current live site.
 
 ## Sources, access and status
 
@@ -114,7 +116,7 @@ Private originals were preserved locally during the December 2 migration under i
 
 Removing data from the current version does not erase earlier public Git history. This migration did not rewrite history or rotate links. Privacy checks also do not establish that old published data has been removed from other copies.
 
-Save accepted copy in the [examples library](skills/progresivna-suza/references/primeri-i-korekcije.md), dated context in the relevant brief, and continuation pointers in [history and status](skills/progresivna-suza/references/istorija-i-stanje.md). Confirm acceptance and publication separately. Public snapshots may deliberately omit private operational details; do not infer that an omitted task is unfinished.
+Save accepted copy in the [examples library](skills/progresivna-suza/references/examples-and-corrections.md), dated context in the relevant brief, and continuation pointers in [history and status](skills/progresivna-suza/references/history-and-status.md). Confirm acceptance and publication separately. Public snapshots may deliberately omit private operational details; do not infer that an omitted task is unfinished.
 
 ## Validation and updates
 

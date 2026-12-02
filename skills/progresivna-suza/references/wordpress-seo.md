@@ -1,10 +1,10 @@
 # WordPress, rewriting and SEO
 
-Added November 12, 2026 at the user's request for editorial rewriting, SEO and authorized WordPress publication. Updated with confirmed first-five/next-ten article editing through November 13. [Last completed scope](istorija-i-stanje.md#seo-and-editing-of-next-ten-articles-november-13-2026). [Current unfinished 85-article continuation](istorija-i-stanje.md#seo-continuation-of-85-articles-november-13-2026).
+Added November 12, 2026 at the user's request for editorial rewriting, SEO and authorized WordPress publication. Updated with confirmed first-five/next-ten article editing through November 13. [Last completed scope](history-and-status.md#seo-and-editing-of-next-ten-articles-november-13-2026). [Current unfinished 85-article continuation](history-and-status.md#seo-continuation-of-85-articles-november-13-2026).
 
 ## Confirmed configuration, November 12, 2026
 
-- Signed-in Chrome at `https://www.progresivnasuza.com/wp-admin/` confirmed reading, saving Yoast fields, updating five published articles and creating English Balance Croatia 2027 draft `18079` with image uploads. First publication also confirmed via Balance; scheduling untested. [Exact test status](istorija-i-stanje.md#balance-croatia-2027-wordpress-test-november-12-2026). Do not assume future sign-in.
+- Signed-in Chrome at `https://www.progresivnasuza.com/wp-admin/` confirmed reading, saving Yoast fields, updating five published articles and creating English Balance Croatia 2027 draft `18079` with image uploads. First publication also confirmed via Balance; scheduling untested. [Exact test status](history-and-status.md#balance-croatia-2027-wordpress-test-november-12-2026). Do not assume future sign-in.
 - Classic Visual/Code (TinyMCE), WPBakery offered; do not impose Gutenberg on existing format. Five English articles edited, including “005 I Progressive Diary with Nick Warren”, `17950`.
 - Yoast panel: Focus keyphrase, SEO title, Slug, Meta description, plus Readability/Schema/Social. Write through supported access and verify saved values.
 - Language panel then offered English/Serbian and translation linking. Preserve existing language system. Featured image, categories, tags/author in same editor. First-five review was not a full technical audit.
@@ -14,7 +14,7 @@ Added November 12, 2026 at the user's request for editorial rewriting, SEO and a
 
 ### English and Spanish article versions
 
-Current archive/languages, real-translation checks and WP-counter versus Read differences: [November 27 reference](arhiva-jezici-i-id-finder.md). November 12 English/Serbian panel description is historical.
+Current archive/languages, real-translation checks and WP-counter versus Read differences: [November 27 reference](archive-languages-and-id-finder.md). November 12 English/Serbian panel description is historical.
 
 Direct November 21 instruction after Ministry of Sound: Anthology: “We now need Spanish versions too; add that to the skill.”
 
@@ -36,7 +36,7 @@ In this chat November 12, user requested first five, then light article restruct
 
 ### Archive continuation and related topics
 
-Lessons from ten-article batch November 13; [evidence/continuation](istorija-i-stanje.md#seo-and-editing-of-next-ten-articles-november-13-2026).
+Lessons from ten-article batch November 13; [evidence/continuation](history-and-status.md#seo-and-editing-of-next-ten-articles-november-13-2026).
 
 - Determine “next N” from last completed IDs/current list. New posts from other sessions do not replace agreed continuation. Separate prepared, saved/publicly checked and record next candidate.
 - Related stories may serve different purposes: festival-return announcement versus later lineup are not automatic duplicates. Clarify/link descriptively; do not merge/delete/redirect during routine editing.
@@ -57,7 +57,7 @@ Lessons from ten-article batch November 13; [evidence/continuation](istorija-i-s
 
 ## Daily website news selection
 
-Since November 20, daily work prioritizes Calendar events, then Recommended YouTube sets, while continuing news. Research, records/schedule/current choices: [Calendar and Recommended](calendar-i-recommended.md). Selection does not imply publication.
+Since November 20, daily work prioritizes Calendar events, then Recommended YouTube sets, while continuing news. Research, records/schedule/current choices: [Calendar and Recommended](calendar-and-recommended.md). Selection does not imply publication.
 
 On November 16, user requested daily discovery, delivery/collection of possible website news. This is editorial selection for the user; individual publication follows specific instructions.
 
@@ -65,7 +65,7 @@ On November 16, user requested daily discovery, delivery/collection of possible 
 - Each candidate: direct source, date, short Serbian summary, relevance and concrete website angle. Final website article remains English under core rules. Selection differs from finished articles.
 - Check previous selections/archive; repetition needs new information. Collect verified facts/official media links/HQ press material with provenance/credits. “Downloading news” does not mean archiving entire third-party articles.
 - When scheduling, instruct each run to load actual skill/references. If unavailable in another environment, report it; do not claim use. Find/check existing automations before duplicating or declaring an unverified Dot schedule inactive.
-- **“Only website material and publish it”** covers the selected topic's website preparation/publication, not Canva/socials; distinct from “complete the content”. [Accepted example/automation status](istorija-i-stanje.md#anjunadeep-explorations-2027-and-daily-news-november-16-2026).
+- **“Only website material and publish it”** covers the selected topic's website preparation/publication, not Canva/socials; distinct from “complete the content”. [Accepted example/automation status](history-and-status.md#anjunadeep-explorations-2027-and-daily-news-november-16-2026).
 
 ### Broader news-research scope, November 27, 2026
 
@@ -90,7 +90,7 @@ Balance Croatia 2027 corrections, November 12: photos/links/sets among paragraph
 - Select verified photos, aftermovies, sets/audio-video alongside relevant sections. Prefer original-email press materials/official organizers, artists/labels; inspect official websites/galleries. Adapt count to story; two photos/three videos in this test are not a quota.
 - **Proactively include more relevant photography alongside artwork/players when good sources exist.** Not limited to supplied press packages: artists, performances, studios/related subjects matching paragraphs. Choose quality/relevance, not repetition/counts. Verify identity, provenance/dimensions/sharpness, rights/visible credits. Label archives with known context/year, not as a new release/future event. Direct Content Upload corrections November 20: too few photos; related artist photos may be included.
 - **For books/club history, seek club, booth, crowd/archive photos alongside covers/page reproductions.** Ministry of Sound: Anthology addition November 21. Place by relevant paragraphs. Verify place/date with photographer/reliable archives; do not identify clubs from style/era alone. Preserve authors; Creative Commons needs visible source/license link. Five example photos are not mandatory.
-- **For music software, use official UI screenshots explaining features alongside product/studio/video.** User requested more new Ableton UI shots and accepted final addition November 16. Proactively inspect Press Resources/captions; choose RGB originals, verify contents/dimensions/optimize copies. Match each to paragraph with short description and “Screenshot: Manufacturer.” Allow full-size viewing when needed. No fixed four-image quota or claims of testing marketing features. [Accepted example](istorija-i-stanje.md#ableton-live-13-and-ui-screenshots-november-16-2026).
+- **For music software, use official UI screenshots explaining features alongside product/studio/video.** User requested more new Ableton UI shots and accepted final addition November 16. Proactively inspect Press Resources/captions; choose RGB originals, verify contents/dimensions/optimize copies. Match each to paragraph with short description and “Screenshot: Manufacturer.” Allow full-size viewing when needed. No fixed four-image quota or claims of testing marketing features. [Accepted example](history-and-status.md#ableton-live-13-and-ui-screenshots-november-16-2026).
 - **Festival articles need more than banner/lineup when official site offers good venue/atmosphere photos.** Explorations user requested video/photo, then accepted November 16. Inspect/place proactively, no quota. Label aftermovie year/official channel/link; sales-page photos do not automatically depict the future edition. If photographer unknown, state source without invented names/permission.
 - If direct official-media download returns 403/stalls but image is visible, use supported browser `pageAssets` inventory/bundle when available. Explorations preserved real originals including 1920 px panorama this way. Filenames/CDN paths do not prove dimensions; inspect files/resolution/content and optimize. A fallback for accessible public media, not login/access bypass.
 - For album/EP/release articles, add the specific official public Spotify/SoundCloud release embed when relevant/available. Verify exact artist/title/version, spacing/desktop/mobile. Allowed within approved preparation/editing. Direct Mirrorball Sleaze instruction November 13.
@@ -152,7 +152,7 @@ User correction November 20, chat `PRIVATE_RECORD_ID`, Innerbloom XI: after prep
 
 **Classic Editor trap, Ableton addition November 16:** Visual/Code normalization may separate paragraphs with blank lines and no explicit `<p>` tags. Read actual saved HTML before programmatic edits. Do not seek the next `</p>` without verifying it exists/closes the target: this test put three photos at article end, corrected before delivery. Anchor insertions to verified structures/paragraphs; check published sequence, not only image presence. Resume existing post IDs, preserve current state/complete gaps; do not overwrite newer edits with old local drafts. If user uses the browser tab, edit separately and check target before writing.
 
-For **“complete the content”**, a verified public article is not the end: continue [Facebook Page/group](kanali-i-spoljni-izvori.md#facebook-article-publication-on-page-and-group) under SKILL.md. Drafts wait for publication. Final status includes Canva package/article/Page/group links and clearly blocked/deferred parts.
+For **“complete the content”**, a verified public article is not the end: continue [Facebook Page/group](channels-and-external-sources.md#facebook-article-publication-on-page-and-group) under SKILL.md. Drafts wait for publication. Final status includes Canva package/article/Page/group links and clearly blocked/deferred parts.
 
 ## Maintenance sources
 

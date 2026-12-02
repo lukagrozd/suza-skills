@@ -6,14 +6,14 @@ User then emphasized **“For captions, especially Canva design.”** This refer
 
 ## From source to story
 
-- Start with the article, email or press package. Keep verified facts/sources separate from public copy. Follow [source/photo rules](vizuelni-identitet-i-video.md#additional-research-and-hq-photographs) for research, HQ originals/faithful upscaling, and [Suza voice](ton-i-primeri.md) for text.
+- Start with the article, email or press package. Keep verified facts/sources separate from public copy. Follow [source/photo rules](visual-identity-and-video.md#additional-research-and-hq-photographs) for research, HQ originals/faithful upscaling, and [Suza voice](writing-voice.md) for text.
 - Build the slide narrative first: clear cover news angle, context/selected interesting facts, then release availability or a relevant audience question. Do not copy the whole article or repeat one fact throughout.
-- Six static pages were selected for Dave Seaman, **not required for future topics**. User explicitly chose “Keep six slides without video” despite available video. Video is not automatically slide one. For agreed Reel plus graphics, use [mixed format](vizuelni-identitet-i-video.md#mixed-instagram-carousel-reel-text-and-photographs).
+- Six static pages were selected for Dave Seaman, **not required for future topics**. User explicitly chose “Keep six slides without video” despite available video. Video is not automatically slide one. For agreed Reel plus graphics, use [mixed format](visual-identity-and-video.md#mixed-instagram-carousel-reel-text-and-photographs).
 - Treat heading/subheading as separate cover editing. Saved layout does not imply approved copy. User later rejected existing heading/subheading; assistant's “DAVE SEAMAN’S DEBUT ALBUM / Mirrorball Sleaze is out on Selador.” was neither accepted nor applied. Do not treat it as approved.
 
 ## NEWS/release carousel caption
 
-November 13 addition after “Add that the website has more content”, “Give me the whole caption”, “Update the skill”. [Saved Dave Seaman caption](primeri-i-korekcije.md#newsrelease-carousel-caption-dave-seaman) demonstrates it; Instagram publication unconfirmed.
+November 13 addition after “Add that the website has more content”, “Give me the whole caption”, “Update the skill”. [Saved Dave Seaman caption](examples-and-corrections.md#newsrelease-carousel-caption-dave-seaman) demonstrates it; Instagram publication unconfirmed.
 
 - Immediately name artist, release and news. Select verified contents, collaborators, special format or supporting video. Caption should stand alone without repeating every slide.
 - When accompanying a Suza article, clearly invite readers to the full story/more content. Saved wording: “Read the full story and explore more music news at progresivnasuza.com.” Adapt to topic/actual article; not a mandatory footer for Tales, every promo or articleless post. Do not invent a bio link.
@@ -60,7 +60,7 @@ November 13 addition after “Add that the website has more content”, “Give 
 
 ### Sony MDR-3R and Marsh Home: manual edits, November 16, 2026
 
-After delivery, user said **“Update Suza's skill; I'll manually refine the Canva slides.”** Designs, WordPress drafts/record: [batch log](istorija-i-stanje.md#sony-mdr-3r-and-marsh-home-november-16-2026). Do not edit Canva during skill updates. On continuation, reread both live designs/all pages; latest saved user edits take precedence. PNG/ZIP packages predate announced edits, not future final. Delivery does not establish final approval or Instagram publication.
+After delivery, user said **“Update Suza's skill; I'll manually refine the Canva slides.”** Designs, WordPress drafts/record: [batch log](history-and-status.md#sony-mdr-3r-and-marsh-home-november-16-2026). Do not edit Canva during skill updates. On continuation, reread both live designs/all pages; latest saved user edits take precedence. PNG/ZIP packages predate announced edits, not future final. Delivery does not establish final approval or Instagram publication.
 
 ### Design feedback: Quattro IV and Daft Punk / LEGO, November 13, 2026
 
@@ -84,4 +84,4 @@ Continuation/earlier packages: `output/social-news-2026-11-13/`. ZIP predating t
 - Working Canva (private source `source-0019`), six pages reviewed November 13. [User-edit overview](../assets/editorial-carousel/dave-seaman-user-layout-2026-11-13.jpg) uses thumbnails, not HQ production assets/publication evidence.
 - Observed: 1) larger portrait, separate DAVE SEAMAN line removed, two-line regular/bold title; 2) one-line heading/narrower paragraphs; 3) enlarged art/compact heading; 4) close portrait, one-line heading/left body; 5) gray-green, narrow paragraph/large quote; 6) larger photo, left heading/body/question. Cover copy remains open after criticism.
 - Edits demonstrate composition, not approval of remaining details. Page-2 PHOTO credit is an inconsistency. Faded COMMENT was later raised above gradient/centered/saved. Text SWIPE tests rejected; **final SVG explicitly accepted, committed and whole carousel reexported**. [Latest native overview](../assets/editorial-carousel/dave-seaman-canva-export-2026-11-13.jpg) shows this; earlier criticized cover remains unapproved.
-- Record: `output/dave-seaman-mirrorball-sleaze-2026-11-13/`; `skill-review/layout-observed.json`, `skill-review/current-overview.jpg`: earlier user-edit review; `carousel-overview.jpg`: initial. `swipe-fix/`: old repair; **`swipe-svg/state.json`: confirmed commit/latest approved SVG export**. `instagram-final/`, `instagram-carousel-final.zip`: latest delivered visuals. Later website-CTA caption in [examples](primeri-i-korekcije.md#newsrelease-carousel-caption-dave-seaman) supersedes ZIP's old caption. Website article published; Gmail reply is a draft, Instagram/final cover approval unconfirmed.
+- Record: `output/dave-seaman-mirrorball-sleaze-2026-11-13/`; `skill-review/layout-observed.json`, `skill-review/current-overview.jpg`: earlier user-edit review; `carousel-overview.jpg`: initial. `swipe-fix/`: old repair; **`swipe-svg/state.json`: confirmed commit/latest approved SVG export**. `instagram-final/`, `instagram-carousel-final.zip`: latest delivered visuals. Later website-CTA caption in [examples](examples-and-corrections.md#newsrelease-carousel-caption-dave-seaman) supersedes ZIP's old caption. Website article published; Gmail reply is a draft, Instagram/final cover approval unconfirmed.

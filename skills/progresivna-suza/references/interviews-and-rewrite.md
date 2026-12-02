@@ -9,7 +9,7 @@ User corrections from “Write an announcement for Nicolas Rada”, November 10,
 - When a conversation concerns an album or specific topic, state it immediately, then add selected biography. User: “We talked about the album”, “That's primary, put it at the top immediately.”
 - Return separate complete Instagram announcement and YouTube description when both are requested. Do not interrupt copyable text with research citations; the user requested “Write it all out properly” after a linked version.
 - If the user confirms an English translation, include in YouTube: “English subtitles are available. Turn on captions (CC) and select English in the video settings.” Do not assume all Suza interviews have English subtitles.
-- Distinguish premiere, recording time and later availability. “We spoke this summer” is not a publication date. The specific Rada brief is in [dated notes](aktuelni-briefovi.md#nicolas-rada).
+- Distinguish premiere, recording time and later availability. “We spoke this summer” is not a publication date. The specific Rada brief is in [dated notes](dated-briefs.md#nicolas-rada).
 
 ## Website interviews: selecting audio and video links
 

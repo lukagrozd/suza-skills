@@ -16,14 +16,14 @@ The public brief/history files preserve section anchors as navigation indexes. T
 
 | Workflow | Evidence level and remaining limits | Canonical procedure |
 | --- | --- | --- |
-| Master receipt, Drive WAV/MP3 and Audacity export | Observed December 2; technical integrity is distinct from listening approval. | [Release preparation](records-release-postupak.md) |
+| Master receipt, Drive WAV/MP3 and Audacity export | Observed December 2; technical integrity is distinct from listening approval. | [Release preparation](records-release-procedure.md) |
 | Private SoundCloud genre and original downloads | Observed December 2; saved per-track verification is required. | [SoundCloud promo](suza-records.md#private-soundcloud-promo) |
-| Proton metadata, audio, shares, expenses and contract preparation | Observed December 2; final scheduling/submission, store policy and delivery deadlines remain open. | [Proton procedure](records-release-postupak.md#3-proton-distribution-and-sales-launch) |
+| Proton metadata, audio, shares, expenses and contract preparation | Observed December 2; final scheduling/submission, store policy and delivery deadlines remain open. | [Proton procedure](records-release-procedure.md#3-proton-distribution-and-sales-launch) |
 | HTML promo email, individual sending and feedback | Dated accepted format and sending evidence; tests do not authorize a campaign. Mobile checks depend on the actual revision. | [Email template](records-promo-email-template.md), [feedback](records-promo-feedback.md) |
 | Tales platform copy and tracklists | Documented approved examples; current episode facts and availability must be verified. | [Tales](progressive-tales.md) |
-| Editorial, WordPress EN/ES and Facebook Page/group | Documented observed sessions; draft/publication authority and each saved/public result remain task-specific. | [WordPress](wordpress-seo.md), [Facebook](kanali-i-spoljni-izvori.md#facebook-article-publication-on-page-and-group) |
-| Calendar, Recommended and scene research | Documented revised workflow; source coverage, ledgers and actual refresh authority must be checked each run. | [Research](calendar-i-recommended.md) |
-| Canva, film posts and DJ video carousels | Dated native reviews and accepted examples; editability, exports and video playback require checks on the actual deliverable. | [Editorial design](urednicki-canva-karuseli.md), [video](video-karuseli-setova.md), [films](filmski-serijal.md) |
+| Editorial, WordPress EN/ES and Facebook Page/group | Documented observed sessions; draft/publication authority and each saved/public result remain task-specific. | [WordPress](wordpress-seo.md), [Facebook](channels-and-external-sources.md#facebook-article-publication-on-page-and-group) |
+| Calendar, Recommended and scene research | Documented revised workflow; source coverage, ledgers and actual refresh authority must be checked each run. | [Research](calendar-and-recommended.md) |
+| Canva, film posts and DJ video carousels | Dated native reviews and accepted examples; editability, exports and video playback require checks on the actual deliverable. | [Editorial design](editorial-canva-carousels.md), [video](dj-set-video-carousels.md), [films](film-series.md) |
 | Event operations and finances | Historical source review, not an audit or current booking/payment authority. | [Events](../../suza-events/SKILL.md) |
 | Website/Studio and archive recovery | Dated technical evidence; source code, live state, languages and deployment require current verification. | [Web/Studio](../../suza-web-studio/SKILL.md) |
 

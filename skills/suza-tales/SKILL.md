@@ -7,7 +7,7 @@ description: Prepare Progressive Tales episodes, artist materials, tracklists, h
 
 ## Shared foundation
 
-Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/shared-workflow.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 
@@ -24,7 +24,7 @@ For the full standard package, follow the Tales reference: separate SoundCloud d
 ## Select references for the task
 
 - [Episode rules, input materials, tracklists and platform copy](../progresivna-suza/references/progressive-tales.md).
-- [Dated season plans, episodes, artists and times](../progresivna-suza/references/aktuelni-briefovi.md).
-- [Approved PT281 captions, PT282 announcement and historical PT279 example](../progresivna-suza/references/primeri-i-korekcije.md).
+- [Dated season plans, episodes, artists and times](../progresivna-suza/references/dated-briefs.md).
+- [Approved PT281 captions, PT282 announcement and historical PT279 example](../progresivna-suza/references/examples-and-corrections.md).
 
-To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.
+To resume previous work, use [history and status](../progresivna-suza/references/history-and-status.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

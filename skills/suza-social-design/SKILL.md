@@ -7,7 +7,7 @@ description: Create Suza Canva carousels, DJ set video carousels, Reels, caption
 
 ## Shared foundation
 
-Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/shared-workflow.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 
@@ -23,11 +23,11 @@ Deliver the editable design, caption and requested native exports, checking ever
 
 ## Select references for the task
 
-- [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/urednicki-canva-karuseli.md).
-- [DJ set cover, video slides, logo and footer](../progresivna-suza/references/video-karuseli-setova.md).
-- [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/vizuelni-identitet-i-video.md).
-- [Garnier/Moby film series and format continuation](../progresivna-suza/references/filmski-serijal.md).
-- [Facebook Page/Community workflow and permalink verification](../progresivna-suza/references/kanali-i-spoljni-izvori.md).
-- [Footer, Party Guide/ADE, Drive delivery and proposed promo rate card](../progresivna-suza/references/radni-formati.md).
+- [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/editorial-canva-carousels.md).
+- [DJ set cover, video slides, logo and footer](../progresivna-suza/references/dj-set-video-carousels.md).
+- [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/visual-identity-and-video.md).
+- [Garnier/Moby film series and format continuation](../progresivna-suza/references/film-series.md).
+- [Facebook Page/Community workflow and permalink verification](../progresivna-suza/references/channels-and-external-sources.md).
+- [Footer, Party Guide/ADE, Drive delivery and proposed promo rate card](../progresivna-suza/references/working-formats.md).
 
-To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.
+To resume previous work, use [history and status](../progresivna-suza/references/history-and-status.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

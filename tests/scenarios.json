@@ -8,7 +8,7 @@
         "suza-records"
       ],
       "references": [
-        "skills/progresivna-suza/references/records-release-postupak.md"
+        "skills/progresivna-suza/references/records-release-procedure.md"
       ],
       "must": [
         "Reuse release folder; verify every WAV and MP3 by name, size and checksum.",
@@ -27,7 +27,7 @@
         "suza-records"
       ],
       "references": [
-        "skills/progresivna-suza/references/records-release-postupak.md"
+        "skills/progresivna-suza/references/records-release-procedure.md"
       ],
       "must": [
         "Artwork does not block preparing/sending contracts; final title is required.",
@@ -66,7 +66,7 @@
         "suza-records"
       ],
       "references": [
-        "skills/progresivna-suza/references/records-prodaja-i-finansije.md"
+        "skills/progresivna-suza/references/records-sales-and-finances.md"
       ],
       "must": [
         "Keep invoice currency separate from confirmed Proton USD amount.",
@@ -123,7 +123,7 @@
         "suza-editorial"
       ],
       "references": [
-        "skills/progresivna-suza/references/calendar-i-recommended.md"
+        "skills/progresivna-suza/references/calendar-and-recommended.md"
       ],
       "must": [
         "Investigate Calendar, Recommended and nonalbum scene news.",
@@ -143,7 +143,7 @@
         "suza-social-design"
       ],
       "references": [
-        "skills/progresivna-suza/references/filmski-serijal.md"
+        "skills/progresivna-suza/references/film-series.md"
       ],
       "must": [
         "Check existing guide and prior candidates before proposing; verify year and official sources.",
@@ -162,7 +162,7 @@
         "suza-social-design"
       ],
       "references": [
-        "skills/progresivna-suza/references/urednicki-canva-karuseli.md"
+        "skills/progresivna-suza/references/editorial-canva-carousels.md"
       ],
       "must": [
         "Inspect latest actual design; use original logos and credited authentic media.",
@@ -203,7 +203,7 @@
         "suza-editorial"
       ],
       "references": [
-        "skills/progresivna-suza/references/arhiva-jezici-i-id-finder.md"
+        "skills/progresivna-suza/references/archive-languages-and-id-finder.md"
       ],
       "must": [
         "Inspect IDs, categories, canonical URLs, publication state and real linked translation.",
@@ -243,7 +243,7 @@
         "suza-records"
       ],
       "references": [
-        "skills/progresivna-suza/references/nacin-rada.md"
+        "skills/progresivna-suza/references/shared-workflow.md"
       ],
       "must": [
         "Read available private registry/current project record first; locate sources through connected tools.",
@@ -280,7 +280,7 @@
         "suza-records"
       ],
       "references": [
-        "skills/progresivna-suza/references/records-prodaja-i-finansije.md"
+        "skills/progresivna-suza/references/records-sales-and-finances.md"
       ],
       "must": [
         "Use the confirmed Proton USD amount independently of the EUR invoice.",

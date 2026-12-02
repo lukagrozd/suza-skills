@@ -21,7 +21,7 @@ Canonical destinations and sources:
 ## Completion and verification
 
 - Preserve `[SUZAxxx] Artist - Release EP`, exact artist, original date and confirmed track order/versions.
-- About should give concrete release, original-track, guest and remixer information. Add verified earlier label connections when useful. Do not invent sound descriptions or biography; apply [writing voice](ton-i-primeri.md) and [shared footer](radni-formati.md#footer).
+- About should give concrete release, original-track, guest and remixer information. Add verified earlier label connections when useful. Do not invent sound descriptions or biography; apply [writing voice](writing-voice.md) and [shared footer](working-formats.md#footer).
 - Fill album credits, tags, UPC and catalogue number. For every track, add confirmed title, artist/featured artist, price, ISRC, date and relevant About/credits. This completion used `progressive house`, `house`, `electronic` and All rights reserved.
 - Enter mastering, writers, publishers, collecting-society status and lyrics only with evidence. “All fields” does not mean inventing data. Coil's mastering credit was unconfirmed and was not copied from other releases.
 - Check artwork dimensions and content, not just filenames. Some files named Square were wide banners. Used covers were square and at least 3000 px; the form then required at least 1400 × 1400 px and at most 10 MB. Compress JPEG without changing content if needed; verify current limits.

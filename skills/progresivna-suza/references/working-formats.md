@@ -6,10 +6,10 @@ Generate only requested outputs. Detailed rules are separated by format; this pa
 | --- | --- |
 | Tales announcement, tracklist, host/guest caption, platform description | [Progressive Tales](progressive-tales.md) |
 | Release announcement, track Reel, promo email | [Suza Records](suza-records.md) |
-| Website interview, SEO/rewrite package, supporting recordings, Canva copy | [Interviews and Rewrite Desk](intervjui-i-rewrite.md) |
-| Instagram DJ set video carousel, video cover, website and swipe inside slides | [DJ set video carousels](video-karuseli-setova.md) |
-| Reel on slide one, followed by additional text/photos | [Mixed Instagram carousel](vizuelni-identitet-i-video.md#mixed-instagram-carousel-reel-text-and-photographs) |
-| Approved examples and user corrections | [Examples and editorial corrections](primeri-i-korekcije.md) |
+| Website interview, SEO/rewrite package, supporting recordings, Canva copy | [Interviews and Rewrite Desk](interviews-and-rewrite.md) |
+| Instagram DJ set video carousel, video cover, website and swipe inside slides | [DJ set video carousels](dj-set-video-carousels.md) |
+| Reel on slide one, followed by additional text/photos | [Mixed Instagram carousel](visual-identity-and-video.md#mixed-instagram-carousel-reel-text-and-photographs) |
+| Approved examples and user corrections | [Examples and editorial corrections](examples-and-corrections.md) |
 | Party Guide / ADE | [Guide agreements](#ade--party-guide) |
 
 ## Google Drive delivery
@@ -34,7 +34,7 @@ Demos: records@progresivnasuza.com
 
 Elevation Series enquiries and the podcast email entry were removed from descriptions. Use the footer in platform descriptions and at the end of release copy, not short visual headings or every private message. YouTube gets one shared footer.
 
-For visual footers in DJ set carousels, use the [format rules](video-karuseli-setova.md#footer-and-original-logo).
+For visual footers in DJ set carousels, use the [format rules](dj-set-video-carousels.md#footer-and-original-logo).
 
 ## ADE / Party Guide
 
@@ -44,7 +44,7 @@ Offer short cover-title options that fit the layout; the assistant's favorite is
 
 ## Links to moved sections
 
-For visual/video guidance, use the [dedicated reference](vizuelni-identitet-i-video.md).
+For visual/video guidance, use the [dedicated reference](visual-identity-and-video.md).
 
 ### Progressive Tales
 
@@ -60,7 +60,7 @@ For visual/video guidance, use the [dedicated reference](vizuelni-identitet-i-vi
 
 ### Website interviews: selecting audio and video links
 
-[Recording selection rule](intervjui-i-rewrite.md#website-interviews-selecting-audio-and-video-links).
+[Recording selection rule](interviews-and-rewrite.md#website-interviews-selecting-audio-and-video-links).
 
 ### Records
 
@@ -68,7 +68,7 @@ For visual/video guidance, use the [dedicated reference](vizuelni-identitet-i-vi
 
 ### Rewrite Desk / Canva
 
-[Rewrite and Canva copy](intervjui-i-rewrite.md#rewrite-desk--canva).
+[Rewrite and Canva copy](interviews-and-rewrite.md#rewrite-desk--canva).
 
 ## Promo rate card as a working proposal
 

@@ -7,7 +7,7 @@ description: Develop Suza Website 3.0 and internal Studio; work on CMS, hosting,
 
 ## Shared foundation
 
-Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/shared-workflow.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 
@@ -24,7 +24,7 @@ Deliver the concrete code change or requested technical finding, with verified b
 ## Select references for the task
 
 - [Confirmed decisions, code, hosting, navigation, artist atlas, About Us and Shop](../progresivna-suza/references/website-3-0.md).
-- [HTML/WP archive, missing categories, EN/ES and separate ID Finder](../progresivna-suza/references/arhiva-jezici-i-id-finder.md).
-- [Dated Studio history and previous technical work](../progresivna-suza/references/istorija-i-stanje.md).
+- [HTML/WP archive, missing categories, EN/ES and separate ID Finder](../progresivna-suza/references/archive-languages-and-id-finder.md).
+- [Dated Studio history and previous technical work](../progresivna-suza/references/history-and-status.md).
 
-To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.
+To resume previous work, use [history and status](../progresivna-suza/references/history-and-status.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

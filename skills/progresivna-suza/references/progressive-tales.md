@@ -1,6 +1,6 @@
 # Progressive Tales
 
-Load this reference for announcements, host/guest tracklist captions and platform descriptions. For website interviews, use [interviews and Rewrite Desk](intervjui-i-rewrite.md). Current times/artists are in [briefs](aktuelni-briefovi.md).
+Load this reference for announcements, host/guest tracklist captions and platform descriptions. For website interviews, use [interviews and Rewrite Desk](interviews-and-rewrite.md). Current times/artists are in [briefs](dated-briefs.md).
 
 ## Inputs and package scope
 
@@ -24,7 +24,7 @@ Podcast Website article with SEO fields and Story text were removed from the sta
 
 ### Platform packaging and audio introduction
 
-In “Editing the season description”, October 10, 2026, the user requested separate SoundCloud descriptions and preservation of the style. Saved title format: `PT{number} Host Mix | {Artist}` and `PT{number} Guest Mix | {Artist}`. YouTube combines two clearly separate sections; SoundCloud gets one description per mix. Introductions are brief/factual; full tracklists/profiles belong to the corresponding artist. [Accepted excerpts](primeri-i-korekcije.md#pt281-platform-descriptions). Follow a newer actual channel template when available.
+In “Editing the season description”, October 10, 2026, the user requested separate SoundCloud descriptions and preservation of the style. Saved title format: `PT{number} Host Mix | {Artist}` and `PT{number} Guest Mix | {Artist}`. YouTube combines two clearly separate sections; SoundCloud gets one description per mix. Introductions are brief/factual; full tracklists/profiles belong to the corresponding artist. [Accepted excerpts](examples-and-corrections.md#pt281-platform-descriptions). Follow a newer actual channel template when available.
 
 In “Write an introductory script for episode 281”, October 7, the user requested English copy for an AI voice at the start of the audio set, then a shorter version. Briefly introduce the series, episode, guest/host and actual distinguishing detail. Spell episode numbers out for speech and check name pronunciation. The monthly extended format was confirmed for Season Nine, not automatically for every future season. Generation/publication of this audio introduction was not confirmed.
 
@@ -40,7 +40,7 @@ Normalize numbering, spacing, separator, brackets and field order. Preserve trac
 
 ### Instagram captions for host and guest tracklists
 
-On October 11, 2026, the user approved final PT281 Hobin Rude/D-Nox captions and requested saving them for future episodes. [Approved examples](primeri-i-korekcije.md#approved-tracklist-captions-progressive-tales-281) show the desired length and amount of listing.
+On October 11, 2026, the user approved final PT281 Hobin Rude/D-Nox captions and requested saving them for future episodes. [Approved examples](examples-and-corrections.md#approved-tracklist-captions-progressive-tales-281) show the desired length and amount of listing.
 
 - When new episode tracklists are pasted, prepare separate English host/guest captions according to supplied roles.
 - Briefly summarize the selection with selected artists and labels from the actual tracklist. Do not list everyone. The latest correction permits more artist names than the original nameless summary; PT281 uses six to seven artist credits and three labels as an indication of balance, not a mandatory count.
@@ -50,4 +50,4 @@ On October 11, 2026, the user approved final PT281 Hobin Rude/D-Nox captions and
 - Final information for published mixes available on both platforms: “🎧 Listen to the full mix on SoundCloud and Apple Podcasts.” For future/unverified availability, match actual status. Do not automatically add other platforms to this sentence.
 - Keep natural Suza voice, short paragraphs and concrete information. Omit generic sound descriptions, unnecessary biography, general platform footer and automatic hashtags.
 
-For platform descriptions, use the [shared footer](radni-formati.md#footer).
+For platform descriptions, use the [shared footer](working-formats.md#footer).

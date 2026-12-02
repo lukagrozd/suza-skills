@@ -1,6 +1,6 @@
 # Other channels and external sources
 
-Initial review October 2, 2026; Facebook access/publication updated November 16. Extends the [website and Instagram sample](sajt-i-instagram.md), not a complete archive. Public text, titles, descriptions and release data were read; audio/video was not heard. Access date is not publication date. Check current briefs before future announcements.
+Initial review October 2, 2026; Facebook access/publication updated November 16. Extends the [website and Instagram sample](website-and-instagram.md), not a complete archive. Public text, titles, descriptions and release data were read; audio/video was not heard. Access date is not publication date. Check current briefs before future announcements.
 
 ## Channels and review scope
 
@@ -19,7 +19,7 @@ Initial review October 2, 2026; Facebook access/publication updated November 16.
 
 ## Facebook: article publication on Page and group
 
-Saved at the user's request November 16, 2026 after the successful Marsh test. The user first asked about copying a website URL to the Page and immediately sharing in the group, then selected **Marsh**. [Confirmed posts/status](istorija-i-stanje.md#sony-mdr-3r-and-marsh-home-november-16-2026); detailed record `output/social-news-2026-11-16/website-articles/marsh-facebook-state.json`.
+Saved at the user's request November 16, 2026 after the successful Marsh test. The user first asked about copying a website URL to the Page and immediately sharing in the group, then selected **Marsh**. [Confirmed posts/status](history-and-status.md#sony-mdr-3r-and-marsh-home-november-16-2026); detailed record `output/social-news-2026-11-16/website-articles/marsh-facebook-state.json`.
 
 - When authorized, use the actual public article URL, short English caption with concrete news angle and known photo credit. Do not paste the whole article. Recheck event dates if time has passed. **Newer November 16 instruction:** **“Complete the content”** already covers this Page/group step after the specific article is published, as defined in SKILL.md; no additional approval for the same step. Do not apply retroactively to unrelated archives or other channels.
 - Verify identity before writing: **Manage Page** and **Switch Now** do not establish the active Page identity. Switch to **Progresivna Suza**, then use **What's on your mind?** for a regular post; **Share a thought...** is not a confirmed substitute composer. Limit reading/writing to the requested Page/group, without opening private conversations.

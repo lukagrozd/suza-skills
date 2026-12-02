@@ -1,6 +1,6 @@
 # Suza Website 3.0: redesign, prototype and promotion
 
-For newer confirmed archive recovery, EN/ES, disabled Serbian and removed ID Finder status, read [Archive, languages and separate ID Finder, November 27, 2026](arhiva-jezici-i-id-finder.md). Earlier prototype/open-decision descriptions below remain dated history, not current production status.
+For newer confirmed archive recovery, EN/ES, disabled Serbian and removed ID Finder status, read [Archive, languages and separate ID Finder, November 27, 2026](archive-languages-and-id-finder.md). Earlier prototype/open-decision descriptions below remain dated history, not current production status.
 
 Saved November 13, 2026 at the user's explicit request to update skills with recent work. Sources: this redesign conversation, confirmed corrections, local code and checks of the hosted internal prototype. This is personal Suza work, separate from Studio and Ecom Wizards.
 
@@ -73,7 +73,7 @@ Section/sticky-navigation order: **Our story, Timeline, Events, Team, Press kit*
 
 - **Team follows Events**, explicitly chosen. **Suza world removed** from content/navigation.
 - Reveal story on scroll with years, timeline, transitions/event archive. Snapshot: 54 events. User event archive: `PRIVATE_SOURCE_0021` .
-- Seven confirmed members/latest roles in [context](kontekst.md#team-confirmed-november-13-2026), alphabetical. Igor/Ognjen: **Podcast Manager & Host**.
+- Seven confirmed members/latest roles in [context](context.md#team-confirmed-november-13-2026), alphabetical. Igor/Ognjen: **Podcast Manager & Host**.
 - Team photos/surnames/additional bios absent; do not invent. Initials are legitimate placeholders.
 - About Us retains press kit/branding: **Suza, Progressive Tales, Progressive Diary, Suza Records**. Use originals, not generated logo replacements.
 

@@ -7,7 +7,7 @@ description: Prepare Suza Records releases, distribution, private promotion, cat
 
 ## Shared foundation
 
-Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/shared-workflow.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 
@@ -23,12 +23,12 @@ Deliver the requested part of the release record, metadata, copy, promo package,
 
 ## Select references for the task
 
-- [Full release procedure, project record, phase order and open decisions](../progresivna-suza/references/records-release-postupak.md).
+- [Full release procedure, project record, phase order and open decisions](../progresivna-suza/references/records-release-procedure.md).
 - [Release copy, mastering correspondence, promo lists and individual sending](../progresivna-suza/references/suza-records.md).
 - [Approved HTML promo template and its assets](../progresivna-suza/references/records-promo-email-template.md).
 - [YouTube uploads, metadata, playlists and ID Hunter collaboration](../progresivna-suza/references/records-youtube.md).
 - [Bandcamp catalog, prices, exclusivity and corrections](../progresivna-suza/references/records-bandcamp.md).
 - [Proton and email feedback, quotes and graphics](../progresivna-suza/references/records-promo-feedback.md).
-- [Proton, Bandcamp and historical Label Engine reports](../progresivna-suza/references/records-prodaja-i-finansije.md).
+- [Proton, Bandcamp and historical Label Engine reports](../progresivna-suza/references/records-sales-and-finances.md).
 
-To resume previous work, use [history and status](../progresivna-suza/references/istorija-i-stanje.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.
+To resume previous work, use [history and status](../progresivna-suza/references/history-and-status.md), then the relevant project record. Change durable rules in their source reference; keep current status with the specific task.

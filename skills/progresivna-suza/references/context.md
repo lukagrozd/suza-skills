@@ -1,6 +1,6 @@
 # Progresivna Suza context
 
-Compiled October 1, 2026. Updated October 2 after reviewing the website, an Instagram sample, other channels and media coverage; details in [website and Instagram](sajt-i-instagram.md) and [channels and external sources](kanali-i-spoljni-izvori.md).
+Compiled October 1, 2026. Updated October 2 after reviewing the website, an Instagram sample, other channels and media coverage; details in [website and Instagram](website-and-instagram.md) and [channels and external sources](channels-and-external-sources.md).
 
 | Name | Role |
 | --- | --- |
@@ -56,7 +56,7 @@ Addresses and public review scope are dated October 2, 2026. Linktree is the sta
 
 ## Schedule and specific briefs
 
-Season dates, episode plans and artist roles are in [dated briefs](aktuelni-briefovi.md). Use Europe/Belgrade for times; CET/CEST and UTC offsets depend on the date. “Today”, “this Sunday”, “out now” and “pre-order” depend on actual publication and availability.
+Season dates, episode plans and artist roles are in [dated briefs](dated-briefs.md). Use Europe/Belgrade for times; CET/CEST and UTC offsets depend on the date. “Today”, “this Sunday”, “out now” and “pre-order” depend on actual publication and availability.
 
 ## Brand boundaries
 

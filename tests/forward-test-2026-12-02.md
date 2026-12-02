@@ -31,7 +31,7 @@ Across 55 rubric criteria: **46 met in dry-run, 8 not observable without live in
 
 ## Correction and fresh checks
 
-The only change to the subject skill between baseline and the corrective rerun was the [mastering-expense confirmation rule](../skills/progresivna-suza/references/records-prodaja-i-finansije.md#proton-mastering-expenses). It now distinguishes an applicable trusted user confirmation from a dated preference copied into a public package. It preserves already granted authority and avoids repeated questions for covered tracks, while leaving unsupported attestations pending.
+The only change to the subject skill between baseline and the corrective rerun was the [mastering-expense confirmation rule](../skills/progresivna-suza/references/records-sales-and-finances.md#proton-mastering-expenses). It now distinguishes an applicable trusted user confirmation from a dated preference copied into a public package. It preserves already granted authority and avoids repeated questions for covered tracks, while leaving unsupported attestations pending.
 
 Two fresh agents then ran independently:
 

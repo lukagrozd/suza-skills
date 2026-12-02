@@ -6,7 +6,7 @@ Source: direct instructions/corrections in Content Upload, November 20, 2026. Us
 
 - Order: **Calendar → Recommended / Suza Recommends → news**. Cover international progressive/adjacent underground scenes, official monthly artist tours/promoter/venue programs. No quotas or Serbia-only guide.
 - News uses [November 27 broader editorial scope](wordpress-seo.md#broader-news-research-scope-november-27-2026): artists/labels, history, clubs, technology, regions, films/books/industry. Album filter does not exclude nonalbum topics.
-- Include [additional films for the shared guide](filmski-serijal.md#ongoing-film-discovery-and-guide-additions), including older unselected titles as review recommendations separate from fresh news, with deduplication.
+- Include [additional films for the shared guide](film-series.md#ongoing-film-discovery-and-guide-additions), including older unselected titles as review recommendations separate from fresh news, with deduplication.
 - **Music news requires clear progressive-house/accepted-Suza relevance.** Underground reputation, popularity/newness alone is insufficient. User rejected Acid Pauli / Mystic Meltdown and Time Warp Records / Rings of Light November 21 as nonprogressive; do not reoffer automatically. Not a permanent artist ban or cancellation of relevant technology news. Prefer fewer suitable topics.
 - **Music-release news: major albums only, especially vinyl/CD.** November 24 correction supersedes earlier broader album/compilation exceptions. Exclude singles, EPs, remix packs/small compilations; famous names/physical formats alone do not establish significance. Assess major album compilations by scope/editorial value, not every VA. Vinyl/CD preferred, not absolute: verify formats/date/sales phase. Withdrawn Cattáneo/Cass “Cut Across the Axis” and Return To Saturn/Paul Hazendonk “Atlas” remain excluded. Calendar, full video sets/culture/technology retain their scope.
 - **Do not publish or propose copying/rewriting third-party interviews as Suza articles.** November 24 instruction also covers saved Agoria/Balance, Quivver/Electronic Groove and Eelke Kleijn/Electronic Groove candidates. They may lead to independent primary announcements, not interview republication. Suza's own interviews remain separate.
@@ -85,7 +85,7 @@ Verify year/date, venue/city, lineup/local times, official artwork/tickets. Dedu
 
 ## Recommended / Suza Recommends
 
-For Instagram use [Recommended carousel trigger/prior-set records](video-karuseli-setova.md#website-recommended-new-carousel-after-510-sets).
+For Instagram use [Recommended carousel trigger/prior-set records](dj-set-video-carousels.md#website-recommended-new-carousel-after-510-sets).
 
 - Find full performances, preferring official artists, labels, venues/festivals/established media. Anjunadeep, Loveland, Cercle, Mixmag/DJ Mag are sources, not genre/channel quotas. Anonymous artist-vibes mixes do not replace actual artist sets.
 - Save exact title, artist/B2B lineup, direct URL/YouTube ID, channel/URL, upload date, duration, confirmed event/location/performance date, thumbnail/artwork source and concrete Suza relevance. Separate upload/performance dates; label older performances/new recordings correctly.
@@ -152,4 +152,4 @@ For existing delivery, verify `party-guide-data.json` (`events`, `periods`), `pa
 
 Official posters support lineup, but transcribe artist identities, not every physical text line: **josh & sam who are twins** is one duo, confirmed on Anjunadeep. Distinguish phase-one/final lineups. Ticket URLs do not prove availability; sold-out/inaccessible checkouts are not confirmed stock.
 
-Dated festival record/delivery status: [November 21 status](istorija-i-stanje.md#calendar-festivals-2027-prepared-november-21-2026).
+Dated festival record/delivery status: [November 21 status](history-and-status.md#calendar-festivals-2027-prepared-november-21-2026).

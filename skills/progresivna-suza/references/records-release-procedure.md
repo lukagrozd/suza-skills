@@ -2,7 +2,7 @@
 
 Saved November 24, 2026. Source: after reviewing the procedure, the user requested “Save this procedure in the Suza skill, and clearly mark what we have not yet defined as open”, repeating: **“Sales go through Proton first, Bandcamp later.”**
 
-Updated December 2, 2026 from the SUZA040 master delivery, private SoundCloud upload, Proton preparation, expense entry and promo draft, including the user’s corrections. The operational steps below were exercised in that session; release-specific results belong in the [SUZA040 brief](aktuelni-briefovi.md#suza040-andrewzvee). Open items below are not adopted deadlines, responsibilities or rules and do not block independent preparation. Saving the procedure does not authorize a new campaign, public write, sending or recurring update; apply specific authorization and current operator rules.
+Updated December 2, 2026 from the SUZA040 master delivery, private SoundCloud upload, Proton preparation, expense entry and promo draft, including the user’s corrections. The operational steps below were exercised in that session; release-specific results belong in the [SUZA040 brief](dated-briefs.md#suza040-andrewzvee). Open items below are not adopted deadlines, responsibilities or rules and do not block independent preparation. Saving the procedure does not authorize a new campaign, public write, sending or recurring update; apply specific authorization and current operator rules.
 
 ## Sequence and release record
 
@@ -10,7 +10,7 @@ Basic flow: project record and metadata → mastering → private SoundCloud pro
 
 For each release, connect catalog number, artist, exact title, tracklist with order/versions/guests/remixers, confirmed dates, Drive folder, verified bio and official profiles. Track actual status, source/evidence, gaps and next step per phase. Planned, prepared, approved, sent and publicly available are distinct.
 
-Preserve the existing Audio/Graphics/Reels folder organization. Put our content, versions and exports in a dedicated Promo Content subfolder under the [Drive rule](radni-formati.md#google-drive-delivery). Do not impose a new tracking system or duplicate spreadsheet without a task-specific need.
+Preserve the existing Audio/Graphics/Reels folder organization. Put our content, versions and exports in a dedicated Promo Content subfolder under the [Drive rule](working-formats.md#google-drive-delivery). Do not impose a new tracking system or duplicate spreadsheet without a task-specific need.
 
 ## 1. Audio and mastering
 
@@ -65,7 +65,7 @@ Check original artwork contents and actual dimensions and requested adaptations.
 5. Select the correct existing artist profile. Verify store-profile matches against reliable artist evidence; a suggested name match alone does not establish identity. Leave an uncertain mapping unresolved and record it instead of confirming the wrong profile or creating an unnecessary duplicate artist.
 6. Enter only confirmed royalty shares per track and verify the saved total is 100%. Do not reuse another release's split. Inspect existing writer/producer credits and preserve their source; do not invent legal names, rights ownership or contact details. Proton may hide an existing artist's email until signing; that is not a request to overwrite it.
 7. Add sourced liner notes: short artist introduction, exact tracklist where appropriate and confirmed mastering credit. Do not infer musical characteristics from titles. Set the release type correctly and inspect other settings without treating defaults as agreed terms.
-8. Add mastering expenses **before sending contracts**, following [Proton mastering expenses](records-prodaja-i-finansije.md#proton-mastering-expenses). In Advances & Expenses, check for existing entries, choose Create → Mastering, select Pay Back To, the specific track, engineer and confirmed USD amount. Continue to the deductions preview, inspect the affected track and artist deduction, complete the authorized confirmations, then save. Repeat for the other tracks and verify the saved expense count, overall expenses and overall deductions. Do not convert an EUR invoice by simply relabeling its amount USD. The saved invoice and the agreed Proton recoupment amount remain separate records.
+8. Add mastering expenses **before sending contracts**, following [Proton mastering expenses](records-sales-and-finances.md#proton-mastering-expenses). In Advances & Expenses, check for existing entries, choose Create → Mastering, select Pay Back To, the specific track, engineer and confirmed USD amount. Continue to the deductions preview, inspect the affected track and artist deduction, complete the authorized confirmations, then save. Repeat for the other tracks and verify the saved expense count, overall expenses and overall deductions. Do not convert an EUR invoice by simply relabeling its amount USD. The saved invoice and the agreed Proton recoupment amount remain separate records.
 
 ### Contracts, assets and scheduling
 
@@ -119,11 +119,11 @@ Use Drive lossless masters and original artwork. Complete release and track info
 
 ## 8. Sales and finances
 
-Use the existing canonical spreadsheet and [sales/finance procedure](records-prodaja-i-finansije.md). Sales tracks Proton sales/streams, Bandcamp sales converted to tracks and frozen Label Engine history. Finances tracks royalties, paid/unpaid amounts, Bandcamp revenue/fees and recorded costs.
+Use the existing canonical spreadsheet and [sales/finance procedure](records-sales-and-finances.md). Sales tracks Proton sales/streams, Bandcamp sales converted to tracks and frozen Label Engine history. Finances tracks royalties, paid/unpaid amounts, Bandcamp revenue/fees and recorded costs.
 
 Do not add currencies together, duplicate old and new all-time totals, or equate accrued revenue with money received. Do not routinely recheck Label Engine.
 
-Follow the confirmed [quarterly accounting cadence](records-prodaja-i-finansije.md#quarterly-accounting-cadence), aligned with Proton statements.
+Follow the confirmed [quarterly accounting cadence](records-sales-and-finances.md#quarterly-accounting-cadence), aligned with Proton statements.
 
 **OPEN:** artist payment/accounting calculations, cost allocation beyond explicitly confirmed Proton expenses and scope of individual release results. Do not calculate profit or liabilities from unknown agreements.
 
