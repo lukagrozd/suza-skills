@@ -10,7 +10,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC_CONTACTS = {'records@progresivnasuza.com', 'progresivnasuza@gmail.com', 'contact@cidincmastering.com'}
+PUBLIC_CONTACTS = {'records@progresivnasuza.com', 'office@progresivnasuza.com', 'progresivnasuza@gmail.com', 'contact@cidincmastering.com'}
 TEXT_SUFFIXES = {'.md', '.py', '.json', '.jsonl', '.yaml', '.yml', '.html', '.svg', '.txt', '.sh'}
 FORBIDDEN_ROOTS = {'private', 'output'}
 RULES = {
@@ -32,7 +32,7 @@ def findings(text):
             if pattern.search(line):
                 result.append((line_no, label))
         for email in EMAIL.findall(line):
-            if email not in PUBLIC_CONTACTS and not email.endswith('@progresivnasuza.com') and not email.endswith(('@example.invalid', '@example.com')):
+            if email not in PUBLIC_CONTACTS and not email.endswith(('@example.invalid', '@example.com')):
                 result.append((line_no, 'unreviewed contact address'))
     return result
 

@@ -38,6 +38,9 @@ class PrivacyTests(unittest.TestCase):
     def test_unreviewed_contact(self):
         self.rejects('test-person' + '@' + 'not-a-real-mailbox.invalid', 'unreviewed contact address')
 
+    def test_unlisted_company_contact_rejected(self):
+        self.rejects('private-colleague' + '@' + 'progresivnasuza.com', 'unreviewed contact address')
+
     def test_public_and_synthetic_contacts(self):
         self.assertEqual(privacy.findings('records@progresivnasuza.com reviewer@example.invalid'), [])
 
