@@ -6,13 +6,13 @@ Shared workflows, rules and approved examples for Progresivna Suza. This package
 
 | Skill | Scope |
 | --- | --- |
-| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared voice, brand identity, languages, accuracy, authorization and coordination of complete content packages. |
+| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared voice, brand identity, languages, source accuracy, authorization, working memory and coordination of complete content packages. |
 | [suza-records](skills/suza-records/SKILL.md) | Masters and Drive audio, Proton upload and metadata, royalties, expenses, contract preparation, private promotion, YouTube, Bandcamp, feedback and label finances. |
-| [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, host/guest tracklists and platform descriptions. |
-| [suza-editorial](skills/suza-editorial/SKILL.md) | News research, interviews, Calendar, Recommended and English/Spanish articles with WordPress and SEO preparation. |
-| [suza-social-design](skills/suza-social-design/SKILL.md) | Canva carousels, DJ set video carousels, Reels, captions, exports and authorized social publishing. |
+| [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, separate host/guest tracklists, platform descriptions, interview promotion and audio-introduction copy. |
+| [suza-editorial](skills/suza-editorial/SKILL.md) | Daily scene research, news selection, interviews, Calendar, Recommended, film discovery and English/Spanish WordPress articles with SEO and media. |
+| [suza-social-design](skills/suza-social-design/SKILL.md) | Editable Canva news/release/interview carousels, DJ set videos, mixed carousels, film posts, Reels, captions, native exports and authorized social publishing. |
 | [suza-events](skills/suza-events/SKILL.md) | Event planning, booking, hospitality, production, camping, promotion, tickets, bars and final reconciliation. |
-| [suza-web-studio](skills/suza-web-studio/SKILL.md) | Website 3.0, the internal Studio, code, CMS, hosting, archives and language integration. |
+| [suza-web-studio](skills/suza-web-studio/SKILL.md) | Website 3.0, the separate internal Studio, code, CMS, hosting, archive recovery, language integration and the boundary with the separate ID Finder project. |
 
 ## Local setup
 
@@ -27,20 +27,61 @@ Open the downloaded folder as a project in Codex. [AGENTS.md](AGENTS.md) points 
 
 Keep the entire package together: specialist skills use relative links to the shared foundation. To request a skill explicitly, provide its path, such as `skills/suza-events/SKILL.md`.
 
+Load the shared foundation and the relevant specialist, then only the references needed for the task. Already loaded skills do not need to be reopened. Read the current project record before resuming work; dated examples are guidance, not live status. The [reference map](skills/progresivna-suza/references/mapa-referenci.md) helps locate more specific material.
+
 Example requests:
 
 - “Prepare the SoundCloud descriptions for this Tales episode using the attached brief.”
 - “Prepare the promo package for this release without sending it.”
 - “Upload this release's WAV and MP3 files to Drive, then prepare Proton metadata, royalties and expenses without sending contracts.”
 - “Complete the content package for this story; keep WordPress as a draft.”
+- “Check Calendar, Recommended sets and scene news; separate verified additions from proposals.”
+- “Research another film for the existing guide and prepare its editable carousel.”
+- “Check an existing article's linked EN/ES versions without creating duplicates.”
 - “Review the event plan and identify blockers and next steps.”
 - “Reconcile the event accounts, separating cash, inventory and receivables.”
 
-## Records release workflow
+## Workflows and reference guide
+
+### Shared voice and complete content packages
+
+Speak Serbian with the user. Public copy defaults to English, and website articles have English and Spanish versions under the [editorial language rules](skills/progresivna-suza/references/wordpress-seo.md). The [voice reference](skills/progresivna-suza/references/ton-i-primeri.md) and [working formats](skills/progresivna-suza/references/radni-formati.md) preserve approved wording, original assets, credits, footers and delivery conventions.
+
+“Complete the content” connects an editable Canva design, caption and exports with a complete WordPress article, SEO fields, tags, photographs, credits and featured image. Once the article is published under the agreed authority, the workflow includes its public URL on the Facebook Page and immediately in the Community group, with both permalinks verified. A draft agreement remains a draft agreement; Instagram and paid promotion are separate. The [shared skill](skills/progresivna-suza/SKILL.md) defines the full scope.
+
+### Records releases
 
 The [release procedure](skills/progresivna-suza/references/records-release-postupak.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
 
 Final Proton scheduling/submission, delivery deadlines, store selection and exclusivity terms remain open steps. Check the current project record and service requirements before continuing; the skill does not establish that a release has been scheduled or distributed.
+
+The remaining Records references cover the [approved HTML promo email](skills/progresivna-suza/references/records-promo-email-template.md), [individual promo sending and copy](skills/progresivna-suza/references/suza-records.md), [YouTube uploads](skills/progresivna-suza/references/records-youtube.md), [feedback collection and graphics](skills/progresivna-suza/references/records-promo-feedback.md), [later Bandcamp publication](skills/progresivna-suza/references/records-bandcamp.md) and [sales, royalties and finances](skills/progresivna-suza/references/records-prodaja-i-finansije.md). Label finances and event finances have separate workflows.
+
+### Progressive Tales
+
+The [Tales procedure](skills/progresivna-suza/references/progressive-tales.md) preserves separate host and guest roles, biographies, exact tracklist order and mix versions. It covers one SoundCloud description per mix, a combined YouTube description with separate sections, announcements, interview and tracklist captions, and short audio-introduction scripts. A website podcast article and Story are not automatic parts of the standard package; the guest interview is a distinct format. Use the current episode brief for dates, artists and materials.
+
+### Editorial research, Calendar and Recommended
+
+[Suza Search](skills/progresivna-suza/references/calendar-i-recommended.md) covers Calendar, Recommended sets and scene news, with primary-source verification, freshness checks, deduplication and saved continuation records. Calendar takes priority, while each full scan still investigates all three areas. Existing refresh authority and news-review status are documented there; installing the skill does not create or enable an automation.
+
+The [WordPress and SEO reference](skills/progresivna-suza/references/wordpress-seo.md) covers broad scene research, significant progressive albums, clubs, artists/labels, regional stories, culture and DJ/audio technology, plus original EN/ES articles, linked translations, media and public verification. It distinguishes ordinary Calendar gigs from news and excludes rewriting third-party interviews as Suza's own. [Suza interviews and Rewrite Desk](skills/progresivna-suza/references/intervjui-i-rewrite.md) have their own source, wording and supporting audio/video rules.
+
+The [film-series reference](skills/progresivna-suza/references/filmski-serijal.md) connects ongoing discovery with the existing shared EN/ES guide and separate film carousels. Older films can be new recommendations without being called new releases. Candidate selection, guide updates and publication are separate stages.
+
+### Social design and video
+
+Use the appropriate reference for [editorial/news carousels](skills/progresivna-suza/references/urednicki-canva-karuseli.md), [DJ set video carousels](skills/progresivna-suza/references/video-karuseli-setova.md), or [mixed carousels and visual direction](skills/progresivna-suza/references/vizuelni-identitet-i-video.md). These cover narrative, authentic HQ media, visible photographer credits, original logos, layout, editable Canva delivery and native export checks. A preview or contact sheet is not a final export, and a still-image review does not verify video playback. [Facebook distribution](skills/progresivna-suza/references/kanali-i-spoljni-izvori.md) includes active Page identity, link-preview checks and separate Page/group results.
+
+### Events and event finances
+
+The [event source map](skills/suza-events/references/event-sources.md) identifies the four historical operations/finance spreadsheets and review limits for Turija 2022 and Avanturija 2023. [Event operations](skills/suza-events/references/event-operations.md) covers tasks, owners, dependencies, booking, hospitality, production, camping, entrance, staff and partners. [Event finances](skills/suza-events/references/event-finances.md) covers funding, costs, tickets, cash flow, bar stock and final reconciliation. Use current evidence for a new edition; historical suppliers, prices and responsibilities are not automatically renewed agreements.
+
+### Website, Studio and archives
+
+[Website 3.0](skills/progresivna-suza/references/website-3-0.md) records design/navigation decisions, listening and video archives, artist profiles, hosting and technical continuation. Keep the public website and internal Studio separate, and check the actual code and environment before implementation or deployment.
+
+The [archive and language procedure](skills/progresivna-suza/references/arhiva-jezici-i-id-finder.md) covers recovery without duplicates, preservation of original authors/dates/URLs/media, linked real EN/ES translations and public checks after cache changes. ID Finder belongs to a separate project and must not be restored into Suza's archive. Recorded migration counts and prototype snapshots are dated evidence, not promises about the current live site.
 
 ## Sources, access and status
 
@@ -61,9 +102,12 @@ Prepared, approved, saved, sent and published are distinct states. The specific 
 | `skills/<name>/agents/openai.yaml` | Display name, description and example invocation. |
 | `skills/progresivna-suza/references/` | Shared rules, voice, formats, examples and dated context. |
 | `skills/progresivna-suza/assets/` | Shared approved visual and other assets. |
+| `skills/progresivna-suza/scripts/` | Package validation tools. |
 | `skills/suza-events/references/` | Event sources, operational workflow and finances. |
 
 Maintain each shared rule in one place, in its relevant reference. Update domain-specific workflows within their own area. Record the date and source of each confirmed decision; a proposal is not an adopted rule. Keep live status in the relevant project record. This repository is public: keep private promo tokens, financial terms, invoice details, recipient lists, voucher codes and credentials in private operational sources or local project records, and omit them from public commits.
+
+Save accepted copy in the [examples library](skills/progresivna-suza/references/primeri-i-korekcije.md), dated context in the relevant brief, and continuation pointers in [history and status](skills/progresivna-suza/references/istorija-i-stanje.md). Confirm acceptance and publication separately. Public snapshots may deliberately omit private operational details; do not infer that an omitted task is unfinished.
 
 ## Validation and updates
 
