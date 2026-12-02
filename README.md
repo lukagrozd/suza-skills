@@ -7,7 +7,7 @@ Shared workflows, rules and approved examples for Progresivna Suza. This package
 | Skill | Scope |
 | --- | --- |
 | [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared voice, brand identity, languages, accuracy, authorization and coordination of complete content packages. |
-| [suza-records](skills/suza-records/SKILL.md) | Masters, metadata, Proton, private promotion, YouTube, Bandcamp, feedback and label finances. |
+| [suza-records](skills/suza-records/SKILL.md) | Masters and Drive audio, Proton upload and metadata, royalties, expenses, contract preparation, private promotion, YouTube, Bandcamp, feedback and label finances. |
 | [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, host/guest tracklists and platform descriptions. |
 | [suza-editorial](skills/suza-editorial/SKILL.md) | News research, interviews, Calendar, Recommended and English/Spanish articles with WordPress and SEO preparation. |
 | [suza-social-design](skills/suza-social-design/SKILL.md) | Canva carousels, DJ set video carousels, Reels, captions, exports and authorized social publishing. |
@@ -16,7 +16,7 @@ Shared workflows, rules and approved examples for Progresivna Suza. This package
 
 ## Local setup
 
-You need Git and access to this private repository. Tasks involving external services also require the appropriate accounts and permissions.
+You need Git to clone this public repository. Tasks involving external services also require the appropriate accounts and permissions.
 
 ```bash
 git clone https://github.com/lukagrozd/suza-skills.git
@@ -31,9 +31,16 @@ Example requests:
 
 - “Prepare the SoundCloud descriptions for this Tales episode using the attached brief.”
 - “Prepare the promo package for this release without sending it.”
+- “Upload this release's WAV and MP3 files to Drive, then prepare Proton metadata, royalties and expenses without sending contracts.”
 - “Complete the content package for this story; keep WordPress as a draft.”
 - “Review the event plan and identify blockers and next steps.”
 - “Reconcile the event accounts, separating cash, inventory and receivables.”
+
+## Records release workflow
+
+The [release procedure](skills/progresivna-suza/references/records-release-postupak.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
+
+Final Proton scheduling/submission, delivery deadlines, store selection and exclusivity terms remain open steps. Check the current project record and service requirements before continuing; the skill does not establish that a release has been scheduled or distributed.
 
 ## Sources, access and status
 
@@ -56,7 +63,7 @@ Prepared, approved, saved, sent and published are distinct states. The specific 
 | `skills/progresivna-suza/assets/` | Shared approved visual and other assets. |
 | `skills/suza-events/references/` | Event sources, operational workflow and finances. |
 
-Maintain each shared rule in one place, in its relevant reference. Update domain-specific workflows within their own area. Record the date and source of each confirmed decision; a proposal is not an adopted rule. Keep live status in the relevant project record. Store private lists, voucher codes and credentials in the appropriate operational sources.
+Maintain each shared rule in one place, in its relevant reference. Update domain-specific workflows within their own area. Record the date and source of each confirmed decision; a proposal is not an adopted rule. Keep live status in the relevant project record. This repository is public: keep private promo tokens, financial terms, invoice details, recipient lists, voucher codes and credentials in private operational sources or local project records, and omit them from public commits.
 
 ## Validation and updates
 
@@ -80,12 +87,14 @@ After editing and successful validation, review, commit and push the changes:
 
 ```bash
 git diff -- AGENTS.md README.md skills/
-git add AGENTS.md README.md skills/
+git add --patch -- AGENTS.md README.md skills/
+git diff --cached --check
+git diff --cached
 git diff --cached --stat
 git commit -m "Update Suza skills"
 git push
 ```
 
-Stage only files belonging to the skills package. If you have local changes or Git reports a conflict, reconcile those changes first instead of overwriting them with a force push. For parallel team work, use a separate branch and a pull request.
+Stage only reviewed changes belonging to the skills package. Inspect the full staged diff for private operational data before committing; a local working copy may contain details that must not enter the public repository. If you have local changes or Git reports a conflict, reconcile those changes first instead of overwriting them with a force push. For parallel team work, use a separate branch and a pull request.
 
 Other team members get the new version with `git pull --ff-only`. Changes to a separately installed ChatGPT copy of a skill do not automatically update this repository, and a local commit does not automatically update that installed copy.

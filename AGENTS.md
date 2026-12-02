@@ -3,7 +3,7 @@
 For Suza tasks, use the local skills in `skills/`. If a skill is already loaded, do not reload it or restart the selection loop.
 
 - `skills/progresivna-suza/SKILL.md`: shared rules, voice and coordination of complete content packages.
-- `skills/suza-records/SKILL.md`: releases, distribution, private promotion, catalog and finances.
+- `skills/suza-records/SKILL.md`: masters and Drive audio, Proton upload and metadata, royalties, expenses, contract preparation, private promotion, catalog and finances. Follow its linked release procedure for operational steps; final scheduling/submission remains an open workflow.
 - `skills/suza-tales/SKILL.md`: episodes, tracklists and platform descriptions.
 - `skills/suza-editorial/SKILL.md`: research, articles, interviews, Calendar, Recommended and WordPress/SEO.
 - `skills/suza-social-design/SKILL.md`: Canva, video carousels, captions and social channels.
