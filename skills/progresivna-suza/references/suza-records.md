@@ -29,6 +29,18 @@ Confirmed mastering contact: **Henri Hurtig / Cid Inc**, `contact@cidincmasterin
 
 At the user's request, Studio calculates preorder as 14 days before release. This is an app default; the actual SoundSystem/Beatport date takes precedence in public copy. Final audio and artwork may be needed for a task even though removed as general UI fields.
 
+### Private SoundCloud promo
+
+Saved December 2, 2026, from the SUZA040 upload and the user's corrections: “zanr je custom progresive house”, then “nije enabled download”.
+
+- Set the EP and each individual track's **Genre → Custom → Progressive House**. A Progressive House tag alongside the standard House genre does not satisfy this preference.
+- A private Records promo intended for listening and downloading needs **Permissions → Enable direct downloads** on every track, so recipients of the secret link can download the original uploaded WAV. Apply within the authorized campaign scope; this SUZA040 instruction does not authorize sending or public publication.
+- Keep the EP and all tracks private. Obtain the actual secret link through Share, including its `/s-…` token. Keep premasters separate from final-master promos.
+- Fill exact artist spelling, catalog number, track names/versions/order, EP type, genre, label, sourced description and confirmed mastering credit. Preserve the shared footer. Do not invent artwork, purchase links, ISRC, publisher, composer or rights information. If SoundCloud requires a release date to save an EP edit, use the release's verified project date.
+- Save and reopen each track's editor to verify **Custom Genre: Progressive House** and checked **Enable direct downloads**. In the December 2 browser session, DOM fill/check operations sometimes left the saved value unchanged. Native input/clicks worked; leave the text field before saving and verify persisted values rather than relying on a successful tool call. Verify checkbox state after saving, separately for all tracks.
+
+The [SUZA040 brief](aktuelni-briefovi.md#suza040-andrewzvee) contains release-specific notes and the location of private continuation records.
+
 ### Promo email
 
 Agreed in the SUZA039 conversation November 10, 2026; saved in the skill November 11 at the user's request.

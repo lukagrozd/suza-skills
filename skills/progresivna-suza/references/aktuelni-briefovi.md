@@ -85,6 +85,12 @@ From “Review Suza Records 035–050”, November 9, reviewed November 12: file
 
 Available history shows title correction, Instagram variant and started Story adaptation; the complete set/final visual review are unconfirmed. UI work suffered errors. Do not call planned Story/video/YouTube variants finished.
 
+## SUZA040: AndrewzVee
+
+Updated December 2, 2026. The release procedure learned during this session is saved in [Records release procedure](records-release-postupak.md). Luka prepares the artwork; the final EP title is awaited from the artist. The final title is required for sending contracts; artwork may follow later.
+
+Private release links, audio verification, financial terms, invoice details, draft IDs and current service statuses are retained in the local project record `output/suza040/status.json` and supporting files. They are intentionally omitted from this public skill snapshot. Read the current private record before resuming operational work; the public skill does not establish upload, sending or distribution status.
+
 ## Progressive Tales 282
 
 From “Announce Progressive Tales 282”, November 11–12, 2026. User supplied **November 14**, **John 00 Fleming**, **Igor D.**, then specified premieres on Suza's **YouTube and SoundCloud**. Prepared copy explicitly approved November 12 names John guest and Igor host. No time supplied. Year follows conversation date.

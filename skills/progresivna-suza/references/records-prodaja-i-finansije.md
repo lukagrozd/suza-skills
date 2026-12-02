@@ -57,3 +57,9 @@ Dated control totals, not permanent targets: Proton through November 22, 2026 **
 - These are dated results, not fixed values for future Proton/Bandcamp reports. Only Label Engine remains frozen by user instruction.
 
 Saving this procedure does not authorize automatic/periodic updates. When the user requests the next refresh, change only requested tabs and verify native readback/appearance.
+
+## Proton mastering expenses
+
+Direct user instruction, December 2, 2026: when entering mastering expenses for each track, check both “I can provide proof of payment for this expense upon request” and “I have read, understood, and agree with Proton's Expense Guidelines”. The user explicitly confirmed that proof of payment can be supplied and requested that the same question not be repeated for every track. Apply this standing instruction within the authorized expense task; any mandatory action-time confirmation still applies.
+
+Use the confirmed USD amount per track, select the correct track and engineer, and verify the saved expense total and artist deductions. Keep the original invoice currency separate; an expense entry does not itself verify or execute a payment. Release-specific amounts belong in the private project record, not in defaults for future releases.
