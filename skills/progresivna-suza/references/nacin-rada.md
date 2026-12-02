@@ -36,6 +36,12 @@ Change voice and identity in shared references. Change a specific procedure in i
 
 For private source aliases, public snapshots, workflow maturity and checks, follow [package quality](package-quality.md). Keep one current private project record; the public brief/history indexes are continuation pointers, not a parallel status database.
 
+### Publish the latest skill version
+
+Standing user instruction, December 2, 2026: after completing changes to this Suza skills package, run the package checks, review the public diff, commit the relevant changes and push the latest version to its configured GitHub repository. Do not stop at a local edit or ask Luka to repeat permission for that routine push. Verify the push and report its result; resolve ordinary conflicts without overwriting others' work or force-pushing.
+
+This authorization covers the Suza skill package, including its README, AGENTS and validation files. Keep private operational records excluded, stage only the task's relevant changes, and follow any newer user restriction. It does not authorize publication of release audio, contracts, emails, website changes or unrelated repositories, and does not transfer another operator's account permissions.
+
 ## Moving to another computer
 
 The repository contains AGENTS.md, seven skills, shared references and assets. Open the entire local copy as a Codex project. Do not move an individual specialist skill without the shared foundation.

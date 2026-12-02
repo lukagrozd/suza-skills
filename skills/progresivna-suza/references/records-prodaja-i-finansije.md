@@ -51,7 +51,11 @@ Dated control totals belong in the private finance record; compare new results w
 
 Statement amounts, corrections and payout history were moved to the private finance record. Preserve their original dates and verification limits; retrieve them before a reconciliation.
 
-Saving this procedure does not authorize automatic/periodic updates. When the user requests the next refresh, change only requested tabs and verify native readback/appearance.
+## Quarterly accounting cadence
+
+Direct user clarification, December 2, 2026: carry out label accounting every three months, aligned with the arrival of Proton's quarterly statements. Once the relevant statement is available, reconcile that reported quarter and update the existing canonical Google Sheets records for the label, releases and artists using confirmed agreements. Record the statement period and source, distinguish reported royalties, recoupable expenses, amounts due and actual payments, and verify saved values and formulas.
+
+Use the actual statement period and availability rather than inventing a fixed arrival date. A missing statement is pending evidence, not zero revenue. This establishes the accounting cadence; exact artist settlement calculations and payment execution still require their confirmed terms. It does not itself create a reminder, automation or payment instruction. For each authorized update, change only the relevant existing tabs and verify native readback/appearance.
 
 ## Proton mastering expenses
 

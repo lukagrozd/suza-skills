@@ -11,7 +11,7 @@ Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its contex
 
 ## Inputs and scope
 
-For a release, find the catalog number, artist, title, tracklist, confirmed dates and existing Sheets/Drive project record. For finances, obtain source reports and period; for promotion, the current list, private link and authorization for that campaign.
+For a release, start from the existing canonical Google Sheets release record, then find its catalog number, artist, title, tracklist, confirmed dates and linked Drive materials. The table remains the main starting point for subsequent metadata use; follow the release procedure for importing Proton-assigned UPC/ISRC codes. For finances, obtain source reports and period; for promotion, the current list, private link and authorization for that campaign.
 
 ## Workflow
 

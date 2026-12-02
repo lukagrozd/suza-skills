@@ -38,7 +38,15 @@ A sent mastering request does not establish delivered or approved mastering. **O
 
 ## 2. Metadata and artwork
 
-Reconcile artist names, title, catalog number, track names/versions/order, guests, writers, remixers and confirmed credits. Link assigned UPC and ISRC codes to the exact track version. Record confirmed dates, preorder and any exclusivity.
+Start from the existing canonical Google Sheets release table. Reconcile artist names, title, catalog number, track names/versions/order, guests, writers, remixers and confirmed credits. Record confirmed dates, preorder and any exclusivity.
+
+### UPC and ISRC: Proton to Google Sheets
+
+Direct user clarification, December 2, 2026: UPC and ISRC codes are available on Proton, where they can be checked and downloaded. Proton is the source for these assigned identifiers; the existing Google Sheets table remains the central starting point and reusable metadata record for all later release work.
+
+When the codes are assigned, open the correct Proton release, verify the release UPC and each track/version's ISRC, and download the available code/metadata export. Enter the verified codes into the corresponding existing release/track rows in Google Sheets, preserving exact values and leading zeros. Read back the saved cells to confirm correct mapping and formatting. Use the table's confirmed values for later platform metadata, promotion and reporting; reconcile any discrepancy with Proton before propagating it. Do not create another catalog or invent missing identifiers.
+
+This clarification establishes the source and recording workflow. The exact current Proton export controls still need to be observed during execution; it does not establish that codes for an unfinished release have already been assigned, downloaded or entered.
 
 Check original artwork contents and actual dimensions and requested adaptations. Resolve discrepancies between spreadsheet, artwork and Proton using confirmed sources and keep a note; do not propagate them unnoticed or independently rewrite every source. Known examples/exceptions are in the [Bandcamp reference](records-bandcamp.md).
 
@@ -115,7 +123,9 @@ Use the existing canonical spreadsheet and [sales/finance procedure](records-pro
 
 Do not add currencies together, duplicate old and new all-time totals, or equate accrued revenue with money received. Do not routinely recheck Label Engine.
 
-**OPEN:** update cadence, artist payment/accounting calculations, cost allocation beyond explicitly confirmed Proton expenses and scope of individual release results. Do not calculate profit or liabilities from unknown agreements.
+Follow the confirmed [quarterly accounting cadence](records-prodaja-i-finansije.md#quarterly-accounting-cadence), aligned with Proton statements.
+
+**OPEN:** artist payment/accounting calculations, cost allocation beyond explicitly confirmed Proton expenses and scope of individual release results. Do not calculate profit or liabilities from unknown agreements.
 
 ## Priorities for completing the procedure
 
