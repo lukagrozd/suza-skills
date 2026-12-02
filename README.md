@@ -87,7 +87,7 @@ The [archive and language procedure](skills/progresivna-suza/references/arhiva-j
 
 Google Sheets and Drive remain the operational sources for data and files. A skill describes the workflow and format; it does not automatically grant access to spreadsheets, Canva, WordPress, email or other services. Each team member connects their own accounts and uses their assigned permissions.
 
-The repository includes workflow references and assets. Some historical project records, audio files, website source code and publication evidence remain in the working project or Drive. Their absence here does not mean the work was never completed; find the current source before continuing a specific task.
+The repository includes workflow references and assets. Private project records, source registries, audio files, website source code and publication evidence remain in the working project or private connected sources. Their absence here does not mean the work was never completed; find the current source before continuing a specific task.
 
 The event references come from the operational and financial spreadsheets for Turija 2022 and Avanturija 2023. They preserve the source structure and the limits of the review. Historical prices, availability, assignments and agreements are not confirmations for a new edition. This package does not constitute an audit of the historical financial results.
 
@@ -102,24 +102,44 @@ Prepared, approved, saved, sent and published are distinct states. The specific 
 | `skills/<name>/agents/openai.yaml` | Display name, description and example invocation. |
 | `skills/progresivna-suza/references/` | Shared rules, voice, formats, examples and dated context. |
 | `skills/progresivna-suza/assets/` | Shared approved visual and other assets. |
-| `skills/progresivna-suza/scripts/` | Package validation tools. |
+| `skills/progresivna-suza/scripts/` | Skill metadata and package-link validation. |
+| `scripts/` | Publication privacy checks, staged/committed snapshot checks and scenario-catalog validation. |
+| `tests/` | Synthetic behavioral scenarios, review instructions and automated regression tests. |
+| `.githooks/` / `.github/workflows/` | Local commit/push guards and clean-checkout GitHub Actions checks. |
 | `skills/suza-events/references/` | Event sources, operational workflow and finances. |
 
 Maintain each shared rule in one place, in its relevant reference. Update domain-specific workflows within their own area. Record the date and source of each confirmed decision; a proposal is not an adopted rule. Keep live status in the relevant project record. This repository is public: keep private promo tokens, financial terms, invoice details, recipient lists, voucher codes and credentials in private operational sources or local project records, and omit them from public commits.
+
+Private originals were preserved locally during the December 2 migration under ignored `private/package-migration-2026-12-02/`. Public `source-NNNN` aliases resolve through its private registry. Detailed briefs/history now remain private, while public indexes preserve section anchors. A new clone does not include this registry: locate or privately transfer the required source before resuming operations. Keep one current private project record rather than maintaining a private variant of a tracked skill file. See [package quality and workflow maturity](skills/progresivna-suza/references/package-quality.md) for retrieval and verification limits.
+
+Removing data from the current version does not erase earlier public Git history. This migration did not rewrite history or rotate links. Privacy checks also do not establish that old published data has been removed from other copies.
 
 Save accepted copy in the [examples library](skills/progresivna-suza/references/primeri-i-korekcije.md), dated context in the relevant brief, and continuation pointers in [history and status](skills/progresivna-suza/references/istorija-i-stanje.md). Confirm acceptance and publication separately. Public snapshots may deliberately omit private operational details; do not infer that an omitted task is unfinished.
 
 ## Validation and updates
 
-Validation requires Python 3. The validator uses PyYAML when available, or Ruby with its standard YAML library as a fallback.
+Use Python 3.12 or newer for the complete publication check and regression suite. The skill validator uses PyYAML when available, or Ruby's standard YAML library as a fallback. GitHub Actions uses Python 3.13 and a pinned PyYAML dependency.
 
-From the repository root, run:
+From the repository root:
 
 ```bash
 python3 skills/progresivna-suza/scripts/validate_skills.py
+python3 scripts/check_scenarios.py
+python3 -m unittest discover -s tests -p 'test_*.py'
+python3 scripts/check_publication.py
 ```
 
-The check covers all seven skills, their YAML metadata and local links to files and sections. It does not verify service access, the quality of a particular draft or successful publication. Before saving a change, also check its behavior on a relevant task.
+Checks cover all seven skill entrypoints, YAML/UI metadata, local links including README/AGENTS, scenario coverage and public tracked text. Privacy errors report locations/categories without echoing matched values. The scanner rejects private links, source URLs, mailbox identifiers, unreviewed contacts, credential-like values and financial amounts. Narrow reviewed exceptions are bound to an exact line hash; changing the content invalidates the exception. Binary media and contextual confidentiality still need manual review.
+
+The [14 dry-run scenarios](tests/scenarios.json) cover routing, incomplete metadata, task boundaries, private continuation and authorization. [Review instructions](tests/README.md) explain how to capture actual agent responses and score required/forbidden behavior privately. Checking scenario definitions is not a behavioral pass. The migration added scenarios and ran automated regression tests; it did not perform independent fresh-agent or live-service evaluations.
+
+To enable the bundled guards in each clone, inspect any existing custom hooks first, then set:
+
+```bash
+git config --local core.hooksPath .githooks
+```
+
+The commit guard validates the exact staged snapshot. The push guard validates each nondeleted commit tip being pushed. GitHub Actions repeats checks from the public checkout. These snapshot checks do not scan or rewrite older history, and are not branch protection rules. Keep the full staged diff review as part of publication.
 
 Before starting new work, get the latest version when you have no uncommitted local changes:
 
@@ -133,6 +153,7 @@ After editing and successful validation, review, commit and push the changes:
 git diff -- AGENTS.md README.md skills/
 git add --patch -- AGENTS.md README.md skills/
 git diff --cached --check
+python3 scripts/check_publication.py --staged
 git diff --cached
 git diff --cached --stat
 git commit -m "Update Suza skills"

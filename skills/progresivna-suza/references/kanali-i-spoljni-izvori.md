@@ -15,7 +15,7 @@ Initial review October 2, 2026; Facebook access/publication updated November 16.
 | [Bandcamp](https://progresivnasuza.bandcamp.com/) | Visible historical SUZA001–021 catalog with gaps, not proof later releases do not exist. First releases/Vortex pages opened. |
 | [Beatport Suza Records](https://www.beatport.com/label/suza-records/101125) | Browser showed label and newer Digital Dream, Solaris, Suzas, Sonic Passage, Leaving the Lights and others. Featured page reviewed, not all details/chart history. Store “HYPE” badge is not editorial guidance. |
 
-[Facebook Party Guide permalink](https://www.facebook.com/progsuza/posts/pfbid0R9hhbqJzxpWE93eSZi1pomyeEdyH5XUiFNhuUQZmHpA831uUZN9NckvQoU6DmFfBl) uses the Instagram sample's same short selection/save-the-dates caption: one text on two platforms, not independent voice rules. Partially visible [Follow the Rabbit Reel](https://www.facebook.com/reel/1715636729519937/) announces interesting records; full caption/final series name unconfirmed.
+[Facebook Party Guide permalink](https://www.facebook.com/progsuza/posts/pfbid0R9hhbqJzxpWE93eSZi1pomyeEdyH5XUiFNhuUQZmHpA831uUZN9NckvQoU6DmFfBl) uses the Instagram sample's same short selection/save-the-dates caption: one text on two platforms, not independent voice rules. Partially visible [Follow the Rabbit Reel](https://www.facebook.com/reel/PRIVATE_MESSAGE_ID/) announces interesting records; full caption/final series name unconfirmed.
 
 ## Facebook: article publication on Page and group
 

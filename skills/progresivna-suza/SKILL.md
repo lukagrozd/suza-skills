@@ -50,6 +50,8 @@ Shared references and assets remain in this folder. Event procedures and 2022/20
 - [History and status](references/istorija-i-stanje.md): resume specific work, then check the current project record.
 - [Detailed reference map](references/mapa-referenci.md): precise legacy cases and saved sections.
 
+- [Package quality and private records](references/package-quality.md): public/private separation, workflow maturity and regression checks.
+
 ## Maintain memory
 
 When the user asks to save a rule, edit the relevant voice or format reference. Record the date and source; replace or clearly mark superseded instructions. Do not duplicate a general rule across files.

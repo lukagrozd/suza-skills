@@ -72,7 +72,7 @@ For visual/video guidance, use the [dedicated reference](vizuelni-identitet-i-vi
 
 ## Promo rate card as a working proposal
 
-From “Promo rates for Progresivna Suza”, October 8, 2026, reviewed November 12. The user requested indicative prices and a full list. Assistant proposal: three Stories €25; feed/carousel plus one Story €50; Reel plus two Stories €75; release package with Reel, feed and three Stories €110; two such release packages monthly €190. At the user's question, “frame” was clarified as one Story post.
+The historical proposal and its unapproved amounts are preserved in the private migration originals for this reference. They are not a public price list.
 
 These are not adopted rates, a sent offer or evidence of package sales. The proposal assumed artist/label-supplied materials and included copy, simple adaptation, scheduling and statistics; design from scratch and complex editing cost extra. Do not promise views, listens or sales from this historical proposal. Screenshot statistics then are not current reach.
 

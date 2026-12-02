@@ -4,7 +4,7 @@ Saved November 28, 2026 at the user's “Update the skill” request after suppl
 
 ## Avanturija 2023 operations
 
-https://docs.google.com/spreadsheets/d/1h80bxKaGsv7d54OB20oF8RCOiI1fB9mhiuGM_E4hYTg/edit
+`PRIVATE_SOURCE_0022`
 
 Title: AVANTURIJA23 - by Progresivna SUZA. Reviewed metadata and first 35 rows of all 12 tabs. Actual tab names below remain unchanged for source lookup.
 
@@ -25,7 +25,7 @@ Title: AVANTURIJA23 - by Progresivna SUZA. Reviewed metadata and first 35 rows o
 
 ## Turija 2022 operations
 
-https://docs.google.com/spreadsheets/d/1-QIuCUpngMhZ6bf9MUEzq1G43WpKreCG31GeY8Gbqu0/edit
+`PRIVATE_SOURCE_0023`
 
 Title: TURIJA22 - by Progresivna SUZA. Reviewed metadata and first 40 rows of all seven tabs.
 
@@ -41,7 +41,7 @@ Title: TURIJA22 - by Progresivna SUZA. Reviewed metadata and first 40 rows of al
 
 ## Avanturija 2023 finances
 
-https://docs.google.com/spreadsheets/d/10x4jOT6U9kCSLPwWZpElfYD2ZXHVmzooyIq1XLXD9AI/edit
+`PRIVATE_SOURCE_0024`
 
 Title: AVANTURIJA23 - Finansije. Reviewed metadata and first 55 rows of all four tabs.
 
@@ -52,7 +52,7 @@ Title: AVANTURIJA23 - Finansije. Reviewed metadata and first 55 rows of all four
 
 ## Turija 2022 finances
 
-https://docs.google.com/spreadsheets/d/1kYEtQrpt90nt0XBfHXhQhL28zTLbZLEHF4CYM3I1EnA/edit
+`PRIVATE_SOURCE_0025`
 
 Title: TURIJA22 - Finansije. Reviewed metadata and first 55 rows of all three tabs.
 

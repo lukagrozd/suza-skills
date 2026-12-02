@@ -11,3 +11,5 @@ For Suza tasks, use the local skills in `skills/`. If a skill is already loaded,
 - `skills/suza-web-studio/SKILL.md`: Website 3.0, internal Studio and technical archive.
 
 Load the shared foundation and only the relevant domain. Shared references and assets stay in `skills/progresivna-suza/`; event procedures and the map of four historical spreadsheets are in `skills/suza-events/references/`. Keep one source for each rule. To resume specific work, check its current project record; a dated example is not live status. Respect the scope and authorization in the user's request and shared rules.
+
+For private source aliases, current project records, workflow maturity and pre-publication checks, follow `skills/progresivna-suza/references/package-quality.md`. Public brief/history indexes are not live operational records.

@@ -7,7 +7,7 @@ description: Prepare Suza Records releases, distribution, private promotion, cat
 
 ## Shared foundation
 
-Before working, load the [shared Suza rules](../progresivna-suza/SKILL.md) and their context; for writing, also load the voice reference. Return here for the domain workflow without restarting skill selection. Resolve relative paths from the file's real directory (realpath), including when opened through a symbolic link. Shared references and assets require these skills to stay together in the Suza project. Read the [shared workflow](../progresivna-suza/references/nacin-rada.md) too.
+Load the [shared foundation](../progresivna-suza/SKILL.md) and follow its context, voice and [workflow](../progresivna-suza/references/nacin-rada.md) routing. Then use this domain procedure. Keep the full package together and resolve links from the skill’s real directory; do not restart selection when the foundation is already loaded.
 
 ## Inputs and scope
 

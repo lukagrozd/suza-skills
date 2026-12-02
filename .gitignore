@@ -1,0 +1,8 @@
+/private/
+/output/
+/SUZA*-*
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store

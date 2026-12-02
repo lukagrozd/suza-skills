@@ -153,7 +153,7 @@ Approved copy examples; Instagram publication unconfirmed. Apply [Progressive Ta
 
 ## PT281 platform descriptions
 
-From “Editing the season description”, ChatGPT ID `6aca37d5-0e9c-83eb-b2c3-598e53c67aac`, October 10, 2026. After shared YouTube/separate SoundCloud descriptions, user asked to remember the style as a Suza skill. Reviewed November 12. Short accepted excerpts retained without duplicating full tracklists. Publication unconfirmed.
+From “Editing the season description”, ChatGPT ID `PRIVATE_RECORD_ID`, October 10, 2026. After shared YouTube/separate SoundCloud descriptions, user asked to remember the style as a Suza skill. Reviewed November 12. Short accepted excerpts retained without duplicating full tracklists. Publication unconfirmed.
 
 Shared introduction:
 
@@ -199,7 +199,7 @@ Saved November 13, 2026. For Mirrorball Sleaze, user requested more-content-on-w
 
 ## Mastering email to Henri: SUZA040
 
-Saved at the user's request November 24, 2026. User supplied next-EP private link, reviewed draft, said “Send”, then “Add as a skill”. Sent to `contact@cidincmastering.com`, Gmail ID `1a20d418413a072c`, confirmed `SENT`. Not proof mastering is complete.
+Saved at the user's request November 24, 2026. User supplied next-EP private link, reviewed draft, said “Send”, then “Add as a skill”. Sent to `contact@cidincmastering.com`, Gmail ID `PRIVATE_MESSAGE_ID`, confirmed `SENT`. Not proof mastering is complete.
 
 **Subject:** SUZA040 Mastering
 
@@ -209,7 +209,7 @@ Saved at the user's request November 24, 2026. User supplied next-EP private lin
 >
 > Sending over our next EP, SUZA040, for mastering:
 >
-> [SoundCloud link](https://soundcloud.com/progresivnasuza/sets/suza040-andrewzvee-ep/s-yBwXTkRp3ui)
+> SoundCloud link (private source `source-0013`)
 >
 > Let me know when you’d be able to fit it in.
 >

@@ -40,7 +40,7 @@ Source: this session, Safari YouTube Studio and public [Beatport page](https://w
 
 All three have completed titles, descriptions, tags, corresponding thumbnails and saved ID Hunter invitations marked Pending acceptance.
 
-**Collaboration link Studio returned for all three invitations:** https://studio.youtube.com/channel/UCHvfBFcHuk8Pc_-eHNs_ojQ/collaboration/UCsLF_CW-nbexHO001roRMnw
+**Collaboration link Studio returned for all three invitations:** `PRIVATE_SOURCE_0017`
 
 **Playlist:** `[SUZA039] Audiologs - The Moon & the Sun EP`. Studio confirmed **3 videos**, visibility **Private**. The requested Public confirmation had no answer before the skill update request. Do not treat it as approval.
 

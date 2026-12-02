@@ -35,7 +35,7 @@ Before a campaign, send tests only to explicitly approved addresses. After desig
 
 TEST v2 sent November 24, 2026, From `Suza Records <records@progresivnasuza.com>`, with verified SENT status:
 
-- Luka, `macak89@gmail.com`: Gmail message ID `1a20f595d9c77413`. Original Records logo, mobile fonts and dark-display protection. The user then said “Excellent, send it to Aleksandar too.”
-- Aleksandar, `amarkovicaca86@gmail.com`: Gmail message ID `1a20f5a2668beddd`, same design with his greeting. After sending, the user explicitly requested saving the template.
+- Luka, `PRIVATE_CONTACT`: Gmail message ID `PRIVATE_MESSAGE_ID`. Original Records logo, mobile fonts and dark-display protection. The user then said “Excellent, send it to Aleksandar too.”
+- Aleksandar, `PRIVATE_CONTACT`: Gmail message ID `PRIVATE_MESSAGE_ID`, same design with his greeting. After sending, the user explicitly requested saving the template.
 
 Local record/log: `output/records-email-preview/suza-brand/`, including `test-sends-2026-11-24.json`. This does not confirm Aleksandar read it or guarantee universal dark rendering.

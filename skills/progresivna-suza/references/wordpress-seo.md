@@ -140,7 +140,7 @@ Direct November 12 instruction: always follow latest Google guidance/optimize ev
 
 ### Interpreting requests to enter prepared articles
 
-User correction November 20, chat `01a1e666-98be-7bf2-a7e7-3186263e6646`, Innerbloom XI: after prepared copy, requested entering WP, asked why absent from Home, then explicitly instructed publication. In this workflow, asking to enter/post an already prepared article in WP means public publication/visibility unless draft, prepublication review or manual edits are requested. Do not stop at draft/re-ask where scope is approved. Topic selection/writing alone does not imply website writes. Website publication does not automatically include Facebook, Instagram/Canva; follow selected scope.
+User correction November 20, chat `PRIVATE_RECORD_ID`, Innerbloom XI: after prepared copy, requested entering WP, asked why absent from Home, then explicitly instructed publication. In this workflow, asking to enter/post an already prepared article in WP means public publication/visibility unless draft, prepublication review or manual edits are requested. Do not stop at draft/re-ask where scope is approved. Topic selection/writing alone does not imply website writes. Website publication does not automatically include Facebook, Instagram/Canva; follow selected scope.
 
 ## Entry, verification and publication
 

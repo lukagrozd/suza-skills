@@ -2,7 +2,7 @@
 
 ## User brief, November 16, 2026
 
-Source: [Figma Luka Test](https://www.figma.com/design/cFxXGTMtrgPzCQptupI1da/Luka-Test?node-id=0-1), 11 films and draft copy. User narrowed initial work to **Laurent Garnier: Off the Record, then Moby Doc**, explicitly choosing **finished editable Canva carousels, like previous posts**. Figma supplies material; original slides were unchanged.
+Source: Figma Luka Test (private source `source-0010`), 11 films and draft copy. User narrowed initial work to **Laurent Garnier: Off the Record, then Moby Doc**, explicitly choosing **finished editable Canva carousels, like previous posts**. Figma supplies material; original slides were unchanged.
 
 - Rewrite existing content and carefully develop the slide narrative. Existing text is not automatically a verified fact, attributed quote or accepted review.
 - Direct: **“Do not box photographs.”** Photos lead each slide: full-frame or edge-to-edge, integrated with background color/readable text. Avoid small images enclosed in cards. This concerns the film series, not every Suza format.
@@ -32,8 +32,8 @@ User requested one post gathering all film recommendations, with individual Inst
 
 **Suza Watchlist** is the assistant's working title. **FILMS**, seven pages per film, palettes and specific copy remain review drafts, not a permanently approved template or publication.
 
-- [Garnier Canva](https://www.canva.com/design/DAHbFi45NX0/edit): seven editable pages, original stills, Telegraf regular/bold, approved SVG SWIPE/original logo. Verified native PNGs: 1080 × 1350. Narrative: Haçienda, Rex Club, rave's social context, interviewees/filmmaking. Runtime omitted due to differing versions.
-- [Moby Canva](https://www.canva.com/design/DAHbFt87j5Q/edit): seven pages, original stills/Greenwich Entertainment trailer frames. User explicitly approved video on page 6; Canva commit confirmed. Native MP4 verified 1080 × 1350, 20.03 seconds, original audio. This specific approval does not approve the whole visual system or publication. Read export status from local `delivery-state.json`.
+- Garnier Canva (private source `source-0011`): seven editable pages, original stills, Telegraf regular/bold, approved SVG SWIPE/original logo. Verified native PNGs: 1080 × 1350. Narrative: Haçienda, Rex Club, rave's social context, interviewees/filmmaking. Runtime omitted due to differing versions.
+- Moby Canva (private source `source-0012`): seven pages, original stills/Greenwich Entertainment trailer frames. User explicitly approved video on page 6; Canva commit confirmed. Native MP4 verified 1080 × 1350, 20.03 seconds, original audio. This specific approval does not approve the whole visual system or publication. Read export status from local `delivery-state.json`.
 - Both drafts omit stars/unattributed quotes from initial Figma copy to avoid unverified ratings; this is not a user ban on reviews/quotes.
 
 Working package: `output/suza-cinema-2026-11-16/` in the Suza project. `source-inventory.json`: original Figma copy/Canva references; `research-and-credits.md`: fact/material provenance; HTML/fonts for reconstruction; `garnier/` and `moby/`: captions/production files.

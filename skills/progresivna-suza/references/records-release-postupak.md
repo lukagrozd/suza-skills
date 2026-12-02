@@ -83,8 +83,6 @@ A missing final title or artwork does not block an **unsent working draft**. Ide
 
 Use the current Promo List, verified personalization and deduplicated addresses. Sender, tests, individual emails, campaign approval, Sent checks and logging follow the [promo email rules](suza-records.md#promo-email). Keep private links/tokens out of public content.
 
-**Confirmed preparation timing:** as soon as final masters arrive, prepare the private SoundCloud playlist/share link and package for existing mailing lists, before release. This relays the user's agreement from “Organizing the Suza system”, recorded here November 28, 2026; it does not claim that conversation was reopened. Sending follows specific campaign authorization.
-
 **OPEN:** possible follow-up and the operational process for adding interested contacts to Proton's promo list. An email invitation does not itself add a contact.
 
 ## 5. Public promotion

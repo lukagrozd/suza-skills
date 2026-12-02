@@ -34,9 +34,11 @@ A skill does not transfer accounts, access or sign-in between users or sessions.
 
 Change voice and identity in shared references. Change a specific procedure in its domain reference. Keep specific status and evidence in the project record; label approved examples with their actual status and date. Preserve the decision source and replace superseded rules instead of adding contradictory duplicates.
 
+For private source aliases, public snapshots, workflow maturity and checks, follow [package quality](package-quality.md). Keep one current private project record; the public brief/history indexes are continuation pointers, not a parallel status database.
+
 ## Moving to another computer
 
-The repository contains AGENTS.md, six skills, shared references and assets. Open the entire local copy as a Codex project. Do not move an individual specialist skill without the shared foundation.
+The repository contains AGENTS.md, seven skills, shared references and assets. Open the entire local copy as a Codex project. Do not move an individual specialist skill without the shared foundation.
 
 `{SUZA_PROJECT_ROOT}` denotes the available working Suza project, if present; it is not a fixed path or a promise that the entire project is included in this repository. `{GOOGLE_DRIVE_ROOT}` denotes the user's local Drive copy, when present. Also use the available Drive connector for data. Historical cPanel paths and scratch folders are dated context, not directories to create on a new computer.
 

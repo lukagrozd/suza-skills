@@ -15,8 +15,8 @@ Direct user instructions, November 23, 2026, from the signed-in Bandcamp catalog
 Canonical destinations and sources:
 
 - [Bandcamp catalog](https://progresivnasuza.bandcamp.com/music).
-- [Drive release folders](https://drive.google.com/drive/folders/10INlkvKifwwC40y1x0_7usCE0srGpKHd). Find Audio/WAV and Graphics/Artwork within each release; preserve organization.
-- [Suza Records records](https://docs.google.com/spreadsheets/d/1gmI6im5SiPCN-lu4_INZ8XUZ1TCUIkqy5kD7WTICvMY/edit), tabs `SUZA001-029` and `SUZA030-052`: original dates, UPC and ISRC. Confirm current structure before reading.
+- Drive release folders (private source `source-0014`). Find Audio/WAV and Graphics/Artwork within each release; preserve organization.
+- Suza Records records (private source `source-0004`), tabs `SUZA001-029` and `SUZA030-052`: original dates, UPC and ISRC. Confirm current structure before reading.
 
 ## Completion and verification
 

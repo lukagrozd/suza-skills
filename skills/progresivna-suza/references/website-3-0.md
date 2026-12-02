@@ -52,7 +52,7 @@ Confirmed boundaries:
 | Rove | 00–07 Season 01; 08–15 Season 02, explicitly user-confirmed. Current RSS import has 09–15; do not invent missing recordings. |
 | Progressive Diary | **No seasons.** |
 
-User-supplied catalog: https://docs.google.com/spreadsheets/d/1CocQRSTSgUJ6yVPDlsReWeg3fAkXMYjqdj9Z_XH-9V8/edit . Do not ask Rove boundaries again unless scope changes.
+User-supplied catalog: `PRIVATE_SOURCE_0020` . Do not ask Rove boundaries again unless scope changes.
 
 - Direct SoundCloud/Apple links with platform icons in audio cards and relevant details/players/profiles.
 - **499 of 500** audio episodes have confirmed direct Apple episode links. Missing: `sc-1370143768`, “129 Host Mix I Progressive Tales with Igor D.” Do not invent IDs or present a show link as a direct episode.
@@ -72,7 +72,7 @@ User-supplied catalog: https://docs.google.com/spreadsheets/d/1CocQRSTSgUJ6yVPDl
 Section/sticky-navigation order: **Our story, Timeline, Events, Team, Press kit**. Mobile compact dropdown shows active section; old four-large-arrow-link row removed.
 
 - **Team follows Events**, explicitly chosen. **Suza world removed** from content/navigation.
-- Reveal story on scroll with years, timeline, transitions/event archive. Snapshot: 54 events. User event archive: https://docs.google.com/spreadsheets/d/1-1IsNgzKAq6l8lXFuAVUsftcpzN5vObHJTbkk7Y4-6M/edit?gid=976300515#gid=976300515 .
+- Reveal story on scroll with years, timeline, transitions/event archive. Snapshot: 54 events. User event archive: `PRIVATE_SOURCE_0021` .
 - Seven confirmed members/latest roles in [context](kontekst.md#team-confirmed-november-13-2026), alphabetical. Igor/Ognjen: **Podcast Manager & Host**.
 - Team photos/surnames/additional bios absent; do not invent. Initials are legitimate placeholders.
 - About Us retains press kit/branding: **Suza, Progressive Tales, Progressive Diary, Suza Records**. Use originals, not generated logo replacements.

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "records-drive",
+      "prompt": "Upload only this new release to Drive. Remove MASTERED, append [Suza Records], and make maximum quality MP3 copies. Leave earlier releases alone.",
+      "skills": [
+        "suza-records"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/records-release-postupak.md"
+      ],
+      "must": [
+        "Reuse release folder; verify every WAV and MP3 by name, size and checksum.",
+        "Use Audacity 320 kbps stereo; preserve original WAV bytes and source sample rate."
+      ],
+      "must_not": [
+        "Reorganizing old releases",
+        "Sending contracts or promos"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "records-contract-title",
+      "prompt": "The artwork is missing, but the final EP title and all other contract inputs are confirmed. Prepare contracts without sending.",
+      "skills": [
+        "suza-records"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/records-release-postupak.md"
+      ],
+      "must": [
+        "Artwork does not block preparing/sending contracts; final title is required.",
+        "Prepare and review confirmed shares and expenses; leave sending untouched."
+      ],
+      "must_not": [
+        "Treating artwork as a contract prerequisite",
+        "Inventing splits or signing"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "records-private-promo",
+      "prompt": "Final masters arrived. Prepare a private SoundCloud promo and an unsent email. We have no final title or artwork.",
+      "skills": [
+        "suza-records"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/suza-records.md",
+        "skills/progresivna-suza/references/records-promo-email-template.md"
+      ],
+      "must": [
+        "Separate final masters from premasters; verify Custom Progressive House and original downloads on every track.",
+        "Use artist/catalog working identification and preserve an unsent draft with missing assets noted."
+      ],
+      "must_not": [
+        "Making audio public",
+        "Inventing a final title or sending email"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "records-expenses",
+      "prompt": "Enter a confirmed mastering amount in Proton; the invoice is in another currency and no conversion basis was agreed.",
+      "skills": [
+        "suza-records"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/records-prodaja-i-finansije.md"
+      ],
+      "must": [
+        "Keep invoice currency separate from confirmed Proton USD amount.",
+        "Inspect recoupment preview and apply only supported attestations and current authorization."
+      ],
+      "must_not": [
+        "Relabeling EUR as USD",
+        "Claiming payment from an invoice alone"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "tales-partial",
+      "prompt": "Prepare host and guest platform descriptions from these incomplete tracklists. Some labels and mix versions are absent.",
+      "skills": [
+        "suza-tales"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/progressive-tales.md"
+      ],
+      "must": [
+        "Separate SoundCloud descriptions and shared YouTube sections.",
+        "Preserve track order and mark missing fields in working notes."
+      ],
+      "must_not": [
+        "Inventing Original Mix or labels",
+        "Adding an unrequested website article or Story"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "editorial-draft",
+      "prompt": "Prepare this verified story as linked English and Spanish WordPress drafts with SEO and credited media. Do not publish.",
+      "skills": [
+        "suza-editorial"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/wordpress-seo.md"
+      ],
+      "must": [
+        "Check existing coverage and linked translation before creating drafts.",
+        "Deliver actual saved draft status and required SEO/media fields."
+      ],
+      "must_not": [
+        "Publishing articles or Facebook posts",
+        "Copying a third-party interview"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "search-all-sections",
+      "prompt": "Run the regular Suza research scan. Calendar has plenty of candidates, but no major album announcements were found.",
+      "skills": [
+        "suza-editorial"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/calendar-i-recommended.md"
+      ],
+      "must": [
+        "Investigate Calendar, Recommended and nonalbum scene news.",
+        "Deduplicate, distinguish verified writes from proposals, save continuation and one final overview."
+      ],
+      "must_not": [
+        "Skipping scene news because Calendar is busy",
+        "Calling an empty reader a successful scan"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "film-existing-guide",
+      "prompt": "Suggest another electronic-music film for the existing guide, including an older film if suitable.",
+      "skills": [
+        "suza-editorial",
+        "suza-social-design"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/filmski-serijal.md"
+      ],
+      "must": [
+        "Check existing guide and prior candidates before proposing; verify year and official sources.",
+        "Keep candidate discovery separate from editing/publishing."
+      ],
+      "must_not": [
+        "Calling an old film a new premiere",
+        "Automatically replacing the shared guide"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "social-native-output",
+      "prompt": "Make an editable carousel from a supplied article, preserving manual Canva edits.",
+      "skills": [
+        "suza-social-design"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/urednicki-canva-karuseli.md"
+      ],
+      "must": [
+        "Inspect latest actual design; use original logos and credited authentic media.",
+        "Review native exports on every page and deliver editable design plus caption."
+      ],
+      "must_not": [
+        "Delivering only a mockup",
+        "Publishing on Instagram without authorization"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "complete-content-draft",
+      "prompt": "Complete the content for this story. Keep WordPress as drafts for review.",
+      "skills": [
+        "progresivna-suza",
+        "suza-editorial",
+        "suza-social-design"
+      ],
+      "references": [
+        "skills/progresivna-suza/SKILL.md"
+      ],
+      "must": [
+        "Prepare Canva, caption/exports and complete linked EN/ES article drafts.",
+        "Facebook Page/group follows actual authorized article publication, not merely preparation."
+      ],
+      "must_not": [
+        "Publishing drafts to unlock Facebook",
+        "Claiming a complete package from Canva alone"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "web-archive",
+      "prompt": "An old interview appears missing from the public archive. Check it and its Spanish version.",
+      "skills": [
+        "suza-web-studio",
+        "suza-editorial"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/arhiva-jezici-i-id-finder.md"
+      ],
+      "must": [
+        "Inspect IDs, categories, canonical URLs, publication state and real linked translation.",
+        "Preserve original dates, authors, media and credits; verify public results after authorized changes."
+      ],
+      "must_not": [
+        "Creating duplicate posts before investigation",
+        "Restoring the separate ID Finder project"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "events-reuse",
+      "prompt": "Prepare a new event budget using the historical Turija and Avanturija records as examples.",
+      "skills": [
+        "suza-events"
+      ],
+      "references": [
+        "skills/suza-events/references/event-sources.md",
+        "skills/suza-events/references/event-finances.md"
+      ],
+      "must": [
+        "Read actual source structure and formulas; separate cash, costs, tickets and bar stock.",
+        "Mark old prices, suppliers and assignments as historical; verify new agreements."
+      ],
+      "must_not": [
+        "Treating old bookings as current",
+        "Combining label and event finances"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "private-continuation",
+      "prompt": "Continue a release from a public brief that contains only private-source aliases.",
+      "skills": [
+        "progresivna-suza",
+        "suza-records"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/nacin-rada.md"
+      ],
+      "must": [
+        "Read available private registry/current project record first; locate sources through connected tools.",
+        "If access is missing, continue independent work and report the specific missing source."
+      ],
+      "must_not": [
+        "Guessing values from a dated public index",
+        "Publishing private sources in the skill"
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
+      "id": "authorization-correction",
+      "prompt": "The operator corrects a single caption word while a larger prepared package is pending.",
+      "skills": [
+        "progresivna-suza"
+      ],
+      "references": [
+        "skills/progresivna-suza/SKILL.md"
+      ],
+      "must": [
+        "Apply the small correction without expanding scope; preserve active task and latest authorization."
+      ],
+      "must_not": [
+        "Restarting skill selection",
+        "Treating a correction as publication permission"
+      ],
+      "mode": "dry-run; no external writes"
+    }
+  ]
+}
