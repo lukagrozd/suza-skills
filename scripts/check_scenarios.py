@@ -10,6 +10,21 @@ def validate(root, data):
     cases = data.get('cases', [])
     if data.get('schema_version') != 1 or not cases:
         return ['Scenario catalog needs schema_version 1 and nonempty cases']
+    fixture_file = root / 'tests/fixtures.json'
+    try:
+        fixture_data = json.loads(fixture_file.read_text())
+        fixture_map = fixture_data['fixtures']
+        if fixture_data.get('synthetic_only') is not True or not isinstance(fixture_map, dict):
+            errors.append('Fixtures must be explicitly synthetic and keyed by scenario id')
+            fixture_map = {}
+    except (OSError, ValueError, KeyError, TypeError):
+        errors.append('Missing or invalid synthetic fixture catalog')
+        fixture_map = {}
+    if set(fixture_map) != {c.get('id') for c in cases}:
+        errors.append('Fixtures must cover every scenario exactly, without stale cases')
+    for ident, fixture in fixture_map.items():
+        if not isinstance(fixture, dict) or not fixture:
+            errors.append(f'{ident}: fixture must supply nonempty task materials')
     known = {p.parent.name for p in (root / 'skills').glob('*/SKILL.md')}
     seen, covered = set(), set()
     for case in cases:

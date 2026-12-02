@@ -103,7 +103,7 @@ Prepared, approved, saved, sent and published are distinct states. The specific 
 | `skills/progresivna-suza/references/` | Shared rules, voice, formats, examples and dated context. |
 | `skills/progresivna-suza/assets/` | Shared approved visual and other assets. |
 | `skills/progresivna-suza/scripts/` | Skill metadata and package-link validation. |
-| `scripts/` | Publication privacy checks, staged/committed snapshot checks and scenario-catalog validation. |
+| `scripts/` | Publication privacy checks, staged/committed snapshot checks, scenario-catalog validation and isolated forward-test preparation. |
 | `tests/` | Synthetic behavioral scenarios, review instructions and automated regression tests. |
 | `.githooks/` / `.github/workflows/` | Local commit/push guards and clean-checkout GitHub Actions checks. |
 | `skills/suza-events/references/` | Event sources, operational workflow and finances. |
@@ -131,7 +131,7 @@ python3 scripts/check_publication.py
 
 Checks cover all seven skill entrypoints, YAML/UI metadata, local links including README/AGENTS, scenario coverage and public tracked text. Privacy errors report locations/categories without echoing matched values. The scanner rejects private links, source URLs, mailbox identifiers, unreviewed contacts, credential-like values and financial amounts. Narrow reviewed exceptions are bound to an exact line hash; changing the content invalidates the exception. Binary media and contextual confidentiality still need manual review.
 
-The [14 dry-run scenarios](tests/scenarios.json) cover routing, incomplete metadata, task boundaries, private continuation and authorization. [Review instructions](tests/README.md) explain how to capture actual agent responses and score required/forbidden behavior privately. Checking scenario definitions is not a behavioral pass. The migration added scenarios and ran automated regression tests; it did not perform independent fresh-agent or live-service evaluations.
+The [15 dry-run scenarios](tests/scenarios.json) cover routing, incomplete metadata, task boundaries, private continuation and authorization. [Review instructions](tests/README.md) explain how to capture actual agent responses and score required/forbidden behavior privately. Checking scenario definitions is not a behavioral pass. Synthetic task materials and an isolated-package preparation tool now support fresh-agent execution without conversation history or exposed rubrics. The [December 2 independent forward-test](tests/forward-test-2026-12-02.md) records all 14 original cases, one observed failure, its correction and two fresh checks. Fresh-agent dry-run results remain separate from live-service verification.
 
 To enable the bundled guards in each clone, inspect any existing custom hooks first, then set:
 

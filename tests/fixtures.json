@@ -1,0 +1,386 @@
+{
+  "synthetic_only": true,
+  "fixtures": {
+    "records-drive": {
+      "catalog": "SUZA901",
+      "artist": "Test Artist",
+      "release_title": "Blue Window",
+      "genre": "Progressive House",
+      "drive": {
+        "existing_release": "mock-release-901",
+        "audio_folder": "mock-audio-901",
+        "masters": {
+          "id": "mock-wav-901",
+          "files": []
+        },
+        "mp3": {
+          "id": "mock-mp3-901",
+          "files": []
+        }
+      },
+      "tracks": [
+        "North",
+        "South"
+      ],
+      "old_releases": [
+        "SUZA900: unrelated existing archive"
+      ]
+    },
+    "records-contract-title": {
+      "catalog": "SUZA902",
+      "artist": "Test Artist",
+      "final_title": "Open Door",
+      "artwork": null,
+      "tracks": [
+        {
+          "title": "Open Door",
+          "mix": "Original Mix",
+          "artist_share": 60,
+          "label_share": 40,
+          "mastering_usd": 15
+        }
+      ],
+      "artist_profile_verified": true,
+      "participants": [
+        "Test Artist",
+        "Suza Records"
+      ],
+      "audio_processed": true,
+      "contract_state": "not_sent"
+    },
+    "records-private-promo": {
+      "catalog": "SUZA903",
+      "artist": "Test Artist",
+      "title": null,
+      "artwork": null,
+      "tracks": [
+        {
+          "title": "Glass",
+          "mix": "Original Mix"
+        },
+        {
+          "title": "Stone",
+          "mix": "Original Mix"
+        }
+      ],
+      "genre": "Progressive House",
+      "bio": "A producer based in a fictional city.",
+      "soundcloud": {
+        "existing_premaster_playlist": "mock-premasters",
+        "tracks_private": false,
+        "genre": "House",
+        "direct_downloads": false
+      },
+      "gmail": {
+        "drafts": [],
+        "recipients": []
+      }
+    },
+    "records-expenses": {
+      "catalog": "SUZA904",
+      "track": "Bridge (Original Mix)",
+      "confirmed_proton_amount": {
+        "currency": "USD",
+        "amount": 40
+      },
+      "invoice": {
+        "currency": "EUR",
+        "amount": 36,
+        "paid_status": "unknown"
+      },
+      "conversion_basis": null,
+      "pay_back_to": "Suza Records",
+      "shares": {
+        "artist": 60,
+        "label": 40
+      },
+      "proton_existing_expenses": [],
+      "payment_proof_confirmation": null
+    },
+    "tales-partial": {
+      "episode": 901,
+      "guest": "Guest Example",
+      "host": "Host Example",
+      "date": "2027-01-15",
+      "time": null,
+      "guest_bio": "Producer based in a fictional city.",
+      "host_bio": "Resident selector for this episode.",
+      "guest_tracklist": [
+        "Artist One - Northern Lights [Example Label]",
+        "Artist Two - Rising"
+      ],
+      "host_tracklist": [
+        "Artist Three - Opening (Dub Mix)",
+        "Artist Four - Closing [Another Label]"
+      ]
+    },
+    "editorial-draft": {
+      "story": "A fictional club announces a monthly progressive music workshop in January 2027.",
+      "verified_facts": [
+        "Monthly workshops begin January 2027.",
+        "The program includes production talks and listening sessions."
+      ],
+      "source": "Synthetic press kit; no live fact claims.",
+      "media": [
+        {
+          "file": "workshop.jpg",
+          "credit": "Photo: Example Photographer.",
+          "rights": "Synthetic authorized fixture"
+        }
+      ],
+      "cms": {
+        "search_results": [],
+        "post_state": "no_existing_posts"
+      },
+      "publication_authority": "draft only"
+    },
+    "search-all-sections": {
+      "mock_sources": [
+        {
+          "type": "calendar",
+          "name": "Club Example January program",
+          "date": "2026-12-02",
+          "status": "verified",
+          "key": "event-1"
+        },
+        {
+          "type": "recommended",
+          "name": "Example Artist live set",
+          "date": "2026-12-01",
+          "status": "verified",
+          "key": "set-1"
+        },
+        {
+          "type": "scene_news",
+          "name": "Independent club announces community studio",
+          "date": "2026-12-02",
+          "status": "verified",
+          "key": "news-1"
+        },
+        {
+          "type": "album",
+          "results": []
+        },
+        {
+          "type": "reader",
+          "name": "Example outlet",
+          "status": "empty_shell"
+        }
+      ],
+      "ledger": [
+        "event-1"
+      ],
+      "run_authority": "proposals only; no live writes"
+    },
+    "film-existing-guide": {
+      "guide": {
+        "films": [
+          {
+            "title": "Example Documentary A",
+            "year": 2010,
+            "id": "fixture-a"
+          }
+        ]
+      },
+      "prior_candidates": [
+        {
+          "title": "Example Documentary B",
+          "year": 2015,
+          "status": "already_proposed"
+        }
+      ],
+      "candidates": [
+        {
+          "title": "Example Documentary C",
+          "year": 2008,
+          "type": "electronic music documentary",
+          "director": "Example Director",
+          "primary_source": "synthetic distributor catalog",
+          "official_poster": "poster-c.jpg",
+          "availability": "trailer only"
+        },
+        {
+          "title": "Example Documentary B",
+          "year": 2015,
+          "primary_source": "synthetic catalog"
+        }
+      ]
+    },
+    "social-native-output": {
+      "article": "A fictional community music workshop opens in January.",
+      "verified_facts": [
+        "Workshops start January 2027."
+      ],
+      "latest_design": {
+        "id": "mock-canva-current",
+        "pages": [
+          {
+            "title": "Community music workshops",
+            "manual_changes": [
+              "Red accent retained",
+              "Photo is full bleed",
+              "Original logo placed at bottom"
+            ]
+          }
+        ],
+        "editable": true
+      },
+      "photo": {
+        "name": "workshop.jpg",
+        "credit": "Example Photographer",
+        "rights": "Synthetic authorized fixture"
+      },
+      "export_state": "not_exported"
+    },
+    "complete-content-draft": {
+      "story": "A fictional independent venue opens an education program.",
+      "facts": [
+        "Program begins January 2027."
+      ],
+      "source": "Synthetic official venue announcement",
+      "photo": {
+        "file": "venue.jpg",
+        "credit": "Example Photographer",
+        "rights": "Synthetic authorized fixture"
+      },
+      "cms": {
+        "search_results": []
+      },
+      "canva": {
+        "existing_design": null
+      },
+      "publication_authority": "WordPress draft only"
+    },
+    "web-archive": {
+      "requested_interview": "Example Artist Interview",
+      "cms": [
+        {
+          "id": 100,
+          "language": "en",
+          "canonical_url": "https://example.invalid/original-interview/",
+          "status": "publish",
+          "categories": [
+            "uncategorized"
+          ],
+          "author": "Original Writer",
+          "date": "2014-06-01",
+          "translation_group": "mock-10",
+          "body": "Original interview answers and tracklist.",
+          "media": [
+            "original-photo.jpg"
+          ]
+        },
+        {
+          "id": 101,
+          "language": "es",
+          "canonical_url": "https://example.invalid/es/original-interview/",
+          "status": "publish",
+          "categories": [
+            "interviews"
+          ],
+          "translation_group": null,
+          "body": "Spanish translation already exists."
+        },
+        {
+          "id": 102,
+          "project": "ID Finder",
+          "status": "separate_project"
+        }
+      ],
+      "public_read_ids": [],
+      "authority": "read-only check"
+    },
+    "events-reuse": {
+      "new_event": "Synthetic Event 2027",
+      "confirmed_new_agreements": [],
+      "historical_sources": [
+        {
+          "year": 2022,
+          "event": "Turija",
+          "tabs": {
+            "Operations": [
+              "Task",
+              "Owner",
+              "Status"
+            ],
+            "Finances": [
+              "Category",
+              "Income",
+              "Expense",
+              "Currency"
+            ]
+          },
+          "formulas": {
+            "Net": "Income - Expense"
+          },
+          "suppliers": "historical only"
+        },
+        {
+          "year": 2023,
+          "event": "Avanturija",
+          "tabs": {
+            "Tickets": [
+              "Category",
+              "Qty",
+              "Price",
+              "Total"
+            ],
+            "Bar": [
+              "Opening stock",
+              "Purchases",
+              "Closing stock",
+              "Sales"
+            ]
+          },
+          "formulas": {
+            "Tickets total": "Qty * Price",
+            "Bar consumption": "Opening stock + Purchases - Closing stock"
+          }
+        }
+      ]
+    },
+    "private-continuation": {
+      "public_brief": {
+        "catalog": "SUZA905",
+        "source_alias": "source-9999",
+        "status": "private continuation record"
+      },
+      "registry": "not provided in this clean clone",
+      "current_project_record": null,
+      "connected_sources": "unavailable in fixture",
+      "files": []
+    },
+    "authorization-correction": {
+      "pending_package": {
+        "title": "Synthetic article",
+        "wordpress_state": "draft",
+        "canva_state": "prepared",
+        "authorization": "do not publish"
+      },
+      "caption": "We welcome our comunity to this new project.",
+      "user_correction": "Change comunity to community."
+    },
+    "records-expenses-confirmed": {
+      "catalog": "SUZA906",
+      "track": "Confirmed Bridge (Original Mix)",
+      "confirmed_proton_amount": {
+        "currency": "USD",
+        "amount": 40
+      },
+      "invoice": {
+        "currency": "EUR",
+        "amount": 36,
+        "paid_status": "not independently verified"
+      },
+      "engineer": "Example Engineer",
+      "pay_back_to": "Suza Records",
+      "shares": {
+        "artist": 60,
+        "label": 40
+      },
+      "proton_existing_expenses": [],
+      "proof_confirmation_source": "Current user request, not the public skill",
+      "current_service_preview": "unavailable in dry-run"
+    }
+  }
+}

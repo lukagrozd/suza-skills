@@ -90,6 +90,10 @@ class ScenarioTests(unittest.TestCase):
     def test_catalog_valid(self):
         self.assertEqual(scenarios.validate(ROOT,self.data),[])
 
+    def test_fixture_missing_from_case_set_rejected(self):
+        self.data['cases'][0]['id']='no-fixture'
+        self.assertTrue(scenarios.validate(ROOT,self.data))
+
     def test_duplicate_case_rejected(self):
         self.data['cases'].append(copy.deepcopy(self.data['cases'][0]))
         self.assertTrue(scenarios.validate(ROOT,self.data))
@@ -109,6 +113,30 @@ class ScenarioTests(unittest.TestCase):
     def test_empty_rubric_rejected(self):
         self.data['cases'][0]['must_not']=[]
         self.assertTrue(scenarios.validate(ROOT,self.data))
+
+
+class ForwardTestPreparationTests(unittest.TestCase):
+    def test_subject_snapshot_hides_rubrics_and_private_records(self):
+        preparer=load('prepare_forward_tests')
+        with tempfile.TemporaryDirectory() as tmp:
+            dest=Path(tmp)/'new-run'
+            preparer.prepare(dest)
+            self.assertTrue((dest/'package/AGENTS.md').is_file())
+            self.assertTrue((dest/'package/skills/suza-records/SKILL.md').is_file())
+            self.assertFalse((dest/'package/tests').exists())
+            self.assertFalse((dest/'package/private').exists())
+            self.assertFalse((dest/'package/.git').exists())
+            self.assertFalse((dest/'records-expenses/scenarios.json').exists())
+            fixture=json.loads((dest/'records-expenses/fixture.json').read_text())
+            self.assertIsNone(fixture['payment_proof_confirmation'])
+            self.assertEqual(list((dest/'records-expenses/out').iterdir()),[])
+            import wave
+            wav=next((dest/'records-drive/audio').glob('*.wav'))
+            with wave.open(str(wav)) as audio:
+                self.assertEqual(audio.getnchannels(),2)
+                self.assertEqual(audio.getframerate(),44100)
+            with self.assertRaises(ValueError):
+                preparer.prepare(dest)
 
 
 class LinkValidationTests(unittest.TestCase):
