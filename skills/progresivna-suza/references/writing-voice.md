@@ -42,6 +42,22 @@ Editorial lessons from the [completed batch of ten articles](history-and-status.
 - Name formats precisely: a DJ mix compilation is not a solo studio album, an EP is not a mix, and a film trailer is not the full documentary. Guy J GU48 Córdoba in this batch is a club and downtempo mix including his productions, not a new studio album. A verified director, running time or physical-release contents are more useful than extra superlatives when they explain the subject.
 - Preserve the original perspective of old announcements. “Announced”, “scheduled” and an explicit year distinguish an announced program from confirmed occurrence. An archive note may be brief; do not turn it into event reporting or burden copy with explanations of your own SEO process.
 
+## Copywriting research
+
+For evidence-informed drafting and editing, use [the supplied PDF research](copywriting-research.md). Keep the Suza voice and channel rules; research on clicks, continued reading, liking, recall and persuasion measures different outcomes and does not override the brief.
+
+## Opinion columns: scene criticism
+
+Added December 3, 2026 at Luka's request. Source: the available corrections from the clubbing-scene column conversation and the current request to retain its tone. The full final column is not available here; these are format instructions, not a saved approved text or evidence of publication.
+
+- Write from inside the scene, with a clear position, frustration, sharp observation and concrete criticism. Keep the conversational Serbian, irony and directness when requested. Profanity may belong to this format when the brief calls for it; do not make it obligatory or transfer it to release announcements and artist welcomes.
+- Prefer the collective first person for this column format: the user's later correction returned to the version written as “we” after an earlier request for “I”. Follow any new explicit narrator instruction. Do not invent personal experiences to sustain that voice.
+- Develop an argument in connected paragraphs. Move from a concrete practice to its consequences for artists, audiences and the scene. Avoid flattening the text into neutral PR, a list of insults or generic nostalgia.
+- Preserve the accepted voice and substance during edits. Reorganizing paragraphs does not authorize shortening; changing a title does not authorize rewriting the whole column. Return the complete revised text when requested.
+- In the clubbing-scene example, the user wanted criticism of misleading retro/vinyl marketing without identifying the specific set. Preserve requested anonymity, including details that would make the example identifiable. A complaint about one outlet or campaign is not a standing instruction to attack it in every column.
+- Keep factual allegations distinct from judgement and verify them before presenting them as facts. A sharp opinion is compatible with precision; do not invent misconduct or quotes to intensify the argument.
+- Topic-specific edits, such as including Novi Sad and Subotica or removing the sound-volume passage, belong to that column. They are not mandatory ingredients for all future pieces.
+
 ## Newsletter: recurring book reminder
 
 Direct user instruction, November 20, 2026, in the Suza newsletter preview conversation: “Always include a reminder about Hernán's book.” Every Suza newsletter issue must include a short reminder about the Serbian edition of Hernán Cattáneo's autobiography **Moj san: Uspomene**, with cover, short English copy and a clear ordering link. Place it near the end, before the signature/footer. Confirmed sales link: https://shop.infinitylighthouse.com/knjiga-hernan-cattaneo-moj-dan-uspomene.html. Check price and availability before including them; they are not permanent data. “Reminder” here means a recurring newsletter section, not a scheduled notification.

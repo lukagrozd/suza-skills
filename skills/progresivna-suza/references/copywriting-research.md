@@ -1,0 +1,30 @@
+# Copywriting research for Suza
+
+Added December 3, 2026 at Luka's request, from the eight supplied PDFs. Use for captions, headlines, release promotion, newsletters and website copy alongside [Suza voice](writing-voice.md). These are practical adaptations, not a replacement voice or promises of improved results.
+
+## Write from a brief
+
+Establish the reader, one core message, why it matters to that reader, the channel and the intended response. Reuse the existing brief; ask only for genuinely missing information. Select a concrete angle before drafting. Work from facts and reader relevance, then edit for clarity, rhythm and fit with the design. Do not force a sales formula onto an interview or column. Source: Shaw and Lingwood, *Copywriting: Successful Writing for Design, Advertising and Marketing*, third edition (2022), introductory material and chapter 2, particularly PDF pages 37–43. This was a targeted review, not a full reading of the 433-page book.
+
+## Apply the findings within their scope
+
+| Source | Evidence reviewed | Suza application and limit |
+| --- | --- | --- |
+| Berger, Moe and Schweidel (2023), *What Holds Attention? Linguistic Drivers of Engagement*, DOI: 10.1177/00222429231152880 | Abstract and opening framework, PDF pp. 1–3. Processing ease and emotional language relate to continued reading; arousal and uncertainty help explain emotional effects. | Use familiar, concrete wording and a real reason to keep reading. Distinguish holding attention from clicks, shares and purchases. Do not manufacture anxiety, suspense or emotional claims about unheard music. |
+| Shulman, Markowitz and Rogers (2024), *Reading dies in complexity: Online news consumers prefer simple writing*, DOI: 10.1126/sciadv.adn2555 | Abstract and introduction, PDF pp. 1–3. Headline experiments and follow-up studies support simpler wording for general news readers; professional writers differed. | Make the subject and news clear in ordinary language. Preserve precise names and necessary technical distinctions. Simplicity is not a fixed word limit or permission to remove substance. |
+| Packard and Berger (2021), *How Concrete Language Shapes Customer Satisfaction*, DOI: 10.1093/jcr/ucaa038 | Abstract and opening discussion, PDF pp. 1–3. Concrete language in service interactions signalled listening and understanding. | Name the actual release, event, format, platform or next step instead of vague praise. Transfer to Suza editorial copy is an adaptation from service research, not a proven Suza conversion effect. |
+| Matz et al. (2017), *Psychological targeting as an effective approach to digital mass persuasion*, DOI: 10.1073/pnas.1710966114 | Opening study description and discussion/limitations, PDF pp. 1–2 and 4–5. Matching appeals to selected audience characteristics affected behaviour in specific advertising studies. | Adapt to the audience's known interests, context and familiarity with the scene. Do not invent personality profiles from a music preference or treat historical platform targeting as a current capability. No automatic campaign or profiling workflow is authorized. |
+| Robertson et al. (2023), *Negativity drives online news consumption*, DOI: 10.1038/s41562-023-01538-4 | Abstract, opening framework and discussion limitation. Upworthy headline experiments measured clicks, with limitations from that site's style and context. | A genuine problem may be a relevant angle. Do not add negativity, accusations or scandal to positive news merely to chase clicks. Click effects do not establish trust, reading completion or purchase effects. |
+| Chu, Liu and Gan (2026), *Should Ads Be Assertive?*, DOI: 10.1080/00913367.2026.2725644 | Supplied PDF had no parsed text; checked publisher abstract and indexed method/discussion passages instead. The meta-analysis links controlling language to freedom threat and reactance, with a small negative average persuasion effect. | Give a clear action and reason without pressuring the reader or inventing urgency. An imperative is not categorically banned; a simple listening or buying instruction can fit the brief. This advertising finding does not require softening an explicitly requested opinion column. |
+| Hodges, Estes and Warren, *Intel Inside: The Linguistic Properties of Effective Slogans*, supplied `ucad034_supplementary_data.pdf` | Web appendices only, PDF pp. 1–5: dataset, additional analyses and model-selection context. Liking and memory were separate outcomes; lexical effects differed. | For an actual slogan brief, assess clarity, distinctiveness, brand association and recall separately. Do not assume the most liked line is the most memorable. This supplement is not the main paper and does not establish a universal slogan formula. |
+
+The supplied filenames identify seven research documents, including one supplement, plus the copywriting book. Preserve that distinction; do not call them eight independent studies. Keep source PDFs and private file identifiers outside the public package. Save only original paraphrased guidance here; do not reproduce book chapters or research tables.
+
+## Draft and review
+
+1. Choose one main message and the relevant channel. Lead with the concrete occasion or useful point.
+2. Support it with selected verified detail. Give each paragraph or slide a new job; remove repetition and unsupported hype.
+3. Use emotion that belongs to the subject and the requested format. Let the body deliver what the headline promises.
+4. Include an action only when useful for the brief, with the real destination or channel route. Follow existing channel rules for links and caption delivery.
+5. Read the copy aloud and check it with the visual hierarchy or slide space. Preserve substance when simplifying wording; shortening is a separate request.
+6. Evaluate the intended outcome. When testing variants is requested, change a meaningful element and compare the relevant metric. Treat the research as a hypothesis for this audience, not a guaranteed uplift or automatic reason to publish.
