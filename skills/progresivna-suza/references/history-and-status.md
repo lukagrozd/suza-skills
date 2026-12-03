@@ -77,3 +77,7 @@ Private continuation record; not a current public status claim.
 ## Calendar festivals 2027: prepared, November 21, 2026
 
 Private continuation record; not a current public status claim.
+
+## Release Radar and Retro Sunday, December 3, 2026
+
+Reusable rules: [Release Radar and Retro Sunday](release-radar-and-retro-sunday.md). For the dated issue selection, source references, pilots and outstanding review notes, read the current private record at `output/recurring-social-content-2026-12-03/project-record.md` in the working project. This pointer is not approval or publication evidence. If the record is unavailable, locate the operator's current project copy instead of reconstructing live status from the public package.

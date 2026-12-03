@@ -1,6 +1,6 @@
 ---
 name: suza-social-design
-description: Create Suza Canva carousels, DJ set video carousels, Reels, captions and authorized social distribution.
+description: Create Suza Canva carousels, Release Radar videos, Retro Sunday Reels, DJ set video carousels, captions and authorized social distribution.
 ---
 
 # Suza Social & Design
@@ -23,6 +23,7 @@ Deliver the editable design, caption and requested native exports, checking ever
 
 ## Select references for the task
 
+- [Release Radar and Retro Sunday: selection window, artwork, motion, music and original layouts](../progresivna-suza/references/release-radar-and-retro-sunday.md).
 - [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/editorial-canva-carousels.md).
 - [DJ set cover, video slides, logo and footer](../progresivna-suza/references/dj-set-video-carousels.md).
 - [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/visual-identity-and-video.md).
