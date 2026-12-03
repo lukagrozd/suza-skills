@@ -53,7 +53,11 @@ Speak Serbian with the user. Public copy defaults to English, and website articl
 
 ### Copywriting and opinion columns
 
-The [copywriting research reference](skills/progresivna-suza/references/copywriting-research.md) turns the supplied book and research PDFs into practical guidance for briefs, concrete wording, attention, headlines, audience relevance, calls to action and editing. It records the reviewed sections and evidence limits, including the difference between clicks, continued reading, liking, recall and persuasion. Use it alongside Suza's established voice rather than as a promise of performance.
+The [copywriting procedure](skills/progresivna-suza/references/copywriting-practice.md) adapts the supplied book and research documents to Suza: brief and evidence notes, angles and message hierarchy, editing passes, audience context, headlines and campaign lines, release/Tales/event/news formats, promo emails, newsletters, copy with design, website navigation, catalogue entries, audience replies and internal updates. Load only the sections needed for the current task.
+
+The [source review](skills/progresivna-suza/references/copywriting-research.md) maps all eight documents, including all eight chapters of the 433-page book, six main research papers and a slogan-study supplement. It records access and coverage limits, distinguishes research findings from Suza adaptations, and reconciles apparently conflicting advice on simplicity, memory, emotion, brevity and voice. It also identifies advice that should not become a Suza rule. Clicks, continued reading, liking, recall and persuasion are separate outcomes, not interchangeable promises of performance.
+
+[Worked examples](skills/progresivna-suza/references/copywriting-examples.md) show synthetic before/after decisions for releases, interviews, news, technical claims, actions, replies, carousels, site cards and edit boundaries. They are training material, not approved copy, live artist metadata or publication evidence. Real approved wording remains in the existing examples reference.
 
 The [opinion-column guidance](skills/progresivna-suza/references/writing-voice.md#opinion-columns-scene-criticism) preserves Luka's direct, critical voice from inside the scene, connected arguments and the latest narrator corrections. This tone is specific to requested columns; release announcements and artist welcomes retain their own voice. Editing structure should preserve substance unless shortening is requested.
 
