@@ -51,6 +51,12 @@ Speak Serbian with the user. Public copy defaults to English, and website articl
 
 “Complete the content” connects an editable Canva design, caption and exports with a complete WordPress article, SEO fields, tags, photographs, credits and featured image. Once the article is published under the agreed authority, the workflow includes its public URL on the Facebook Page and immediately in the Community group, with both permalinks verified. A draft agreement remains a draft agreement; Instagram and paid promotion are separate. The [shared skill](skills/progresivna-suza/SKILL.md) defines the full scope.
 
+### Copywriting and opinion columns
+
+The [copywriting research reference](skills/progresivna-suza/references/copywriting-research.md) turns the supplied book and research PDFs into practical guidance for briefs, concrete wording, attention, headlines, audience relevance, calls to action and editing. It records the reviewed sections and evidence limits, including the difference between clicks, continued reading, liking, recall and persuasion. Use it alongside Suza's established voice rather than as a promise of performance.
+
+The [opinion-column guidance](skills/progresivna-suza/references/writing-voice.md#opinion-columns-scene-criticism) preserves Luka's direct, critical voice from inside the scene, connected arguments and the latest narrator corrections. This tone is specific to requested columns; release announcements and artist welcomes retain their own voice. Editing structure should preserve substance unless shortening is requested.
+
 ### Records releases
 
 The [release procedure](skills/progresivna-suza/references/records-release-procedure.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
