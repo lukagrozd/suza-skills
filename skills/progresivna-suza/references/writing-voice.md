@@ -44,7 +44,7 @@ Editorial lessons from the [completed batch of ten articles](history-and-status.
 
 ## Copywriting research
 
-For evidence-informed drafting and editing, use [the supplied PDF research](copywriting-research.md). Keep the Suza voice and channel rules; research on clicks, continued reading, liking, recall and persuasion measures different outcomes and does not override the brief.
+For drafting and editing, use relevant sections of [copywriting practice](copywriting-practice.md) and [synthetic worked examples](copywriting-examples.md). [The source review](copywriting-research.md), expanded December 3, 2026 across all eight supplied documents, preserves evidence and limits. Keep Suza voice and channel rules; clicks, continued reading, liking, recall and persuasion are different outcomes. Research does not override the brief or authorize shortening a requested full-length column.
 
 ## Opinion columns: scene criticism
 
