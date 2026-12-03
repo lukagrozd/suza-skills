@@ -24,7 +24,7 @@ If opened through a symbolic link (for example, the global Codex folder), resolv
 
 ## Choose a domain
 
-Load [context](references/context.md) and, for writing, [voice and examples](references/writing-voice.md). Load only the relevant specialist skill; do not open every domain for a simple task.
+Load [context](references/context.md) and, for writing, [voice and examples](references/writing-voice.md). For copywriting development, use [research from the supplied PDFs](references/copywriting-research.md); for an opinion column, use the dedicated column section in the voice reference. Load only the relevant specialist skill; do not open every domain for a simple task.
 
 | Domain | Skill |
 | --- | --- |
