@@ -69,6 +69,23 @@ User initially said always check WATT for Dutch progressive events; **November 2
 
 Verify year/date, venue/city, lineup/local times, official artwork/tickets. Deduplicate against live Calendar/ledger; do not reoffer existing entries as new. Treat confirmed changes as updates. No schedule/authority change.
 
+### Additional news-source rotation, December 4, 2026
+
+Direct user request: expand the sources, rather than propose more topic categories. Preserve the existing mandatory sources and publication filters. Add the following sources to a rotating supplementary pool, prioritizing progressive coverage and regional diversity. Use supplementary sources in each full news scan, rotating geography and purpose across the day; do not require every source on every run or treat rotation as a limit on useful research. This changes research coverage, not the automation schedule or publication authority.
+
+| Source | Role in research | Verified access and limits, December 4 |
+| --- | --- | --- |
+| [When We Dip](https://whenwedip.com/) · [News](https://whenwedip.com/news/) | Artist/label developments and progressive/melodic scene leads. Add to regular rotation; earlier user-supplied articles alone did not establish regular coverage. | Live browser homepage showed December 3 articles. Frequent singles, EPs and premieres remain excluded from release-news proposals; interviews are discovery leads only. |
+| [Change Underground](https://change-underground.com/) · [News](https://change-underground.com/latest-electronic-music-news/) | Club culture, label developments and industry stories. | Homepage opened in browser; content spans multiple genres. Verify each story's actual date and primary evidence, not legacy progressive reputation or a homepage headline. |
+| [Progressive Argentina](https://linktr.ee/progressive_ar) | Buenos Aires progressive community, artist projects, local promoters and regional leads. Follow public official channels linked from this hub. | Hub opened with December/January event links. Community/promotional source, not independent reporting. Verify with the relevant artist/organizer; no joining private groups or subscribing required. Ordinary dates go to Calendar under its sound filter. |
+| [Big Bells Digital magazine](https://www.bigbellsdigital.com/blog) | Smaller label/agency perspective, regional progressive promoters and artist developments. | Full Adriatic Pulse/Ruben Karapetyan article opened, with named author, official promoter and ticket links. Label/agency source with commercial interests; its own promotional claims require attribution. The example event is already known, not a new result. |
+| [Progressive House EU](https://progressivehouse.eu/) | Discovery hub across progressive media, labels and mixes. | Live homepage showed dated feeds and links to original publishers. Aggregator: follow the original article and primary evidence, deduplicate syndicated stories; do not count it as independent corroboration. |
+| [Attack Magazine](https://www.attackmagazine.com/) | Production, DJ tools, music business, education and concrete artist opportunities. | Homepage opened with production and industry content. Select consequential, useful stories; exclude ordinary product deals, affiliate lists and minor updates. |
+| [SISMO](https://sismo.live/es) | Supplementary Argentine/Latin American underground source for relevant artists and local scene leads. | Spanish homepage loaded current DJ-set listings; a specific indexed Emi Galván news URL was found but a current news index was not confirmed. `/es/noticias` returns 404. Use visible navigation/search, not guessed category URLs; broad genre coverage needs filtering. |
+| [Deep & Progressive](https://www.deepandprogressive.com/) | Secondary UK/Europe discovery source for progressive communities and promoters. | Homepage opened, but visible event listings were August/October. Keep lower priority until current activity is verified; old entries are backlog, not fresh news. |
+
+For smaller labels, use the existing verified primary-label pool alongside these media/community sources. Source discovery is not evidence of new qualifying news, and expanding this pool does not relax the no-third-party-interview or major-album rules.
+
 ### Applying sources in checks
 
 - Include four user outlets every run: Progressive Astronaut, Klubska Scena, Grotto/Clubber. Log failed access; try section, targeted site: query/supported browser. Unavailable does not mean no news.
