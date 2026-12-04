@@ -23,7 +23,7 @@ Deliver the editable design, caption and requested native exports, checking ever
 
 ## Select references for the task
 
-- [Release Radar and Retro Sunday: current 4:5 Telegraf/Monument layout, 45-second slides, ordered fades, opening cover, selection and matching music](../progresivna-suza/references/release-radar-and-retro-sunday.md).
+- [Release Radar and Retro Sunday: 4:5 track videos, editorial opening covers and captions, current typography/fades, selection and matching music](../progresivna-suza/references/release-radar-and-retro-sunday.md).
 - [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/editorial-canva-carousels.md).
 - [DJ set cover, video slides, logo and footer](../progresivna-suza/references/dj-set-video-carousels.md).
 - [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/visual-identity-and-video.md).
