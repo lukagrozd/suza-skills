@@ -1,6 +1,7 @@
 import copy
 import importlib.util
 import json
+import os
 import shutil
 from pathlib import Path
 import subprocess
@@ -71,8 +72,15 @@ class PrivacyTests(unittest.TestCase):
         # A clean working file must not hide a secret already in the Git index.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
+            # Hooks export repository-local Git variables. Keep this temporary
+            # repository from staging its synthetic fixture in the real index.
+            env = os.environ.copy()
+            local_vars = subprocess.check_output(
+                ['git', 'rev-parse', '--local-env-vars'], text=True).splitlines()
+            for name in local_vars:
+                env.pop(name, None)
             def git(*args):
-                return subprocess.run(['git','-C',str(root),*args],check=True,capture_output=True)
+                return subprocess.run(['git','-C',str(root),*args],check=True,capture_output=True,env=env)
             git('init','-q')
             (root/'record.md').write_text('USD'+' 123.45')
             git('add','record.md')

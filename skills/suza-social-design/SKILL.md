@@ -15,7 +15,7 @@ Find the verified brief or article, requested format, existing Canva design/temp
 
 ## Workflow
 
-Choose the format and read its rules before production. Use approved assets and actual user edits, with additional source and HQ photo research. Use the available Canva or video production tool and its instructions. Check native exports, layout, logo, footer, SWIPE/COMMENT, photo credits and editability. Deliver the working design, caption and requested exports. Involve suza-editorial for an article. Execute Facebook Page/group steps under the shared content workflow and confirm both permalinks; a design request does not itself authorize Instagram publication.
+Choose the format and read its rules before production. Use approved assets and actual user edits, with source and HQ asset research appropriate to that format. Use the available Canva or video production tool and its instructions. Check native exports, layout, logo, footer and editability. Supporting photographs, SWIPE/COMMENT and photo-credit checks apply only where the selected format calls for them. Deliver the working design, caption and requested exports. Involve suza-editorial for an article. Execute Facebook Page/group steps under the shared content workflow and confirm both permalinks; a design request does not itself authorize Instagram publication.
 
 ## Completion and verification
 
@@ -23,7 +23,7 @@ Deliver the editable design, caption and requested native exports, checking ever
 
 ## Select references for the task
 
-- [Release Radar and Retro Sunday: selection window, artwork, motion, music and original layouts](../progresivna-suza/references/release-radar-and-retro-sunday.md).
+- [Release Radar and Retro Sunday: approved 4:5 Monument template, 45-second slides, manual layout, selection, motion and matching music](../progresivna-suza/references/release-radar-and-retro-sunday.md).
 - [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/editorial-canva-carousels.md).
 - [DJ set cover, video slides, logo and footer](../progresivna-suza/references/dj-set-video-carousels.md).
 - [Visual direction, additional research, HQ photos, mixed carousel and A/B test](../progresivna-suza/references/visual-identity-and-video.md).

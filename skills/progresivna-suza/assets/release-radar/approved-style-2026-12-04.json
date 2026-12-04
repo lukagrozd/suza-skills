@@ -1,0 +1,156 @@
+{
+  "schema": "suza-release-radar-style-v1",
+  "approved_on": "2026-12-04",
+  "purpose": "Reusable style preset. Populate text from verified track metadata; this is not a live track record or a directly importable editor layout.",
+  "canvas": {
+    "width": 1080,
+    "height": 1350
+  },
+  "duration_seconds": 45,
+  "minimum_duration_seconds": 45,
+  "font": {
+    "family": "Monument Extended",
+    "regular_weight": 400,
+    "ultrabold_weight": 800,
+    "filenames": {
+      "400": "MonumentExtended-Regular.otf",
+      "800": "MonumentExtended-Ultrabold.otf"
+    }
+  },
+  "card": {
+    "x": 138,
+    "y": 72,
+    "width": 804,
+    "height": 1125,
+    "radius": 59,
+    "opacity": 0.05
+  },
+  "cover": {
+    "x": 163.5,
+    "y": 107,
+    "size": 753,
+    "radius": 33
+  },
+  "footer": {
+    "x": 440.5,
+    "y": 1255,
+    "width": 199,
+    "height": 46,
+    "opacity": 1,
+    "wordmark": {
+      "regular_text": "Release",
+      "ultrabold_text": "Radar",
+      "base_font_size": 16,
+      "text_offset_x": 45,
+      "text_slot_width": 154,
+      "fit": "uniformly reduce only font size if needed; vertically center actual ink",
+      "icon": "original Suza vector icon"
+    }
+  },
+  "text_order": [
+    "label",
+    "artist",
+    "track",
+    "mix",
+    "date"
+  ],
+  "text_styles": {
+    "label": {
+      "x": 540,
+      "y": 925,
+      "size": 25,
+      "fontWeight": 400,
+      "lineHeight": 1.15,
+      "letterSpacing": 0,
+      "align": "center",
+      "opacity": 0.9
+    },
+    "artist": {
+      "x": 540,
+      "y": 970,
+      "size": 48,
+      "fontWeight": 800,
+      "lineHeight": 1.15,
+      "letterSpacing": 0,
+      "align": "center",
+      "opacity": 1
+    },
+    "track": {
+      "x": 540,
+      "y": 1039,
+      "size": 25,
+      "fontWeight": 400,
+      "lineHeight": 1.15,
+      "letterSpacing": 0,
+      "align": "center",
+      "opacity": 1
+    },
+    "mix": {
+      "x": 540,
+      "y": 1069,
+      "size": 20,
+      "fontWeight": 400,
+      "lineHeight": 1.15,
+      "letterSpacing": 0,
+      "align": "center",
+      "opacity": 0.8
+    },
+    "date": {
+      "x": 540,
+      "y": 1138,
+      "size": 18,
+      "fontWeight": 400,
+      "lineHeight": 1.15,
+      "letterSpacing": 0,
+      "align": "center",
+      "opacity": 0.65
+    }
+  },
+  "date_format": "D MMMM YYYY",
+  "background": {
+    "blur": 58,
+    "brightness": 0.49,
+    "color": 0.88,
+    "motion": true,
+    "source": "same release cover only",
+    "cache_width": 1500,
+    "cache_height": 1875,
+    "glass_additional_blur": 20,
+    "glass_crop_offset_x": 8,
+    "glass_crop_offset_y": -6,
+    "speed_multiplier": 1.3,
+    "pan_x_amplitude": 120,
+    "pan_x_period_seconds": 36,
+    "pan_y_amplitude": 65,
+    "pan_y_period_seconds": 44,
+    "pan_y_phase": 0.35,
+    "zoom_base": 1.025,
+    "zoom_amplitude": 0.025,
+    "zoom_period_seconds": 45,
+    "zoom_phase": 0.5,
+    "motion_function": "sin",
+    "pan_x_phase": 0.5
+  },
+  "text_reveal": {
+    "label": {
+      "start": 0.2,
+      "duration": 0.6
+    },
+    "artist": {
+      "start": 0.85,
+      "duration": 0.75
+    },
+    "track": {
+      "start": 1.65,
+      "duration": 0.65
+    },
+    "mix": {
+      "start": 2.3,
+      "duration": 0.5
+    },
+    "date": {
+      "start": 2.95,
+      "duration": 0.55
+    }
+  }
+}
