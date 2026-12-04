@@ -18,6 +18,29 @@ Release Radar is a Monday video series. Use the confirmed date of the particular
 - Beatport is the user's source for release covers and audio previews. During production obtain the highest available original cover and the preview of the exact selected version. Retain provenance and actual dimensions/audio duration; flag missing assets instead of substituting another track or inventing a source URL.
 - If a displayed Beatport image is only a thumbnail, inspect the actual track/release page's `og:image` or `twitter:image` metadata for an observed HQ source. The production examples used original 1400 × 1400 covers. Do not guess image-size URLs or present an enlarged 500 px thumbnail as an original HQ asset.
 
+### Approved editorial direction
+
+December 4, 2026: the user chose **both important new releases and discoveries**, then accepted the following initial musical direction. Build a recognisable Suza selection within progressive house and its surrounding electronic scene. A candidate can serve both purposes; keep the balance flexible rather than imposing fixed famous/new-artist or label quotas.
+
+Apply these listening criteria equally to established artists and new names:
+
+- **Groove:** bass and percussion create movement and sustain attention.
+- **Development:** the arrangement evolves, tension builds and the track has a meaningful flow.
+- **A recognisable detail:** a melody, harmony, texture or rhythmic turn gives the track an identity.
+- **Emotion or atmosphere:** the direction can be emotional, hypnotic, dark or energetic, with a reason to return to it.
+- **An authorial signature:** the music has a distinctive character worth highlighting.
+
+Accepted stylistic calibration references:
+
+| Reference | Editorial focus |
+| --- | --- |
+| [Guy J, Lamur](https://www.youtube.com/watch?v=6cMctjKUDFE) | A memorable melodic theme and emotional progressive direction. |
+| [Guy J, Small Alarms](https://www.youtube.com/watch?v=HtrbdJ1GKBw) | Hypnotic movement, percussive groove and atmospheric depth. |
+| [Guy Mantzur & Roy Rosenfeld, Epika](https://kxrecords.bandcamp.com/album/epika-deeyo) | Groove, melodic character and gradual development of intensity. |
+| [Sasha, Xpander](https://www.youtube.com/watch?v=HRqPeKbYoGw) | Development of an idea, tension and a strong resolution. |
+
+These older tracks calibrate taste; new Radar candidates still need to satisfy the issue's date window and exact-version checks. Record a candidate's relevance/discovery role and the basis of its musical assessment. Artist/label reputation is a research signal, not proof that the listening criteria are met. Apply sound judgments only to actual audition or an explicit editorial assessment; do not infer them from metadata alone. Acceptance of this direction does not approve an existing shortlist, establish that its previews were auditioned, authorize a new production batch or permit publication. Keep concrete selection decisions and feedback in the private issue record.
+
 ## Release Radar production format
 
 - **4:5, 1080 × 1350. One track is one separate video slide for a carousel.** The user explicitly corrected the combined 9:16 Reel assumption. Do not join the slides into one Reel unless a later brief asks for that.
