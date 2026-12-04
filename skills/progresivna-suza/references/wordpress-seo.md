@@ -148,7 +148,7 @@ User correction November 20, chat `PRIVATE_RECORD_ID`, Innerbloom XI: after prep
 ## Entry, verification and publication
 
 1. After entry approval, use existing site blocks/format; set title/body/excerpt/author/categories/tags/featured image/supported SEO. Verify plugin write support; core REST does not guarantee plugin metadata. Do not guess hidden keys or call local-only SEO completed.
-2. Save ID/edit-preview URL; reread content/SEO. Review desktop/mobile headings, spacing, photos/credits, links/embeds. Distinguish draft preview/publication.
+2. Save ID/edit-preview URL; reread content/SEO. Review desktop/mobile headings, spacing, photos/credits, links/embeds. Distinguish draft preview/publication. Confirm that the actual page viewport changed before calling a mobile check complete: a successful viewport-setting response alone is insufficient. If it remains desktop-sized, record mobile layout as unverified. Observed browser limitation, December 4, 2026.
 3. Publish/schedule only under authorization covering final version/step. Align Europe/Belgrade, site timezone/exact date for schedules. After errors/timeouts, check saved ID/status before retrying to avoid duplicates.
 4. Verify public URL/status/rendered article and actual HTML title, description, canonical, robots/schema. Check Home/relevant archive; Publish confirmation does not prove Home visibility. If missing, check status/language/category/existing display rules before theme/global changes. Report confirmed/limited checks, not all-complete from API success.
 5. Return public or draft/preview link and brief saved/published/verified/limitation status. Keep research separate from clean publication copy.
