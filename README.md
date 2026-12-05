@@ -83,6 +83,8 @@ The [film-series reference](skills/progresivna-suza/references/film-series.md) c
 
 ### Social design and video
 
+The [format and performance procedure](skills/progresivna-suza/references/social-performance.md) applies the November 14–December 1 report to goal-led planning: authentic artist/music Reels, useful Recommended and tracklist carousels, stronger static-story covers and reference guides. It preserves approved series formats, keeps account metrics private, and defines comparable counts/rates, observation windows and tests without promising results or creating posting authority.
+
 Use the appropriate reference for [editorial/news carousels](skills/progresivna-suza/references/editorial-canva-carousels.md), [DJ set video carousels](skills/progresivna-suza/references/dj-set-video-carousels.md), or [mixed carousels and visual direction](skills/progresivna-suza/references/visual-identity-and-video.md). These cover narrative, authentic HQ media, visible photographer credits, original logos, layout, editable Canva delivery and native export checks. A preview or contact sheet is not a final export, and a still-image review does not verify video playback. [Facebook distribution](skills/progresivna-suza/references/channels-and-external-sources.md) includes active Page identity, link-preview checks and separate Page/group results.
 
 ### Events and event finances
