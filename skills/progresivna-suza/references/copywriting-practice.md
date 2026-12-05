@@ -124,6 +124,8 @@ For internal updates, lead with the decision/changed status, explain its practic
 
 ## Review and learning
 
+For Instagram planning and reviews, use the [Suza format and performance procedure](social-performance.md), including its dated evidence limits, goal-specific measures and comparison windows. Keep a strong absolute result separate from a high rate, and test useful openings/actions without changing approved series formats.
+
 Match success to the job: clicks, continuation, episode starts, meaningful listening, correct recall, useful replies and purchases are different outcomes. Scroll depth is a proxy; likes/replies do not prove sales or support.
 
 When testing is requested and feasible, compare a meaningful controlled change with the same underlying facts/offer and reasonably comparable exposure. Define metric, denominator, observation period and adverse signals beforehand. Sequential organic posts are exploratory because timing/reach differ. Small counts do not justify a confident winner. Do not promise a statistical association or a paper's maximum uplift.
