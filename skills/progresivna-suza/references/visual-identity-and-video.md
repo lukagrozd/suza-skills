@@ -51,6 +51,20 @@ User accepted **revision 4** November 12: “Excellent, write everything into th
 
 Graphic appearance approved; new native Canva design, final production export and Instagram publication still unconfirmed. Previous completed DJ-set carousel has separate status.
 
+## Live performance Reels from supplied clips
+
+Direct corrections, December 7, 2026, while adapting a Hernán Cattaneo / Sunsetstrip Mendoza clip for Instagram and the Facebook Page:
+
+- For this live-performance layout, place the **original Suza logo at the top center**. Remove the assistant-added “LIVE MOMENTS” label. Keep artist/event identification clear; do not transfer this positioning to approved carousel templates automatically.
+- Preserve the supplied performance and original audio. When a landscape recording needs a 9:16 adaptation, the reviewed draft retained the full frame over a dark blurred extension, with Monument Extended typography. This is a usable reference, not a requirement to blur every Reel. Source resolution remains a quality limit even when the export is 1080 × 1920.
+- Try available download tools before asking the user to resend a public clip. In this session, browser media download exposed no usable URL, but `yt-dlp` downloaded the supplied public Facebook Reel without account cookies. Use scratch dependencies when needed; do not read credentials or browser cookies without authorization. Verify the downloaded footage, duration and audio before editing.
+- **A reposting account is not necessarily the original videographer.** La Vibra was the Facebook uploader, but the user explicitly corrected the attribution. Remove that false credit from both the rendered video and caption; retain the source URL and attribution uncertainty in the private project record. This does not remove the foundation's requirement to credit a genuinely identified photographer.
+- Write enough caption context for this brief. The user rejected the bare event name plus “Were you there?” and asked for a longer text. Use verified event details and a natural community voice; do not make all future captions long by default. Preserve the latest accepted text when copying between platforms.
+- **Tag the featured artist on both Instagram and Facebook.** Direct December 7 correction: Hernán should have been tagged on both platforms. Before publishing artist-led social content, select the verified official account in each platform's native tagging control and check the saved tag. A written name or hashtag is not a native tag. Do not substitute a collaborator invitation for a tag without an instruction. Verify accounts live rather than treating a stored handle as permanent.
+- On Instagram, an existing Reel can be corrected through More Options → Edit → Tag People → select the official account → Done. Check the public **Tags** list afterward. On Facebook, use **Tag/collaborate → Tag people**, select the official Page and confirm Done; verify the prepared tag and the published result separately.
+- Check destinations again after tagging. In this session, Facebook changed **Share to story** from an existing automatic-sharing default to **Off (disabled)** after the artist tag was added. This is an observed UI result, not a dependable workaround or authority to change future distribution. Respect the requested Page/Story/group scope and actual approval requirements; never assume Instagram publication also published the Facebook copy.
+- Keep each channel's permalink, caption, tag verification and publication status in the private project record. A posting spinner is not completion; do not click Post again while processing.
+
 ## Educational video and Reels
 
 Source: “Analyze the channel and write scripts”, November 11. User chose original English Suza content inspired by SuperProgressive analysis. Analysis/production notes are Serbian.
