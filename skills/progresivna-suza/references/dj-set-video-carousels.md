@@ -6,15 +6,15 @@ Saved November 12, 2026 from the conversation supplying YouTube sets/Canva templ
 
 For selecting/editing real DJ performances into Instagram carousels. Educational Reels, Tales copy/other Suza formats have separate rules.
 
-## Website Recommended: new carousel after 5–10 sets
+## Website Recommended: ten-set carousel
 
-Direct November 24, 2026 instruction: “When 5–10 new Recommended sets accumulate on the website, prepare a new carousel in this format without repeating previous-carousel sets.”
+Direct December 8, 2026 instruction: save the format for future editions as **ten sets, 40 seconds per video, with the cover artist kept out of the first set slide immediately after the cover**. This supersedes the November 24 five-to-ten-set selection size and the earlier 20-second multi-set clips. The single-set variant below retains its own limits.
 
-- Count newly public website sets not yet used in prior carousels. At 5–10, prepare a selection in the existing format; five suffices, no need to wait for ten. If more, select 5–10 and retain others for next time.
+- Count newly public website sets not yet used in prior carousels. Prepare an edition with **exactly ten distinct sets**. If fewer qualify, continue collecting; if more qualify, select ten and retain the others for the next edition.
 - New means newly added to Recommended/unused in carousels, not necessarily a new performance/upload. Candidates not yet on the website do not count. Verify availability/latest [Recommended corrections](calendar-and-recommended.md#recommended--suza-recommends).
 - Read earlier set lists/delivered or saved carousel logs, including `carousel-draft/revision-7/set-list.md`. Deduplicate by YouTube ID and same performance across channels. Another recording of the same performance is not new; another performance by the same artist may be. Missing history is an open check, not proof of nonuse.
 - Save artists/performances, source URLs/IDs, timestamps, date and package path/Canva link. Track inclusion/preparation/delivery separately from Instagram publication. Do not automatically reuse delivered sets because publication is unconfirmed; distinguish withdrawn drafts.
-- Existing format: separate video cover, about 20-second original-audio slide per set, 4:5, Telegraf, original logo/white website-SWIPE footer. Cover uses a different segment from that performance's set slide. English caption invites full sets in Recommended via an actual website route. Prior seasonal title is not permanent; closing CTA is optional/agreed.
+- Current format: **one 40-second video cover plus ten 40-second set slides, eleven videos total**, original audio, 4:5, Telegraf, original logo/white website-SWIPE footer. Cover uses a different, nonoverlapping segment from that performance's set slide. **The first set slide after the cover must feature another artist**, even if the cover artist has a different performance in the selection; place the cover artist's set later. English caption invites full sets in Recommended via an actual website route. Update cover/caption counts to ten. Prior seasonal titles are not permanent; a closing CTA is optional/agreed and additional to the ten sets.
 - Deliver Canva working version with accurate editability description, separate numbered MP4s and source/timestamp list. This defines preparation trigger, not a new automation, schedule change or Instagram/other hosted-write permission.
 
 ## Inputs, selection and order
@@ -37,20 +37,22 @@ A separate final CTA counts within ten: cover + up to eight clips + final. Final
 - Cover identifies one artist/performance, not a count of new sets. Number parts or use verified track titles only when useful; do not invent IDs.
 - Same delivery: separate numbered MP4 cover/clips and one YouTube source with every timestamp. Defines a future format, not an instruction to rework an earlier link immediately.
 
-## Selecting 20 seconds
+<a id="selecting-20-seconds"></a>
+
+## Selecting excerpts
 
 - User explicitly requested **peak-time moments**. Seek active rhythm/bass/good musical moments with useful framing; arbitrary timestamps are not finished editorial selection.
 - Compare candidates. Where listening is possible, check phrase, break/drop and entry/exit. Bass, RMS/rhythmic regularity can narrow choices; loudness alone does not establish a peak.
-- Test compared three short later-set windows, choosing a continuous 20 seconds. Practical shortlist method, not a rule that 50%, 66%/80% is best.
+- Compare several nonadjacent windows, then choose a continuous **40 seconds for the multi-set format**. The earlier test compared three later-set windows and chose 20 seconds; it is a historical shortlist example, not a rule that 50%, 66%/80% is best. Review the entire selected duration, including later camera cuts when extending a clip.
 - Do not claim whole-set listening/absolute peak if only technical comparison/visual review occurred. Provide exact timestamps.
 - If rejected, replace that clip/check framing while retaining accepted other sets. First Tantum choice rejected; later 01:59:44–02:00:04 candidate lacked separate final-favorite confirmation.
 - Preserve original performance audio. No voiceover, generated music/AI video without separate request.
 
 ## Set slide
 
-- Starting **1080 × 1350, 4:5**, **20 seconds**, full-frame with preserved aspect/thoughtful crop.
+- Starting **1080 × 1350, 4:5**, **40 seconds for the multi-set format**; the single-set variant uses its separately agreed duration. Full-frame with preserved aspect/thoughtful crop.
 - User rejected the blue panel below video. No solid panel/black bars; natural blue stage lights remain.
-- Inspect multiple frames throughout 20 seconds. Center 16:9-to-4:5 crop may cut off the DJ; adjust horizontal position/change with cuts.
+- Inspect multiple frames throughout the full clip. Center 16:9-to-4:5 crop may cut off the DJ; adjust horizontal position/change with cuts.
 - White artist heading/shorter performance description lower over video, slight bottom darkening. Avoid faces/important action.
 - **All venue/location/date descriptions use identical font, size/leading and UPPERCASE.** User reference: “Digweed is good.” Copy that description style, not a vaguely similar system font.
 - First template style comes from page-5 paragraph. Changing `font_weight`/capitalization does not change font family. Remove inherited inter-page family differences.
@@ -70,7 +72,7 @@ A separate final CTA counts within ten: cover + up to eight clips + final. Final
 
 ## Video cover
 
-- Latest choice: full-frame 4:5 **video cover**, executed as 20 seconds/original audio/separate MP4.
+- Full-frame 4:5 **video cover**, **40 seconds for the multi-set format**, original audio, separate MP4. Earlier 20-second cover exports are historical examples.
 - Multi-set title briefly represents selection with original logo/agreed category, emphasizing listening below. Update any number after final selection. Single-set cover identifies its artist/performance.
 - **Latest correction: website/SWIPE also on cover.** November 12 user flagged omissions and supplied Balance Croatia 2027 Instagram reference, superseding no-footer instruction. Same sharp white footer at bottom.
 - Main footage follows user choice. November 12: Parra for Cuva rejected, then Guy J b2b Guy Mantzur proposal rejected, **Marsh** selected. Specific edition choice, not future artist bans/removal of their set slides.
@@ -147,7 +149,7 @@ Keep bottom darkening across Marsh footage. Transfer approved graphic layout to 
 - Fix blurred text in its layer, not merely by enlarging video. Test H.264 export used CRF 16/original audio. Upscaling is not extra original detail.
 - Deliver **separate numbered MP4 per slide**: `01-cover.mp4`, then sets. User uploads slide by slide into one carousel. Combined video is preview only.
 - ZIP includes individual MP4s/source URLs/timestamps. Combined preview may be outside ZIP to avoid video duplication.
-- Verify every video decodes, is 1080 × 1350/20 seconds, has audio stream/signal; cover must move.
+- Verify every video decodes, is 1080 × 1350, has the agreed duration and an audio stream/signal; cover must move. For the multi-set format, verify **eleven 40-second videos**, ten distinct sets, cover/caption count ten, and a first set artist different from the cover artist. Check this order in the final numbered files and the native upload preview.
 - Review actual exports/Canva draft: no blue panel/bars, matching uppercase descriptions/white footer, original top-right set logos, useful framing. Cover matches chosen artist/latest separate layout/category/footer.
 - Shared-footer pixel/hash comparison across text layers catches missing/darkened copies. Check logos across all N set slides separately; logo is not in footer.
 - Preparing files does not authorize Instagram publication.
@@ -160,3 +162,7 @@ Keep bottom darkening across Marsh footage. Transfer approved graphic layout to 
 - Read actual sources/asset-element IDs/status from `carousel-draft/draft-state.json` and latest `set-list.md`; do not store transient transactions/signed URLs in durable rules.
 - User explicitly said “Save this version” November 12 for earlier ten-slide preview; commit confirmed. Later `revision-6` with Astral: 11 verified local videos in `DAHaua85LOk`, nine corner logos/identical set footers. Cover/Astral checked by decoding/audio signal; nine unchanged MP4s byte-compared with verified v5. User then approved “Save the addition”; commit/readback confirmed 11 pages. Instagram publication unconfirmed.
 - After v6, user approved static Telegraf layout from `IMG_2402.PNG` and final video. v7 cover verified 1080 × 1350, 24 fps, 20 seconds, original Marsh audio bitstream/motion preserved; five-frame review confirmed layout. Saved permanently in `DAHaua85LOk`; readback 11 pages. Confirmations in `draft-state.json`, `revision-7/final-state.json`. Instagram publication unconfirmed.
+
+## Website Recommended: new carousel after 5–10 sets
+
+Legacy link target. The December 8 [ten-set format](#website-recommended-ten-set-carousel) supersedes the former five-to-ten-set threshold.
