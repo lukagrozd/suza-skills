@@ -17,6 +17,14 @@ Initial review October 2, 2026; Facebook access/publication updated November 16.
 
 [Facebook Party Guide permalink](https://www.facebook.com/progsuza/posts/pfbid0R9hhbqJzxpWE93eSZi1pomyeEdyH5XUiFNhuUQZmHpA831uUZN9NckvQoU6DmFfBl) uses the Instagram sample's same short selection/save-the-dates caption: one text on two platforms, not independent voice rules. Partially visible [Follow the Rabbit Reel](https://www.facebook.com/reel/PRIVATE_MESSAGE_ID/) announces interesting records; full caption/final series name unconfirmed.
 
+## Instagram to Facebook sharing
+
+Direct user instruction, December 8, 2026: when publishing Suza content on Instagram, enable sharing to the **Progresivna Suza Facebook Page** as part of the same publication workflow. Check the actual Facebook sharing option before Share and confirm the Page destination, rather than a personal Facebook profile. A later instruction to defer or restrict a channel takes precedence.
+
+- Verify the Facebook result and save its permalink separately from Instagram. A checked option or successful Instagram post alone does not prove Facebook publication.
+- If native cross-sharing is unavailable or fails, publish the same accepted media and latest caption manually to the Suza Page, preserving order and verifying artist tags where the native controls permit. Check for an existing Facebook copy first to avoid duplicates; report any unavailable tags or setting errors accurately.
+- This instruction concerns the Page. The article-specific Page/group procedure below and the separately agreed Reel Story workflow retain their own scope.
+
 ## Facebook: article publication on Page and group
 
 Saved at the user's request November 16, 2026 after the successful Marsh test. The user first asked about copying a website URL to the Page and immediately sharing in the group, then selected **Marsh**. [Confirmed posts/status](history-and-status.md#sony-mdr-3r-and-marsh-home-november-16-2026); detailed record `output/social-news-2026-11-16/website-articles/marsh-facebook-state.json`.
