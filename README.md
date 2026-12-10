@@ -10,7 +10,7 @@ Shared workflows, rules and approved examples for Progresivna Suza. This package
 | [suza-records](skills/suza-records/SKILL.md) | Masters and Drive audio, Proton upload and metadata, royalties, expenses, contract preparation, private promotion, YouTube, Bandcamp, feedback and label finances. |
 | [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, separate host/guest tracklists, platform descriptions, interview promotion and audio-introduction copy. |
 | [suza-editorial](skills/suza-editorial/SKILL.md) | Daily scene research, news selection, interviews, Calendar, Recommended, film discovery and English/Spanish WordPress articles with SEO and media. |
-| [suza-social-design](skills/suza-social-design/SKILL.md) | Editable Canva news/release/interview carousels, DJ set videos, mixed carousels, film posts, Reels, captions, native exports and authorized social publishing. |
+| [suza-social-design](skills/suza-social-design/SKILL.md) | Release social promo packs, track previews, artist carousels, English HTML asset overviews, editable Canva editorial/interview carousels, DJ set and film videos, captions, native exports and authorized social publishing. |
 | [suza-events](skills/suza-events/SKILL.md) | Event planning, booking, hospitality, production, camping, promotion, tickets, bars and final reconciliation. |
 | [suza-web-studio](skills/suza-web-studio/SKILL.md) | Website 3.0, the separate internal Studio, code, CMS, hosting, archive recovery, language integration and the boundary with the separate ID Finder project. |
 
@@ -34,7 +34,8 @@ Load the shared foundation and the relevant specialist, then only the references
 Example requests:
 
 - “Prepare the SoundCloud descriptions for this Tales episode using the attached brief.”
-- “Prepare the promo package for this release without sending it.”
+- “Create a release social promo pack from the current artwork and masters, with track previews, announcement and OUT NOW videos, artist materials, and an English HTML overview with a separate caption to copy for each asset. Do not publish the posts.”
+- “Prepare the private promo email campaign for this release without sending it.”
 - “Upload this release's WAV and MP3 files to Drive, then prepare Proton metadata, royalties and expenses without sending contracts.”
 - “Complete the content package for this story; keep WordPress as a draft.”
 - “Check Calendar, Recommended sets and scene news; separate verified additions from proposals.”
@@ -63,7 +64,9 @@ The [opinion-column guidance](skills/progresivna-suza/references/writing-voice.m
 
 ### Records releases
 
-The [release social promo pack](skills/progresivna-suza/references/records-social-promo-pack.md) preserves the SUZA040 campaign format for future releases: original artwork, track previews, artist carousel, announcement and OUT NOW videos, compact typography, audio-derived waveforms, captions and an English HTML overview with per-asset copy controls.
+The [release social promo pack](skills/progresivna-suza/references/records-social-promo-pack.md) is the reusable format developed from SUZA040 for future releases. It connects Records metadata with Social & Design production: original artwork, one-minute 4:5 feed previews, selected vertical previews, an artist carousel, and matching announcement and OUT NOW videos with audio-derived waveforms. Use each new release’s verified dates, tracklist, durations, platform marks and smartlink, together with the user’s current selection of materials.
+
+Delivery includes PNG/JPG graphics, MP4 videos and one English HTML overview with previews, original-file links, individual captions and Copy caption controls, plus shared carousel captions. Keep the clean source artwork out of the overview. The format, compact layout, motion and file-selection rules live in the linked procedure. This social asset pack is separate from the private HTML promo email below; neither preparing it nor saving it authorizes public posting.
 
 The [release procedure](skills/progresivna-suza/references/records-release-procedure.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
 
