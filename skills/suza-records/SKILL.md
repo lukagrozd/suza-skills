@@ -23,6 +23,7 @@ Deliver the requested part of the release record, metadata, copy, promo package,
 
 ## Select references for the task
 
+- [Release social promo pack: graphics, track previews, announcement/OUT NOW videos, captions and English HTML overview](../progresivna-suza/references/records-social-promo-pack.md).
 - [Full release procedure, project record, phase order and open decisions](../progresivna-suza/references/records-release-procedure.md).
 - [Release copy, mastering correspondence, promo lists and individual sending](../progresivna-suza/references/suza-records.md).
 - [Approved HTML promo template, always-dark Gmail delivery, personalized draft repairs and assets](../progresivna-suza/references/records-promo-email-template.md).

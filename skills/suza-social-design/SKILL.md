@@ -25,6 +25,7 @@ Deliver the editable design, caption and requested native exports, checking ever
 
 ## Select references for the task
 
+- [Release social promo pack: graphics, track previews, announcement/OUT NOW videos, captions and English HTML overview](../progresivna-suza/references/records-social-promo-pack.md).
 - [Goal-led format choices, Reel openings, useful save/share actions and comparable performance reviews](../progresivna-suza/references/social-performance.md).
 - [Release Radar and Retro Sunday: 4:5 track videos, editorial opening covers and captions, current typography/fades, selection and matching music](../progresivna-suza/references/release-radar-and-retro-sunday.md).
 - [NEWS/release design, approved SVG, caption and native QA](../progresivna-suza/references/editorial-canva-carousels.md).

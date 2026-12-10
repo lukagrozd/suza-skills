@@ -63,6 +63,8 @@ The [opinion-column guidance](skills/progresivna-suza/references/writing-voice.m
 
 ### Records releases
 
+The [release social promo pack](skills/progresivna-suza/references/records-social-promo-pack.md) preserves the SUZA040 campaign format for future releases: original artwork, track previews, artist carousel, announcement and OUT NOW videos, compact typography, audio-derived waveforms, captions and an English HTML overview with per-asset copy controls.
+
 The [release procedure](skills/progresivna-suza/references/records-release-procedure.md) covers master receipt and checks, Drive filenames and folder structure, Audacity MP3 export at 320 kbps, private SoundCloud promos with original downloads, Proton WAV upload and metadata, artist profiles, royalty shares, mastering expenses and contract preparation. The final release title is required before sending contracts; artwork may follow later. Preparing a release does not authorize sending contracts or promo emails.
 
 Final Proton scheduling/submission, delivery deadlines, store selection and exclusivity terms remain open steps. Check the current project record and service requirements before continuing; the skill does not establish that a release has been scheduled or distributed.
