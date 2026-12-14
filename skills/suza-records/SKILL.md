@@ -25,6 +25,7 @@ Deliver the requested part of the release record, metadata, copy, promo package,
 
 - [Release social promo pack: graphics, track previews, announcement/OUT NOW videos, captions and English HTML overview](../progresivna-suza/references/records-social-promo-pack.md).
 - [Full release procedure, project record, phase order and open decisions](../progresivna-suza/references/records-release-procedure.md).
+- [Public SoundCloud audio previews: cutting, duration, metadata, upload and playback verification](../progresivna-suza/references/suza-records.md#public-soundcloud-previews).
 - [Release copy, mastering correspondence, promo lists and individual sending](../progresivna-suza/references/suza-records.md).
 - [Approved HTML promo template, always-dark Gmail delivery, personalized draft repairs and assets](../progresivna-suza/references/records-promo-email-template.md).
 - [YouTube uploads, metadata, playlists and ID Hunter collaboration](../progresivna-suza/references/records-youtube.md).

@@ -41,6 +41,17 @@ Saved December 2, 2026, from the SUZA040 upload and the user’s corrections, tr
 
 The [SUZA040 brief](dated-briefs.md#suza040-andrewzvee) contains release-specific notes and the location of private continuation records.
 
+### Public SoundCloud previews
+
+Saved December 14, 2026, after the SUZA040 preview upload. Luka's correction: **future SoundCloud audio previews should be 3 minutes (180 seconds) per track**. The already published two-minute SUZA040 previews remain unchanged; do not recut or replace them for this rule. This duration applies to SoundCloud audio previews, independently of the feed/Reel video lengths in the [social promo pack](records-social-promo-pack.md).
+
+1. Identify the release from the current record and verify its ordered tracklist, final masters, artwork, dates and public release smartlink. Inspect the account and existing uploads to avoid duplicate previews. Preserve existing private full-master promos and manual edits.
+2. Cut one lossless WAV excerpt per track, normally 180 seconds, using an appropriate section of that track's actual final master. An earlier selected excerpt can guide the starting point, but extending a two-minute selection still needs a suitable three-minute range. Keep the source seek and duration in the release record. Use short opening and smooth ending fades, preserve source quality and verify exact duration, channel integrity and audible boundaries.
+3. Use the release's original cover and clear public titles such as `Artist - Track (Verified Mix Version) [PREVIEW]`. Group the tracks in release order in a distinct preview EP/playlist, following the current catalogue/artist/EP naming. Never expose a private-master playlist or its secret links as a shortcut.
+4. Set the main artist, label and verified genre on the EP and each track. For Progressive House, use the Custom genre value, not only a tag. Give each track an individual English description led by its title and role on the release, with the correct preview duration, confirmed dates, mastering credit, public buy/pre-save link and [shared footer](working-formats.md#footer). The EP description carries the ordered tracklist. Do not reuse a generic EP description unchanged for every track or claim preorder is active without checking.
+5. Public preview uploads use public visibility and **direct downloads disabled**. The separate private full-master promo keeps its private visibility and original-download settings. Follow the actual upload request and existing authorization; saving this procedure alone does not authorize a future public upload. Do not enable optional amplification, paid promotion or distribution as part of a routine preview upload.
+6. Verify upload completion and open the resulting EP/playlist. Check track count/order, individual durations, cover, persisted titles, artist, genre, descriptions, purchase link and disabled direct downloads. Test playback and retain the actual resulting URLs in the release's private project record. Report the saved/published result, not merely that files reached the upload form.
+
 ### Promo email
 
 Agreed in the SUZA039 conversation November 10, 2026; saved in the skill November 11 at the user's request.

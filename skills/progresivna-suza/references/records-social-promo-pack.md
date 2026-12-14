@@ -41,6 +41,8 @@ For the first mixed feed carousel, use original artwork followed by the track pr
 - Do not fill space with THREE ORIGINALS, a generic location sentence, a repeated artist/date footer, or prominent mastering/copyright text. Preserve credits baked into the supplied original artwork. Use useful release details to complete an otherwise empty slide.
 - Use a simple artist-name heading for the biography, not FROM / LIMASSOL. Keep the heading lower than the logo and the body readable. Use verified artist information and visible photo credits under the shared rules.
 
+For public SoundCloud audio excerpts, use the separate [SoundCloud preview procedure](suza-records.md#public-soundcloud-previews). Its audio-preview duration does not change the video durations in this pack.
+
 ## Motion, audio and waveform
 
 - Keep the approved static composition in the video. Reveal text progressively in compact groups. The background stays still or uses only an extremely subtle uniform zoom; no wiggle, warping, mesh deformation or large drifting movement.

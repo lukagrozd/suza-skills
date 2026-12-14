@@ -93,6 +93,8 @@ Use the current Promo List, verified personalization and deduplicated addresses.
 
 **OPEN:** possible follow-up and the operational process for adding interested contacts to Proton's promo list. An email invitation does not itself add a contact.
 
+Public audio previews are a separate step from private full-master promotion. When requested, follow [public SoundCloud previews](suza-records.md#public-soundcloud-previews) for cutting, metadata, upload and verification.
+
 ## 5. Public promotion
 
 Prepare the main announcement with a short verified artist introduction, a separate Reel caption per track and requested platform descriptions/visuals. Match the Beatport CTA to actual status and purchase route. Follow [Records content and voice](suza-records.md).
