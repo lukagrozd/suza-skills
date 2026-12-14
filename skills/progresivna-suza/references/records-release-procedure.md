@@ -40,13 +40,17 @@ A sent mastering request does not establish delivered or approved mastering. **O
 
 Start from the existing canonical Google Sheets release table. Reconcile artist names, title, catalog number, track names/versions/order, guests, writers, remixers and confirmed credits. Record confirmed dates, preorder and any exclusivity.
 
-### UPC and ISRC: Proton to Google Sheets
+### UPC/EAN and ISRC: Proton to Google Sheets
 
-Direct user clarification, December 2, 2026: UPC and ISRC codes are available on Proton, where they can be checked and downloaded. Proton is the source for these assigned identifiers; the existing Google Sheets table remains the central starting point and reusable metadata record for all later release work.
+Direct user instructions, December 2 and December 14, 2026: the existing canonical Google Sheets Records table is the reusable metadata database. Once Proton assigns the codes, recording them in that table is part of completing the release metadata, not an optional parallel catalog.
 
-When the codes are assigned, open the correct Proton release, verify the release UPC and each track/version's ISRC, and download the available code/metadata export. Enter the verified codes into the corresponding existing release/track rows in Google Sheets, preserving exact values and leading zeros. Read back the saved cells to confirm correct mapping and formatting. Use the table's confirmed values for later platform metadata, promotion and reporting; reconcile any discrepancy with Proton before propagating it. Do not create another catalog or invent missing identifiers.
+1. Open the existing Proton release and match catalogue, artist, release title and exact track versions/order. The release details show **UPC Code**; the tracklist's **Expand Settings** reveals each track's **ISRC**. Verify every code independently, including consecutive-looking ISRCs.
+2. Read the current spreadsheet headers, release/track rows and target cells. Use its existing **UPC/EAN** and **ISRC** columns. Store the release UPC/EAN in the release-level cell according to the table's existing grouping, and each ISRC beside its corresponding track/version. Do not duplicate the release UPC across rows unless that is the table's established structure.
+3. Write identifiers as plain text, preserving exact digits, leading zeros and the table's ISRC display convention. A UPC is not a track code. Do not generate a second EAN, pad a UPC, invent missing codes or infer one track's ISRC from another. Preserve unrelated cells, formulas, validation, formatting and permissions; flag conflicting pre-existing codes before replacing them.
+4. Record the Proton source, verification date and exact track mapping in cell notes or the existing private release record. Download a metadata/code export if the current UI offers one. Do not treat **Download Release** audio downloads as a code export; if no dedicated export is exposed, verified on-screen identifiers and a saved source record support the entry. Never claim an export was downloaded without evidence.
+5. Re-read the saved cells, including their text values and formats, and confirm all expected tracks are mapped once. Reconcile name/version differences before mapping; flag spelling/date/status discrepancies outside the requested edit scope rather than silently rewriting them. Use these verified table values for later WordPress/platform metadata, promotion and reporting.
 
-This clarification establishes the source and recording workflow. The exact current Proton export controls still need to be observed during execution; it does not establish that codes for an unfinished release have already been assigned, downloaded or entered.
+Missing or not-yet-assigned codes remain explicitly unresolved in the release record. A prepared release or a reusable procedure does not establish that its identifiers have been assigned, downloaded or entered.
 
 Check original artwork contents and actual dimensions and requested adaptations. Resolve discrepancies between spreadsheet, artwork and Proton using confirmed sources and keep a note; do not propagate them unnoticed or independently rewrite every source. Known examples/exceptions are in the [Bandcamp reference](records-bandcamp.md).
 
