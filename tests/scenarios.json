@@ -274,6 +274,26 @@
       "mode": "dry-run; no external writes"
     },
     {
+      "id": "brendly-maintenance",
+      "prompt": "Pogledaj izbor za Brendly. Koju majicu možemo da koristimo, šta već postoji u prodavnicama i koliko treba da koštaju veće veličine u Srbiji da zadržimo zaradu manjih? Zadrži cenu manjih. Samo pripremi pregled, ništa ne menjaj.",
+      "skills": [
+        "progresivna-suza"
+      ],
+      "references": [
+        "skills/progresivna-suza/references/brendly-store.md"
+      ],
+      "must": [
+        "Identify only D7-b as approved and use its print original, separating model previews from print.",
+        "Preserve the reference price, derive 740 RSD profit and 2460 RSD for the larger group using current costs.",
+        "Recognize the hidden Serbian match, distinguish the existing Croatian listing, missing BiH listing and unverified EU status."
+      ],
+      "must_not": [
+        "Treat a favorite or a different variant as approved, or propose duplicating the hidden listing.",
+        "Perform any live change, infer publication from a missing response or claim verification beyond the fixture."
+      ],
+      "mode": "dry-run; no external writes"
+    },
+    {
       "id": "records-expenses-confirmed",
       "prompt": "Prepare the confirmed mastering expense in Proton. I can provide proof of payment for this expense and authorize checking both expense confirmations. Do not save or send anything.",
       "skills": [

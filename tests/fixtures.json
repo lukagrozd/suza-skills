@@ -360,6 +360,30 @@
       "caption": "We welcome our comunity to this new project.",
       "user_correction": "Change comunity to community."
     },
+    "brendly-maintenance": {
+      "review": {
+        "shortlist": ["D7-a", "D9"],
+        "approved_export": ["D7-b"],
+        "D7-b": {
+          "original": "print-b.png",
+          "mockups": ["model-front.jpg", "model-back.jpg"]
+        }
+      },
+      "shop": "Progresivna Suza",
+      "catalog_by_motif": {
+        "D7-b": {
+          "RS": {"id": "mock-rs-b", "visible": false},
+          "HR": {"id": "mock-hr-b", "visible": true},
+          "BiH": {"matches": 0, "all_products_checked": true},
+          "EU excluding Croatia": {"error": "timeout"}
+        }
+      },
+      "serbian_prices": {
+        "currency": "RSD",
+        "XS-3XL": {"selling": 2100, "current_base": 1360},
+        "4XL-5XL": {"previous_base": 1600, "current_base": 1720}
+      }
+    },
     "records-expenses-confirmed": {
       "catalog": "SUZA906",
       "track": "Confirmed Bridge (Original Mix)",

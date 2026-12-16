@@ -1,6 +1,6 @@
 ---
 name: progresivna-suza
-description: Apply the shared Suza voice, identity and working rules; connect Records, Tales, editorial, social design and web work for a complete content package or cross-domain task.
+description: Apply Suza voice, identity and working rules across Records, Tales, editorial, social design, events and web work. Use for complete content packages and Progresivna Suza Brendly merchandise, T-shirts, mockups, store maintenance and pricing.
 ---
 
 # Progresivna Suza
@@ -34,6 +34,7 @@ Load [context](references/context.md) and, for writing, [voice and examples](ref
 | Suza Social & Design | [suza-social-design](../suza-social-design/SKILL.md) |
 | Suza Events | [suza-events](../suza-events/SKILL.md) |
 | Suza Web & Studio | [suza-web-studio](../suza-web-studio/SKILL.md) |
+| Brendly stores, majice, motifs, model previews, prices and profit | [Brendly store maintenance](references/brendly-store.md) |
 
 Apply the [shared workflow](references/shared-workflow.md) to intake, transitions between domains, statuses and final delivery.
 

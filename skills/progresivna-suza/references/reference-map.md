@@ -13,6 +13,7 @@ For every Suza task, load [context](context.md); for writing/revision, also [voi
 | Bandcamp catalog completion, EP publication/info/prices/audio/artwork/catalog corrections | [Bandcamp catalog](records-bandcamp.md), SUZA001–038 and SUZA039 Beatport-exclusivity exception |
 | Email/Proton release feedback, promo graphics/carousel | [Promo feedback and graphics](records-promo-feedback.md) |
 | Records sales/finance spreadsheet, Proton/Bandcamp reports/historical Label Engine | [Label sales and finances](records-sales-and-finances.md) |
+| Brendly merchandise, product galleries, variants, prices, profit and linked country stores | [Brendly store maintenance](brendly-store.md) |
 | Website 3.0 redesign/navigation/archives/artist atlas/About Us/team/Shop/book/internal hosting/CMS/website promotion | [Website 3.0: decisions, code, hosting and carousel](website-3-0.md); distinguish confirmed changes, drafts/outstanding work |
 | Restoring interviews/news/galleries, HTML/WP comparison, missing categories, EN/ES counts, removing Serbian/separating ID Finder | [Archive, languages and separate ID Finder](archive-languages-and-id-finder.md), November 27 confirmed status/evidence |
 | Website interview, SEO/rewrite, supporting audio/video/Canva copy | [Interviews and Rewrite Desk](interviews-and-rewrite.md) |
