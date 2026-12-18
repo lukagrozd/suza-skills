@@ -1,6 +1,6 @@
 # Suza Skills
 
-The shared working instructions for Progresivna Suza: its voice, editorial work, Suza Records releases, Progressive Tales, social content, events and website/Studio development. Seven connected skills preserve the procedures, formats and decisions used across these areas.
+Seven connected skills guide the work of Progresivna Suza across editorial, Suza Records, Progressive Tales, social content, events, merchandise and website development.
 
 Use this repository as a Codex project. It contains skill instructions, references, selected assets and validation tools. Current release files, operational records, live website code and connected-service access are found separately in the relevant project or account.
 
@@ -25,7 +25,7 @@ You can also invoke a skill directly by its path, such as `skills/suza-events/SK
 
 | Skill | Use it for | Typical result |
 | --- | --- | --- |
-| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared identity, voice, source accuracy, working rules and tasks spanning several domains. | A coordinated brief and requested content package, with each deliverable's actual status. |
+| [progresivna-suza](skills/progresivna-suza/SKILL.md) | Shared voice, source checks, work across several domains and [Brendly merchandise](#brendly-merchandise). | A coordinated content package or a store review covering artwork, variants, prices and visibility. |
 | [suza-records](skills/suza-records/SKILL.md) | Masters, Drive audio, Proton metadata, contracts, private promotion, distribution, feedback, royalties and label finances. | Verified release materials, metadata, promo preparation or financial work tied to the release record. |
 | [suza-tales](skills/suza-tales/SKILL.md) | Progressive Tales episodes, artist materials, host/guest roles, tracklists and platform descriptions. | Correctly separated mix descriptions, tracklists and requested episode promotion. |
 | [suza-editorial](skills/suza-editorial/SKILL.md) | News research, interviews, Calendar, Recommended, film discovery, articles, WordPress and SEO. | Verified candidates or original EN/ES content with sources, media, credits and appropriate draft/publication status. |
@@ -47,8 +47,11 @@ The shared foundation supplies voice and working rules. A specialist supplies th
 
 Start from the canonical release record in Google Sheets and its linked Drive materials. The [release procedure](skills/progresivna-suza/references/records-release-procedure.md) covers master receipt, audio checks, WAV/MP3 organization, private SoundCloud promotion, Proton audio and metadata, royalty shares, expenses and contract preparation. Final scheduling/submission and store requirements need current verification; a prepared release is not automatically scheduled or distributed.
 
-Two distinct promotion workflows are available:
+For [release and track identifiers](skills/progresivna-suza/references/records-release-procedure.md#upcean-and-isrc-proton-to-google-sheets), copy the release UPC/EAN and each track version’s ISRC from Proton into the matching Google Sheets entries. Preserve leading zeros and check the saved values.
 
+Choose the promotion format for the intended audience.
+
+- [Public SoundCloud previews](skills/progresivna-suza/references/suza-records.md#public-soundcloud-previews) use one three-minute excerpt per track in release order, with direct downloads disabled. Keep the [private full-master playlist](skills/progresivna-suza/references/suza-records.md#private-soundcloud-promo) and its links private.
 - [Social promo pack](skills/progresivna-suza/references/records-social-promo-pack.md): the reusable format developed from SUZA040, with original artwork, track previews, artist materials, announcement and OUT NOW videos, audio-derived waveforms, captions and an English HTML overview with per-asset copy controls. Adapt it to the current release and the user's retained selection.
 - [Private promo email](skills/progresivna-suza/references/records-promo-email-template.md): the approved HTML email format, personalized draft handling and delivery checks. [Campaign preparation and sending](skills/progresivna-suza/references/suza-records.md) follow the specific recipient list and authorization.
 
@@ -64,7 +67,9 @@ A podcast article and Story are not automatic parts of the standard Tales packag
 
 [Suza Search](skills/progresivna-suza/references/calendar-and-recommended.md) covers Calendar events, Recommended sets and scene news, including source checks, deduplication and research records. Candidate discovery, saving and publication are separate steps. Installing this package does not create a research automation.
 
-The [WordPress and SEO procedure](skills/progresivna-suza/references/wordpress-seo.md) covers original articles, linked English/Spanish versions, SEO fields, tags, photographs, credits and public verification. It distinguishes an ordinary Calendar listing from a news story. [Interviews and Rewrite Desk](skills/progresivna-suza/references/interviews-and-rewrite.md) govern interview material and supporting media; do not present another publication's interview as Suza's own.
+The [WordPress and SEO procedure](skills/progresivna-suza/references/wordpress-seo.md) covers original articles, linked English/Spanish versions, SEO fields, tags, photographs, credits and public verification. It distinguishes an ordinary Calendar listing from a news story.
+
+For [interview uploads](skills/progresivna-suza/references/wordpress-seo.md#uploading-an-interview-to-wordpress), use short themes drawn from the answers as sidebar headings. Keep each full question with its answer in the body. Place credited press photos and [relevant recordings](skills/progresivna-suza/references/interviews-and-rewrite.md#website-interviews-selecting-audio-and-video-links) near the exchanges they illustrate. Check the section links and play the embedded media on the published page. Credit third-party interviews to the original publication.
 
 The [film workflow](skills/progresivna-suza/references/film-series.md) connects film discovery, the shared EN/ES guide and individual social carousels. A newly discovered older film is not a new release.
 
@@ -81,6 +86,10 @@ For writing, use the [voice reference](skills/progresivna-suza/references/writin
 Use the [event source map](skills/suza-events/references/event-sources.md), then the appropriate [operations](skills/suza-events/references/event-operations.md) or [finance](skills/suza-events/references/event-finances.md) procedure. Work from actual owners, deadlines, dependencies, agreements, budgets and completion evidence for the specified event.
 
 The Turija 2022 and Avanturija 2023 spreadsheets are historical sources. Their suppliers, prices, responsibilities and bookings do not carry over automatically to a new edition. A partial financial review is not a complete audit or reconciliation. Route event promotion to Social & Design and articles to Editorial when requested.
+
+### Brendly merchandise
+
+The shared skill covers [Brendly store maintenance](skills/progresivna-suza/references/brendly-store.md) for Serbia, Croatia, Bosnia and Herzegovina, and the rest of the EU. Start with the approved print artwork and confirm the active store. Check the local language, currency, size variants, prices and profit for each market. After an authorized storefront update, verify the public listing and its price at each size boundary.
 
 ### Website, Studio and archives
 
