@@ -10,6 +10,14 @@ Added November 12, 2026 at the user's request for editorial rewriting, SEO and a
 - Language panel then offered English/Serbian and translation linking. Preserve existing language system. Featured image, categories, tags/author in same editor. First-five review was not a full technical audit.
 - New Diary episodes also require checking Home's separate video section. After 009, user flagged missing Home entry. November 12: post appeared automatically on Play/Home slider, but English Home's Diary video block (then ID 4600) was manual WPBakery `vc_video`. Creating a post alone does not update it. Within approved episode entry, update relevant block, back up prior content, retain episodes and check public desktop/mobile. 009 confirmed nine videos/three columns, newest first; `output/progressive-diary-009/` has backup/checks.
 
+## Uploading an interview to WordPress
+
+1. **Read the answers first.** Use the artist’s submitted responses as the source. Group related answers under short, specific themes. For example, an answer about the same crowd coming back every week could anchor a section called “How residents build trust”. Keep the original questions and answers together, in order, with the artist’s wording intact.
+2. **Build the sidebar from themes.** The Suza article template builds its contents from each `<h2>` and adds the introduction and numbering automatically. Give each theme one `<h2>`. Keep full questions in the body as `<p><strong>…</strong></p>`, followed by the answer paragraphs. Skip manual numbering and a second contents list. Let the conversation determine how many sections it needs.
+3. **Place press photos in context.** Confirm the press kit has finished downloading and inspect the originals, usage notes and photographer metadata before preparing web copies. Choose a strong featured image. Place different portraits or live shots between complete exchanges where they fit the subject. Check that readers can see the cover credit and inline credits. If the template hides the cover credit, add it once beside the introduction.
+4. **Give readers something to hear.** For a verified Progressive Tales appearance, embed the exact episode near the introduction when available. Label the full YouTube episode, guest mix and host mix accurately. Link the available SoundCloud or Apple Podcasts recordings directly. Use the [interview recording guidance](interviews-and-rewrite.md#website-interviews-selecting-audio-and-video-links) to place other official recordings beside relevant answers. Give each player a short linked caption so readers can open the recording if playback fails.
+5. **Check the saved article on the site.** Compare every exchange with the source. Click the sidebar entries and confirm they land on short thematic headings. Scroll through the final photo, check credits and spacing, and test playback inside the article. After publication, reopen the public permalink and repeat the checks. Use the verified public permalink for sharing. Keep editor and temporary preview URLs private.
+
 ## Approved editing of existing articles
 
 ### English and Spanish article versions
@@ -146,6 +154,8 @@ Direct November 12 instruction: always follow latest Google guidance/optimize ev
 User correction November 20, chat `PRIVATE_RECORD_ID`, Innerbloom XI: after prepared copy, requested entering WP, asked why absent from Home, then explicitly instructed publication. In this workflow, asking to enter/post an already prepared article in WP means public publication/visibility unless draft, prepublication review or manual edits are requested. Do not stop at draft/re-ask where scope is approved. Topic selection/writing alone does not imply website writes. Website publication does not automatically include Facebook, Instagram/Canva; follow selected scope.
 
 ## Entry, verification and publication
+
+For a Q&A, follow the [interview upload steps](#uploading-an-interview-to-wordpress) alongside these checks.
 
 1. After entry approval, use existing site blocks/format; set title/body/excerpt/author/categories/tags/featured image/supported SEO. Verify plugin write support; core REST does not guarantee plugin metadata. Do not guess hidden keys or call local-only SEO completed.
 2. Save ID/edit-preview URL; reread content/SEO. Review desktop/mobile headings, spacing, photos/credits, links/embeds. Distinguish draft preview/publication. Confirm that the actual page viewport changed before calling a mobile check complete: a successful viewport-setting response alone is insufficient. If it remains desktop-sized, record mobile layout as unverified. Observed browser limitation, December 4, 2026.
